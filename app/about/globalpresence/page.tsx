@@ -30,7 +30,7 @@ export default function GlobalPresencePage() {
     return (
         <main className="min-h-screen bg-white font-sans">
             <section
-                className="relative overflow-hidden lg:py-5 bg-[#fff5f8]"
+                className="relative overflow-hidden lg:py-4 bg-[#fff5f8]"
                 style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
             >
                 <div className="absolute inset-0 -z-10">

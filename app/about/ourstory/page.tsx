@@ -30,7 +30,7 @@ export default function OurStory() {
 
             {/* Hero */}
             <section
-                className="relative w-full py-24 overflow-hidden min-h-[4px]"
+                className="relative w-full py-20 overflow-hidden"
                 style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
             >
                 <div className="absolute inset-0 -z-10">

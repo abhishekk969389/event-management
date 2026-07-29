@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import React, { useState } from "react";
 import Image from "next/image";
 import { getHeaderData } from "../lib/getData";
@@ -11,8 +12,27 @@ const Header = () => {
     const headerData = getHeaderData() as HeaderVariant;
     const [menuOpen, setMenuOpen] = useState(false);
     const [openMobileSubmenu, setOpenMobileSubmenu] = useState<number | null>(null);
+    const router = useRouter();
+    const pathname = usePathname();
 
     const logoObj = typeof headerData.logo === "object" && headerData.logo !== null ? headerData.logo : undefined;
+
+    const handleBookNow = (event?: React.MouseEvent<HTMLButtonElement>) => {
+        event?.preventDefault();
+
+        const section = document.getElementById("contact");
+
+        if (pathname === "/") {
+            section?.scrollIntoView({ behavior: "smooth", block: "start" });
+            setTimeout(() => {
+                const firstField = section?.querySelector("input, textarea") as HTMLInputElement | HTMLTextAreaElement | null;
+                firstField?.focus();
+            }, 400);
+            return;
+        }
+
+        router.push("/#contact");
+    };
 
     return (
         <header className="fixed left-0 top-0 z-50 w-full bg-[#F3F4F6] shadow-sm font-sans">
@@ -91,7 +111,10 @@ const Header = () => {
                 {/* Right side: CTA + Hamburger */}
                 <div className="flex items-center gap-3">
                     {headerData.button?.label && (
-                        <button className="bg-[#d61b58] hover:bg-[#b01648] text-white font-bold py-3.5 px-8 rounded-md transition-colors text-sm tracking-wide hidden sm:block">
+                        <button
+                            onClick={handleBookNow}
+                            className="bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3.5 px-8 rounded-md transition-colors text-sm tracking-wide hidden sm:block"
+                        >
                             {headerData.button.label}
                         </button>
                     )}
@@ -154,7 +177,10 @@ const Header = () => {
                         ))}
                         <li>
                             {headerData.button?.label && (
-                                <button className="w-full bg-[#d61b58] hover:bg-[#b01648] text-white font-bold py-3 px-6 rounded-md transition-colors text-sm tracking-wide sm:hidden mt-2">
+                                <button
+                                    onClick={handleBookNow}
+                                    className="w-full bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3 px-6 rounded-md transition-colors text-sm tracking-wide sm:hidden mt-2"
+                                >
                                     {headerData.button.label}
                                 </button>
                             )}

@@ -46,7 +46,7 @@ const BlogPage = () => {
             {data.title}
           </h1>
           {data.description && (
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">
+            <p className="mx-auto mt-2 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">
               {data.description}
             </p>
           )}

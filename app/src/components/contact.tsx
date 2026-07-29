@@ -27,7 +27,7 @@ const ContactSection = () => {
   const data = getContactData() as ContactVariant;
 
   return (
-    <section ref={sectionRef} id="contact" className="w-full bg-white py-10 sm:py-14 lg:py-16">
+    <section ref={sectionRef} id="contact" className="w-full scroll-mt-24 bg-white py-10 sm:py-14 lg:py-16">
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-6 text-center sm:mb-8">
           <p className="text-sm font-semibold uppercase tracking-[0.32em] text-[#d61b58]">

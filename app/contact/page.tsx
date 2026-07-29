@@ -12,7 +12,7 @@ const ContactPage = () => {
       <section
         className="relative overflow-hidden py-18 text-white"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0.05) 45%, rgba(0,0,0,0.12) 100%), url(${heroBackground})`,
+          backgroundImage: `url(${heroBackground})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
