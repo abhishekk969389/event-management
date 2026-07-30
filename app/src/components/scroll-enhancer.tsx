@@ -1,80 +1,83 @@
+
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
+import { ReactLenis, useLenis } from "lenis/react";
+import "lenis/dist/lenis.css";
 
-const easeInOutCubic = (t: number) => {
-  return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-};
+function ScrollToTopOnNavigate() {
+  const pathname = usePathname();
+  const lenis = useLenis();
 
-const smoothScrollTo = (targetY: number) => {
-  const startY = window.scrollY;
-  const duration = 1200;
-  const startTime = performance.now();
-
-  const step = (currentTime: number) => {
-    const elapsed = currentTime - startTime;
-    const progress = Math.min(elapsed / duration, 1);
-    const eased = easeInOutCubic(progress);
-    const currentY = startY + (targetY - startY) * eased;
-
-    window.scrollTo(0, currentY);
-
-    if (progress < 1) {
-      window.requestAnimationFrame(step);
-    }
-  };
-
-  window.requestAnimationFrame(step);
-};
-
-const scrollToHash = (hash: string) => {
-  if (!hash) return;
-  const id = hash.replace(/^#/, "");
-  const target = document.getElementById(id);
-
-  if (!target) return;
-
-  const top = target.getBoundingClientRect().top + window.scrollY - 96;
-  smoothScrollTo(Math.max(top, 0));
-};
-
-export default function ScrollEnhancer() {
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-
-    const handleClick = (event: MouseEvent) => {
-      const target = event.target as HTMLElement | null;
-      const link = target?.closest("a[href]") as HTMLAnchorElement | null;
-
-      if (!link) return;
-
-      const href = link.getAttribute("href") || "";
-      if (!href || href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("http://") || href.startsWith("https://")) {
-        return;
-      }
-
-      const url = new URL(link.href, window.location.href);
-      if (url.origin === window.location.origin && url.pathname === window.location.pathname && url.hash) {
-        event.preventDefault();
-        scrollToHash(url.hash);
-      }
-    };
-
-    const handleHashChange = () => {
-      window.setTimeout(() => scrollToHash(window.location.hash), 80);
-    };
-
-    document.addEventListener("click", handleClick);
-    window.addEventListener("hashchange", handleHashChange);
-    handleHashChange();
-
-    return () => {
-      document.removeEventListener("click", handleClick);
-      window.removeEventListener("hashchange", handleHashChange);
-    };
-  }, []);
+    lenis?.scrollTo(0, { immediate: true });
+  }, [pathname, lenis]);
 
   return null;
 }
+
+export default function SmoothScroll({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <ReactLenis
+      root
+      options={{
+        lerp: 0.08,
+        duration: 1.25,
+        smoothWheel: true,
+        wheelMultiplier: 0.9,
+        touchMultiplier: 1.5,
+        anchors: true,
+        autoRaf: true,
+      }}
+    >
+      <ScrollToTopOnNavigate />
+      <AnchorOffsetHandler />
+      {children}
+    </ReactLenis>
+  );
+}
+
+// Enhance anchor behavior to account for the sticky navbar height
+export function AnchorOffsetHandler() {
+  const lenis = useLenis();
+
+  useEffect(() => {
+    if (!lenis) return;
+
+    const onClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (!target) return;
+
+      const anchor = target.closest('a[href^="#"]') as HTMLAnchorElement | null;
+      if (!anchor) return;
+
+      const hash = anchor.getAttribute("href") || "";
+      if (!hash || hash === "#") return;
+
+      const id = hash.replace("#", "");
+      const el = document.getElementById(id);
+      if (!el) return;
+
+      e.preventDefault();
+
+      // Measure sticky header height (assumes header is sticky top-0)
+      const header = document.querySelector("header.sticky");
+      const offset = header ? (header as HTMLElement).offsetHeight : 0;
+
+      // Use lenis to scroll to element top minus header height
+      const top = el.getBoundingClientRect().top + window.scrollY - offset - 8; // small gap
+      lenis.scrollTo(top, { immediate: false });
+    };
+
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, [lenis]);
+
+  return null;
+}
+

@@ -74,8 +74,13 @@ export interface AboutStat {
 	label?: string;
 }
 
+export interface AboutStat1 {
+	value?: string;
+	label?: string;
+}
+
 export interface AboutVariant {
-  extraDesc: import("react").JSX.Element;
+	extraDesc: import("react").JSX.Element;
 	pretitle?: string;
 	title?: string;
 	subtitle?: string;
@@ -91,6 +96,8 @@ export interface AboutVariant {
 	philosophyTitle?: string;
 	philosophyDesc?: string;
 	buttons?: Button[];
+	image2?: string;
+	stats1?: AboutStat1[];
 }
 
 export interface AboutUsPageStat {
@@ -117,9 +124,18 @@ export interface AboutUsPageVariant {
 	quote?: string;
 	stats?: AboutUsPageStat[];
 	values?: AboutUsPageValue[];
-	  breadcrumb?: BreadcrumbItem[];
+	breadcrumb?: BreadcrumbItem[];
 	ctaLabel?: string;
 	ctaHref?: string;
+	description1?: string;
+	description3?: string;
+
+	image2?: string;
+	image2Alt?: string;
+
+	quoteAuthor?: string;
+	quoteRole?: string;
+		cta?: AboutUsPageCTA;
 }
 
 export interface EventCategoryItem {
@@ -181,7 +197,7 @@ export interface StatsVariant {
 }
 
 export interface TestimonialItem {
-  address: import("react").JSX.Element;
+	address: import("react").JSX.Element;
 	quote?: string;
 	initials?: string;
 	name?: string;
@@ -191,7 +207,7 @@ export interface TestimonialItem {
 }
 
 export interface TestimonialVariant {
-  description: import("react").JSX.Element;
+	description: import("react").JSX.Element;
 	pretitle?: string;
 	title?: string;
 	desc?: string;
@@ -447,7 +463,7 @@ export interface OurStoryVariant {
 	valuesImage?: string;
 	valuesImageAlt?: string;
 	stats?: OurStoryStat[];
-	 breadcrumb?: BreadcrumbItem[];
+	breadcrumb?: BreadcrumbItem[];
 	button?: Button;
 }
 
@@ -583,7 +599,7 @@ export interface GalleryCard {
 }
 
 export interface GalleryVariant {
-  categories: string;
+	categories: string;
 	pretitle?: string;
 	subtitle?: string;
 	title?: string;
@@ -788,13 +804,16 @@ export interface Sections {
 	GlobalPresence?: { variants: Record<string, GlobalPresenceVariant> };
 	Careers?: { variants: Record<string, CareersVariant> };
 	AwardsPage?: { variants: Record<string, AwardsPageVariant> };
-PrivacyPolicy?: {
-  variants: Record<string, PrivacyPolicyVariant>;
-};
+	PrivacyPolicy?: {
+		variants: Record<string, PrivacyPolicyVariant>;
+	};
 
-TermsCondition?: {
-  variants: Record<string, TermsConditionVariant>;
-};
+	TermsCondition?: {
+		variants: Record<string, TermsConditionVariant>;
+	};
+	Trust?: {
+		variants: Record<string, TrustVariant>;
+	};
 	// Allow other sections not explicitly typed
 	[key: string]: unknown;
 }
@@ -811,57 +830,77 @@ export interface EventJSON {
 
 
 export interface PrivacyPolicyContact {
-  email?: string;
-  phone?: string;
-  address?: string;
+	email?: string;
+	phone?: string;
+	address?: string;
 }
 
 
 
 
 export interface PrivacyPolicySection {
-  title: string;
-  content: string[];
+	title: string;
+	content: string[];
 }
 
 export interface PrivacyPolicyHero {
-  title: string;
-  subtitle: string;
-  backgroundImage: string;
+	title: string;
+	subtitle: string;
+	backgroundImage: string;
 }
 
 export interface PrivacyPolicyVariant {
-  hero: PrivacyPolicyHero;
-  lastUpdated: string;
-  introduction: string;
-  sections: PrivacyPolicySection[];
-  breadcrumb?: BreadcrumbItem[];
+	hero: PrivacyPolicyHero;
+	lastUpdated: string;
+	introduction: string;
+	sections: PrivacyPolicySection[];
+	breadcrumb?: BreadcrumbItem[];
 }
 
 
 export interface TermsConditionSection {
-  title: string;
-  content: string[];
+	title: string;
+	content: string[];
 }
 
 export interface TermsConditionHero {
-  title: string;
-  subtitle: string;
-  backgroundImage: string;
+	title: string;
+	subtitle: string;
+	backgroundImage: string;
 }
 
 export interface TermsConditionVariant {
-  hero: TermsConditionHero;
-  lastUpdated: string;
-  introduction: string;
-  sections: TermsConditionSection[];
-  breadcrumb?: BreadcrumbItem[];
+	hero: TermsConditionHero;
+	lastUpdated: string;
+	introduction: string;
+	sections: TermsConditionSection[];
+	breadcrumb?: BreadcrumbItem[];
 }
 
 
 export interface BreadcrumbItem {
-  label: string;
-  href: string;
+	label: string;
+	href: string;
 }
 
 
+export interface TrustItem {
+	title?: string;
+	description?: string;
+	icon?: string;
+}
+
+export interface TrustVariant {
+	pretitle?: string;
+	title?: string;
+	description?: string;
+	items?: TrustItem[];
+}
+
+
+export interface AboutUsPageCTA {
+	pretitle?: string;
+	title?: string;
+	description?: string;
+	button?: Button;
+}
