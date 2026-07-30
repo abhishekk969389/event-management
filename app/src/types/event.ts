@@ -117,6 +117,7 @@ export interface AboutUsPageVariant {
 	quote?: string;
 	stats?: AboutUsPageStat[];
 	values?: AboutUsPageValue[];
+	  breadcrumb?: BreadcrumbItem[];
 	ctaLabel?: string;
 	ctaHref?: string;
 }
@@ -148,6 +149,7 @@ export interface EventCategoryVariant {
 	ctaButton?: Button;
 	ctaItems?: EventCTAItem[];
 	items?: EventCategoryItem[];
+	breadcrumb?: BreadcrumbItem[];
 }
 
 export interface ProductItem {
@@ -319,6 +321,7 @@ export interface AwardsPageVariant {
 	awards?: AwardsPageItem[];
 	pressTitle?: string;
 	pressLogos?: AwardsPagePressLogo[];
+	breadcrumb?: BreadcrumbItem[];
 	quote?: string;
 	quoteAuthor?: string;
 }
@@ -358,6 +361,7 @@ export interface TeamsVariant {
 	departments?: TeamDepartment[];
 	members?: TeamMember[];
 	stats?: TeamStat[];
+	breadcrumb?: BreadcrumbItem[];
 	quote?: string;
 	quoteAuthor?: string;
 	joinTitle?: string;
@@ -401,6 +405,7 @@ export interface VisionMissionVariant {
 	mission?: VisionMissionSide;
 	coreBeliefs?: VisionMissionBelief[];
 	stats?: VisionMissionStat[];
+	breadcrumb?: BreadcrumbItem[];
 	quote?: string;
 	quoteAuthor?: string;
 }
@@ -441,6 +446,7 @@ export interface OurStoryVariant {
 	valuesImage?: string;
 	valuesImageAlt?: string;
 	stats?: OurStoryStat[];
+	 breadcrumb?: BreadcrumbItem[];
 	button?: Button;
 }
 
@@ -470,6 +476,7 @@ export interface GlobalPresenceVariant {
 	stats?: GlobalPresenceStat[];
 	regions?: GlobalPresenceRegion[];
 	features?: GlobalPresenceFeature[];
+	breadcrumb?: BreadcrumbItem[];
 	worldImage?: string;
 	worldImageAlt?: string;
 	quote?: string;
@@ -512,6 +519,7 @@ export interface CareersVariant {
 	roles?: CareersRole[];
 	benefits?: CareersFeature[];
 	culture?: CareersCulturePoint[];
+	breadcrumb?: BreadcrumbItem[];
 	quote?: string;
 	quoteAuthor?: string;
 	ctaLabel?: string;
@@ -538,6 +546,7 @@ export interface SupportVariant {
 	supportOptions?: SupportFeature[];
 	processTitle?: string;
 	processItems?: SupportStepItem[];
+	breadcrumb?: BreadcrumbItem[];
 	ctaLabel?: string;
 	ctaHref?: string;
 }
@@ -582,6 +591,7 @@ export interface GalleryVariant {
 	cards?: GalleryCard[];
 	backgroundImage?: string;
 	images?: GalleryImage[];
+	breadcrumb?: BreadcrumbItem[];
 	cta?: Button;
 }
 
@@ -642,6 +652,7 @@ export interface CaseStudyVariant {
 	projectTitle?: string;
 	projectDescription?: string;
 	projectPoints?: CaseStudyProjectPoint[];
+	breadcrumb?: BreadcrumbItem[];
 	ctaLabel?: string;
 	ctaHref?: string;
 }
@@ -659,6 +670,7 @@ export interface BlogDetailsVariant {
 	readTime?: string;
 	content?: BlogDetailsContentBlock[];
 	highlights?: BlogDetailsHighlight[];
+	breadcrumb?: BreadcrumbItem[];
 	bottomSection?: BlogDetailsBottomSection;
 	relatedTitle?: string;
 	relatedPosts?: BlogPost[];
@@ -671,6 +683,8 @@ export interface BlogVariant {
 	buttonLabel?: string;
 	buttonIcon?: string;
 	posts?: BlogPost[];
+	breadcrumb?: BreadcrumbItem[];
+
 }
 
 export interface ContactItem {
@@ -695,6 +709,7 @@ export interface ContactVariant {
 	description?: string;
 	backgroundImage?: string;
 	contactItems?: ContactItem[];
+	breadcrumb?: BreadcrumbItem[];
 	form?: ContactForm;
 }
 
@@ -750,6 +765,13 @@ export interface Sections {
 	GlobalPresence?: { variants: Record<string, GlobalPresenceVariant> };
 	Careers?: { variants: Record<string, CareersVariant> };
 	AwardsPage?: { variants: Record<string, AwardsPageVariant> };
+PrivacyPolicy?: {
+  variants: Record<string, PrivacyPolicyVariant>;
+};
+
+TermsCondition?: {
+  variants: Record<string, TermsConditionVariant>;
+};
 	// Allow other sections not explicitly typed
 	[key: string]: unknown;
 }
@@ -765,5 +787,58 @@ export interface EventJSON {
 
 
 
+export interface PrivacyPolicyContact {
+  email?: string;
+  phone?: string;
+  address?: string;
+}
+
+
+
+
+export interface PrivacyPolicySection {
+  title: string;
+  content: string[];
+}
+
+export interface PrivacyPolicyHero {
+  title: string;
+  subtitle: string;
+  backgroundImage: string;
+}
+
+export interface PrivacyPolicyVariant {
+  hero: PrivacyPolicyHero;
+  lastUpdated: string;
+  introduction: string;
+  sections: PrivacyPolicySection[];
+  breadcrumb?: BreadcrumbItem[];
+}
+
+
+export interface TermsConditionSection {
+  title: string;
+  content: string[];
+}
+
+export interface TermsConditionHero {
+  title: string;
+  subtitle: string;
+  backgroundImage: string;
+}
+
+export interface TermsConditionVariant {
+  hero: TermsConditionHero;
+  lastUpdated: string;
+  introduction: string;
+  sections: TermsConditionSection[];
+  breadcrumb?: BreadcrumbItem[];
+}
+
+
+export interface BreadcrumbItem {
+  label: string;
+  href: string;
+}
 
 

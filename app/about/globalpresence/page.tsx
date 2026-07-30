@@ -7,6 +7,7 @@ import type {
     GlobalPresenceStat,
     GlobalPresenceVariant,
 } from "../../src/types/event";
+import Link from "next/link";
 
 
 export default function GlobalPresencePage() {
@@ -30,7 +31,7 @@ export default function GlobalPresencePage() {
     return (
         <main className="min-h-screen bg-white font-sans">
             <section
-                className="relative overflow-hidden lg:py-4 bg-[#fff5f8]"
+                className="relative overflow-hidden lg:py-6 bg-[#fff5f8]"
                 style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
             >
                 <div className="absolute inset-0 -z-10">
@@ -44,7 +45,7 @@ export default function GlobalPresencePage() {
                             {data.pretitle}
                         </p>
                     )}
-                    <h1 className="mt-2 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+                    <h1 className="mt-4 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
                         {data.title}
                     </h1>
                     {data.subtitle && (
@@ -52,10 +53,40 @@ export default function GlobalPresencePage() {
                             {data.subtitle}
                         </p>
                     )}
+                    {data.breadcrumb && (
+                        <nav aria-label="Breadcrumb" className="mt-4">
+                            <ol className="flex items-center justify-center text-sm">
+                                {data.breadcrumb.map((item, index) => {
+                                    const isLast = index === data.breadcrumb!.length - 1;
+
+                                    return (
+                                        <li key={index} className="flex items-center">
+                                            {isLast ? (
+                                                <span className="font-semibold text-white">
+                                                    {item.label}
+                                                </span>
+                                            ) : (
+                                                <Link
+                                                    href={item.href ?? "#"}
+                                                    className="text-slate-200 hover:text-pink-300 transition"
+                                                >
+                                                    {item.label}
+                                                </Link>
+                                            )}
+
+                                            {!isLast && (
+                                                <span className="mx-2 text-pink-300">|</span>
+                                            )}
+                                        </li>
+                                    );
+                                })}
+                            </ol>
+                        </nav>
+                    )}
                 </div>
             </section>
 
-            <section ref={sectionRef} className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-16">
+            <section ref={sectionRef} className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 lg:pt-16">
                 <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
                     <div className={`space-y-8 transition-all duration-1000 ${isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"}`}>
                         {data.description && (
@@ -88,7 +119,7 @@ export default function GlobalPresencePage() {
                 </div>
             </section>
 
-          
+
         </main>
     );
 }

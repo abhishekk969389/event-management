@@ -26,6 +26,8 @@ import type {
     GlobalPresenceVariant,
     CareersVariant,
     AwardsPageVariant,
+    PrivacyPolicyVariant,
+    TermsConditionVariant,
 } from "../types/event";
 
 const data = eventData as unknown as EventJSON;
@@ -138,3 +140,11 @@ export const getAwardsPageData = (): AwardsPageVariant => {
     return data.Event.sections.AwardsPage!.variants.EventAwardsPage1;
 };
 
+
+export const getPrivacyPolicyData = (): PrivacyPolicyVariant | undefined => {
+    return data.Event.sections.PrivacyPolicy?.variants?.EventPrivacyPolicy1;
+};
+
+export const getTermsConditionData = (): TermsConditionVariant | undefined => {
+    return data.Event.sections.TermsCondition?.variants?.EventTermsCondition1;
+};

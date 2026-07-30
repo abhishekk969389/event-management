@@ -41,35 +41,62 @@ export default function AboutUsPage() {
   return (
     <main className="min-h-screen bg-white font-sans">
       <section
-        className="relative w-full overflow-hidden py-20"
+        className="relative w-full overflow-hidden py-22"
         style={
           data.backgroundImage
             ? {
-                backgroundImage: `url(${data.backgroundImage})`,
-                backgroundSize: "cover",
-                backgroundPosition: "center center",    
-                backgroundRepeat: "no-repeat",
-              }
+              backgroundImage: `url(${data.backgroundImage})`,
+              backgroundSize: "cover",
+              backgroundPosition: "center center",
+              backgroundRepeat: "no-repeat",
+            }
             : undefined
         }
       >
-        <div className="absolute inset-0 -z-10">
-          <div className="absolute inset-0 bg-black/50" />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-[#111111]/10 backdrop-blur-sm" />
-        </div>
-        <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+
+        <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8 ">
           {data.pretitle && (
             <p className="text-xs font-semibold uppercase tracking-[0.32em] text-pink-300 sm:text-sm">
               {data.pretitle}
             </p>
           )}
-          <h1 className="mt-2 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+          <h1 className="mt-4 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
             {data.title}
           </h1>
           {data.subtitle && (
             <p className="mt-2  sm:text-xl md:text-2xl text-slate-200 font-medium">
               {data.subtitle}
             </p>
+          )}
+          {data.breadcrumb && (
+            <nav aria-label="Breadcrumb" className="mt-4">
+              <ol className="flex items-center justify-center text-sm">
+                {data.breadcrumb.map((item, index) => {
+                  const isLast = index === data.breadcrumb!.length - 1;
+
+                  return (
+                    <li key={index} className="flex items-center">
+                      {isLast ? (
+                        <span className="font-semibold text-white">
+                          {item.label}
+                        </span>
+                      ) : (
+                        <Link
+                          href={item.href ?? "#"}
+                          className="text-slate-200 hover:text-pink-300 transition"
+                        >
+                          {item.label}
+                        </Link>
+                      )}
+
+                      {!isLast && (
+                        <span className="mx-2 text-pink-300">|</span>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </nav>
           )}
           {data.ctaLabel && data.ctaHref && (
             <div className="mt-8">
@@ -84,13 +111,13 @@ export default function AboutUsPage() {
         </div>
       </section>
 
-      <section ref={sectionRef} className="bg-white pt-16 lg:pt-16">
+      <section ref={sectionRef} className="bg-white pt-4 lg:pt-16">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
           <div className={`space-y-6 transition-all duration-700 ${isVisible ? "translate-x-0 opacity-100" : "-translate-x-8 opacity-0"}`}>
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#d61b58]">
               {data.pretitle}
             </p>
-        
+
             {data.description && (
               <p className="text-sm sm:text-base leading-7 text-slate-500">{data.description}</p>
             )}

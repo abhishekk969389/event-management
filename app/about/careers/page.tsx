@@ -47,7 +47,7 @@ export default function CareersPage() {
     return (
         <main className="min-h-screen bg-white font-sans">
             <section
-                className="relative w-full py-20 overflow-hidden"
+                className="relative w-full py-22 overflow-hidden"
                 style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
             >
                 <div className="absolute inset-0 -z-10">
@@ -60,13 +60,43 @@ export default function CareersPage() {
                             {data.pretitle}
                         </p>
                     )}
-                    <h1 className="mt-2 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+                    <h1 className="mt-4 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
                         {data.title}
                     </h1>
                     {data.subtitle && (
                         <p className="mt-2  sm:text-xl md:text-2xl text-slate-200 font-medium">
                             {data.subtitle}
                         </p>
+                    )}
+                    {data.breadcrumb && (
+                        <nav aria-label="Breadcrumb" className="mt-4">
+                            <ol className="flex items-center justify-center text-sm">
+                                {data.breadcrumb.map((item, index) => {
+                                    const isLast = index === data.breadcrumb!.length - 1;
+
+                                    return (
+                                        <li key={index} className="flex items-center">
+                                            {isLast ? (
+                                                <span className="font-semibold text-white">
+                                                    {item.label}
+                                                </span>
+                                            ) : (
+                                                <Link
+                                                    href={item.href ?? "#"}
+                                                    className="text-slate-200 hover:text-pink-300 transition"
+                                                >
+                                                    {item.label}
+                                                </Link>
+                                            )}
+
+                                            {!isLast && (
+                                                <span className="mx-2 text-pink-300">|</span>
+                                            )}
+                                        </li>
+                                    );
+                                })}
+                            </ol>
+                        </nav>
                     )}
                 </div>
             </section>

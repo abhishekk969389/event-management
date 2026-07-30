@@ -83,12 +83,12 @@
                         "buttons": [
                             {
                                 "label": "Book Event",
-                                "href": "#",
+                                "href": "/contact",
                                 "variant": "primary"
                             },
                             {
                                 "label": "View Plan",
-                                "href": "#plan",
+                                "href": "/event",
                                 "variant": "secondary"
                             }
                         ],
@@ -101,7 +101,7 @@
                                 "desc": "Explain your services with strong sections and simple editing.",
                                 "button": {
                                     "label": "Book Event",
-                                    "href": "#",
+                                    "href": "/contact",
                                     "variant": "primary"
                                 }
                             },
@@ -113,7 +113,7 @@
                                 "desc": "Show results, offers, and conversion paths in one place.",
                                 "button": {
                                     "label": "Book Event",
-                                    "href": "#",
+                                    "href": "/contact",
                                     "variant": "primary"
                                 }
                             }
@@ -133,12 +133,12 @@
                         "buttons": [
                             {
                                 "label": "Book Event",
-                                "href": "#start",
+                                "href": "/contact",
                                 "variant": "primary"
                             },
                             {
                                 "label": "View Plan",
-                                "href": "#plan",
+                                "href": "/event",
                                 "variant": "secondary"
                             }
                         ],
@@ -151,7 +151,7 @@
                                 "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
                                 "button": {
                                     "label": "Book Event",
-                                    "href": "#start",
+                                    "href": "/contact",
                                     "variant": "primary"
                                 }
                             },
@@ -163,7 +163,7 @@
                                 "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
                                 "button": {
                                     "label": "Book Event",
-                                    "href": "#service",
+                                    "href": "/contact",
                                     "variant": "secondary"
                                 }
                             },
@@ -175,7 +175,7 @@
                                 "desc": "Create immersive moments with thoughtful design, expert coordination, and memorable execution.",
                                 "button": {
                                     "label": "Book Event",
-                                    "href": "#events",
+                                    "href": "/contact",
                                     "variant": "secondary"
                                 }
                             }
@@ -267,7 +267,7 @@
                         "buttons": [
                             {
                                 "label": "View More",
-                                "href": "/about/ourstory",
+                                "href": "/about/aboutus",
                                 "variant": "primary"
                             }
                         ]
@@ -763,8 +763,18 @@
                         "title": "EVENTS",
                         "subtitle": "Creating unforgettable celebrations with timeless elegance.",
                         "description": "",
-                        "heroImage": "/event/aboutbgbanner1.jpg",
+                        "heroImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Luxury event decoration",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Events",
+                                "href": "/events"
+                            }
+                        ],
                         "heroButton": {
                             "label": "Plan Your Event",
                             "href": "/contact"
@@ -1166,7 +1176,17 @@
                                 "image": "/event/entertainment3.jpg"
                             }
                         ],
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Gallery",
+                                "href": "/gallery"
+                            }
+                        ],
                         "images": [
                             {
                                 "src": "/event/wedgal.jpg",
@@ -1207,7 +1227,17 @@
                         "title": "OUR BLOGS",
                         "description": "Stories to help you plan unforgettable events.",
                         "buttonLabel": "Read More",
-                        "heroBackground": "/event/aboutbgbanner1.jpg",
+                        "heroBackground": "/event/sectionmainbg.jpg",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blogs",
+                                "href": "/blogs"
+                            }
+                        ],
                         "buttonIcon": "→",
                         "posts": [
                             {
@@ -1280,13 +1310,23 @@
                         "pretitle": "Blog Details",
                         "title": "BLOG DETAILS",
                         "description": "A thoughtful guide to crafting a celebration.",
-                        "heroBackground": "/event/aboutbgbanner1.jpg",
+                        "heroBackground": "/event/sectionmainbg.jpg",
                         "featuredImage": "/event/blog1.jpg",
                         "featuredImageAlt": "Decorated event table",
                         "category": "Planning",
                         "author": "Event Studio Team",
                         "date": "May 20, 2025",
                         "readTime": "5 min read",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blog Details",
+                                "href": "/blogdetails"
+                            }
+                        ],
                         "content": [
                             {
                                 "type": "paragraph",
@@ -1373,9 +1413,19 @@
                         "pretitle": "Case Study",
                         "title": "CASE STUDIES",
                         "description": "A behind-the-scenes look at a luxury event experience.",
-                        "heroBackground": "/event/aboutbgbanner1.jpg",
+                        "heroBackground": "/event/sectionmainbg.jpg",
                         "featuredImage": "/event/blog1.jpg",
                         "featuredImageAlt": "Elegant event design",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Case Study",
+                                "href": "/case-studies"
+                            }
+                        ],
                         "stats": [
                             {
                                 "value": "120+",
@@ -1436,7 +1486,17 @@
                         "title": "CONTACT US",
                         "subtitle": "Let’s Plan Something Extraordinary",
                         "description": "Ask a question, we’re always here to listen and help.",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Contact Us",
+                                "href": "/contact"
+                            }
+                        ],
                         "contactItems": [
                             {
                                 "icon": "location",
@@ -1574,9 +1634,19 @@
                         "title": "AWARDS & RECOGNITION",
                         "subtitle": "A decade of recognition, trust and achievements",
                         "heroImage": "/event/corporate3.jpg",
-                        "backgroundimage": "/event/aboutbgbanner1.jpg",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundimage": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Awards and Recognition",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Awards & Recognition",
+                                "href": "/awards-recognition"
+                            }
+                        ],
                         "stats": [
                             {
                                 "value": "25+",
@@ -1705,9 +1775,19 @@
                         "subtitle": "From cities to countries, our team delivers unforgettable experiences.",
                         "description": "With a strong international footprint and local market expertise, we manage premium events across continents. Every celebration is designed with global standards and local sensitivity so your brand shines everywhere.",
                         "heroImage": "/event/banner-party.jpg",
-                        "backgroundimage": "/event/aboutbgbanner1.jpg",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundimage": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Global Event Experience",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Global Presence",
+                                "href": "/global-presence"
+                            }
+                        ],
                         "stats": [
                             {
                                 "value": "25+",
@@ -1774,9 +1854,19 @@
                         "subtitle": "Join a team that plans unforgettable experiences.",
                         "description": "We hire passionate people who love storytelling, production, and turning ambitious ideas into flawless reality. Work with a collaborative team, grow your skills, and shape events that leave a lasting impression.",
                         "heroImage": "/event/corporate2.jpg",
-                        "backgroundimage": "/event/aboutbgbanner1.jpg",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundimage": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Careers at EventLab",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Careers",
+                                "href": "/careers"
+                            }
+                        ],
                         "stats": [
                             {
                                 "value": "50+",
@@ -1878,12 +1968,22 @@
                 "variants": {
                     "EventTeams1": {
                         "pretitle": "",
-                        "title": "LEADERSHIP TEAM",
+                        "title": "LEADERSHIP & TEAMS",
                         "subtitle": "Passionate professionals who turn your vision into reality",
                         "heroImage": "/event/corporate1.jpg",
-                        "backgroundimage": "/event/aboutbgbanner1.jpg",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundimage": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Our Team",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Leadership & Teams",
+                                "href": "/leadership-teams"
+                            }
+                        ],
                         "description": "Our team is the heart of everything we do. Each member brings a unique blend of creativity, expertise, and dedication that makes every event extraordinary.",
                         "departments": [
                             {
@@ -2004,8 +2104,8 @@
                         "joinTitle": "Want to Join Our Team?",
                         "joinDescription": "We are always looking for passionate, creative, and driven individuals to join our growing family.",
                         "joinButton": {
-                            "label": "View Teams",
-                            "href": "/about/teams",
+                            "label": "Join Teams",
+                            "href": "/contact",
                             "icon": "IconArrowRight"
                         }
                     }
@@ -2018,9 +2118,19 @@
                         "title": "VISION & MISSION",
                         "subtitle": "Guided by purpose, driven by passion",
                         "heroImage": "/event/corporate1.jpg",
-                        "backgroundimage": "/event/aboutbgbanner1.jpg",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundimage": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Vision and Mission",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Vision & Mission",
+                                "href": "/vision-mission"
+                            }
+                        ],
                         "vision": {
                             "pretitle": "OUR VISION",
                             "title": "Where We Are Headed",
@@ -2119,10 +2229,20 @@
                         "description": "We started with a simple belief — every event deserves to be extraordinary. From humble beginnings to becoming a trusted name in event management, our journey has been driven by passion, creativity, and an unwavering commitment to our clients.",
                         "description2": "Over the years, we have grown into a full-service event management company, handling everything from intimate gatherings to large-scale corporate events. Our team of dedicated professionals brings creativity, precision, and heart to every occasion.",
                         "image": "/event/banner02.jpg",
-                        "backgroundimage": "/event/aboutbgbanner1.jpg",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundimage": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "imageAlt": "Our Story",
                         "quote": "Every event has a story — we make sure yours is unforgettable.",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Our Story",
+                                "href": "/our-story"
+                            }
+                        ],
                         "milestones": [
                             {
                                 "year": "2015",
@@ -2214,10 +2334,20 @@
                         "subtitle": "Crafting unforgettable events, thoughtfully.",
                         "description": "From intimate weddings to large-scale corporate events, we specialize in planning memorable experiences with precision and creativity. Our dedicated team handles every detail with care, ensuring seamless coordination, elegant execution, and stress-free event management. We are committed to turning your vision into unforgettable moments that leave a lasting impression.",
                         "description2": "We focus on the experience from first conversation to final applause, ensuring every guest feels welcomed and every moment feels effortless From intimate weddings to large-scale corporate events, we specialize in planning memorable experiences with precision and creativity. Our dedicated team handles every detail with care, ensuring seamless coordination, elegant execution, and stress-free event management. We are committed to turning your vision into unforgettable moments that leave a lasting impression.",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "image": "/event/aboutsection.jpg",
                         "imageAlt": "Event planning team",
                         "quote": "Every event has a story — we make sure yours is unforgettable.",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "About Us",
+                                "href": "/about-us"
+                            }
+                        ],
                         "stats": [
                             {
                                 "value": "1000+",
@@ -2266,8 +2396,18 @@
                         "pretitle": "Support",
                         "title": "SUPPORT",
                         "description": "From planning guidance to last-minute coordination.",
-                        "backgroundImage": "/event/aboutbgbanner1.jpg",
-                        "heroSubtitle": "Fast response • thoughtful care • expert guidance"
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                        "heroSubtitle": "Fast response • thoughtful care • expert guidance",
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Support",
+                                "href": "/support"
+                            }
+                        ]
                     }
                 }
             },
@@ -2297,6 +2437,176 @@
                             {
                                 "question": "Can the website content be updated later?",
                                 "answer": "Yes, all content is managed through JSON, making it easy to update FAQs, services, testimonials, images, and other sections without modifying the component structure."
+                            }
+                        ]
+                    }
+                }
+            },
+            "PrivacyPolicy": {
+                "variants": {
+                    "EventPrivacyPolicy1": {
+                        "hero": {
+                            "title": "PRIVACY POLICY",
+                            "subtitle": "Your privacy is important to us.",
+                            "backgroundImage": "/event/sectionmainbg.jpg"
+                        },
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Privacy Policy",
+                                "href": "/privacy-policy"
+                            }
+                        ],
+                        "sections": [
+                            {
+                                "title": "Information We Collect",
+                                "content": [
+                                    "Personal information such as your name, email address, phone number, and billing information when you contact us or place an order.",
+                                    "Technical information including IP address, browser type, device information, and pages visited.",
+                                    "Cookies and similar technologies to improve your browsing experience."
+                                ]
+                            },
+                            {
+                                "title": "How We Use Your Information",
+                                "content": [
+                                    "To provide and improve our services.",
+                                    "To process orders and transactions.",
+                                    "To communicate with you regarding inquiries and support.",
+                                    "To send promotional emails if you have opted in.",
+                                    "To comply with legal obligations."
+                                ]
+                            },
+                            {
+                                "title": "Cookies",
+                                "content": [
+                                    "We use cookies to enhance your browsing experience, remember preferences, and analyze website traffic.",
+                                    "You can disable cookies through your browser settings."
+                                ]
+                            },
+                            {
+                                "title": "Information Sharing",
+                                "content": [
+                                    "We do not sell your personal information.",
+                                    "We may share information with trusted service providers who assist in operating our business.",
+                                    "We may disclose information when required by law."
+                                ]
+                            },
+                            {
+                                "title": "Data Security",
+                                "content": [
+                                    "We implement reasonable technical and organizational measures to protect your personal information.",
+                                    "However, no method of transmission over the internet is completely secure."
+                                ]
+                            },
+                            {
+                                "title": "Your Rights",
+                                "content": [
+                                    "Access your personal data.",
+                                    "Request correction or deletion of your information.",
+                                    "Withdraw consent where applicable.",
+                                    "Request a copy of your stored information."
+                                ]
+                            },
+                            {
+                                "title": "Third-Party Links",
+                                "content": [
+                                    "Our website may contain links to third-party websites. We are not responsible for their privacy practices."
+                                ]
+                            },
+                            {
+                                "title": "Changes to This Policy",
+                                "content": [
+                                    "We may update this Privacy Policy from time to time. Updates will be posted on this page with the revised date."
+                                ]
+                            },
+                            {
+                                "title": "Contact Us",
+                                "content": [
+                                    "Email: support@example.com",
+                                    "Phone: +91 98765 43210",
+                                    "Address: Your Business Address"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            },
+            "TermsCondition": {
+                "variants": {
+                    "EventTermsCondition1": {
+                        "hero": {
+                            "title": "TERMS & CONDITIONS",
+                            "subtitle": "Please read these terms carefully before using our services.",
+                            "backgroundImage": "/event/sectionmainbg.jpg"
+                        },
+                         "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Terms & Conditions",
+                                "href": "/terms-conditions"
+                            }
+                        ],
+                        "sections": [
+                            {
+                                "title": "Acceptance of Terms",
+                                "content": [
+                                    "By accessing this website, you agree to comply with these Terms & Conditions.",
+                                    "If you disagree with any part of these terms, please discontinue using the website."
+                                ]
+                            },
+                            {
+                                "title": "Use of Website",
+                                "content": [
+                                    "You agree to use the website only for lawful purposes.",
+                                    "You must not attempt to disrupt the operation of the website."
+                                ]
+                            },
+                            {
+                                "title": "User Responsibilities",
+                                "content": [
+                                    "Provide accurate information when required.",
+                                    "Maintain the confidentiality of your account credentials."
+                                ]
+                            },
+                            {
+                                "title": "Intellectual Property",
+                                "content": [
+                                    "All website content, logos, graphics, and text are owned by us unless otherwise stated.",
+                                    "Unauthorized reproduction or distribution is prohibited."
+                                ]
+                            },
+                            {
+                                "title": "Payments & Refunds",
+                                "content": [
+                                    "Payments must be completed before services are provided.",
+                                    "Refunds are subject to our refund policy."
+                                ]
+                            },
+                            {
+                                "title": "Limitation of Liability",
+                                "content": [
+                                    "We are not liable for indirect or consequential damages.",
+                                    "Use of the website is at your own risk."
+                                ]
+                            },
+                            {
+                                "title": "Termination",
+                                "content": [
+                                    "We reserve the right to suspend or terminate access for violations of these terms."
+                                ]
+                            },
+                            {
+                                "title": "Changes to Terms",
+                                "content": [
+                                    "We may update these Terms & Conditions at any time.",
+                                    "Updated terms will be posted on this page."
+                                ]
                             }
                         ]
                     }
@@ -2402,11 +2712,11 @@
                         "footerLegalLinks": [
                             {
                                 "label": "Privacy Policy",
-                                "href": "/privacy"
+                                "href": "/privacypolicy"
                             },
                             {
                                 "label": "Terms & Conditions",
-                                "href": "/terms"
+                                "href": "/termscondition"
                             }
                         ],
                         "footerContact": {

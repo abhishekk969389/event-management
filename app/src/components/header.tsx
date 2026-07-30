@@ -36,7 +36,7 @@ const Header = () => {
 
     return (
         <header className="fixed left-0 top-0 z-50 w-full bg-[#F3F4F6] shadow-sm font-sans">
-            <div className="flex items-center justify-between px-4 md:px-8 lg:px-16 py-2 h-full">
+           <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-20 lg:px-8 xl:px-10">
                 {/* Logo Area */}
                 <div className="flex items-center gap-3 cursor-pointer">
                     {headerData.logoImage ? (
@@ -44,8 +44,8 @@ const Header = () => {
                             <Image
                                 src={headerData.logoImage}
                                 alt={logoObj?.text1 ? `${logoObj.text1}${logoObj.text2 || ''}` : 'Logo'}
-                                width={60}
-                                height={100}
+                                width={55}
+                                height={80}
                                 className="object-contain"
                             />
                             {headerData.logoTag && (
@@ -89,7 +89,7 @@ const Header = () => {
 
                                 {/* Dropdown */}
                                 {item.children && item.children.length > 0 && (
-                                    <ul className="absolute top-full left-0 w-52 mt-2 bg-white shadow-lg rounded-b-md py-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none group-hover:pointer-events-auto">
+                                    <ul className="absolute top-full left-0 w-52 bg-white shadow-lg rounded-b-md py-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 pointer-events-none group-hover:pointer-events-auto">
                                         <div className="absolute -top-2 left-0 w-full h-2" />
                                         {item.children.map((child, childIndex) => (
                                             <li key={childIndex}>
@@ -113,7 +113,7 @@ const Header = () => {
                     {headerData.button?.label && (
                         <button
                             onClick={handleBookNow}
-                            className="bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3.5 px-8 rounded-md transition-colors text-sm tracking-wide hidden sm:block"
+                            className="bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3 px-7 rounded-[14px] transition-colors text-sm tracking-wide hidden sm:block"
                         >
                             {headerData.button.label}
                         </button>
@@ -195,4 +195,3 @@ const Header = () => {
 export default Header;
 
 
-//hello

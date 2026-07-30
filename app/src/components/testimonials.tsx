@@ -89,7 +89,7 @@ const TestimonialsSection = () => {
                 if (!el) return;
                 el.scrollBy({ left: -el.clientWidth, behavior: "smooth" });
               }}
-              className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#d61b58] text-white shadow-md hover:bg-[#b01648]"
+              className="inline-flex md:h-10 md:w-10 lg:h-12 lg:w-12 items-center justify-center rounded-full bg-[#d61b58] text-white shadow-md hover:bg-[#b01648]"
             >
               {renderIcon(prevIcon, "h-5 w-5 text-white")}
             </button>
@@ -115,7 +115,7 @@ const TestimonialsSection = () => {
               >
                 <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                   <div className="flex items-center gap-4">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#d61b58] text-lg font-bold text-white">
+                    <div className="flex md:h-10 md:w-10 lg:h-12 lg:w-12  items-center justify-center rounded-full bg-[#d61b58] md:text-md lg:text-lg font-bold text-white">
                       {item.initials || item.name?.split(" ").map((n) => n[0]).join("")}
                     </div>
                     <div>
