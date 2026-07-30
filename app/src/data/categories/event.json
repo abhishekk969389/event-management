@@ -1514,6 +1514,29 @@
                                 "value": "hello@eventlab.com\nsupport@eventlab.com"
                             }
                         ],
+                        "leftContent": {
+                            "badge": "LET'S PLAN SOMETHING",
+                            "title": "Unforgettable\nTogether",
+                            "description": "Whether it's a corporate event, wedding, or private celebration — we're here to bring your vision to life with creativity and precision.",
+                            "features": [
+                                {
+                                    "icon": "shield",
+                                    "title": "Tailored Experiences",
+                                    "description": "Custom events designed around your goals."
+                                },
+                                {
+                                    "icon": "users",
+                                    "title": "Expert Team",
+                                    "description": "Dedicated professionals ensuring every detail."
+                                }
+                            ],
+                             "cta": {
+                            "label": "Let's Connect",
+                            "href": "/contact",
+                            "icon": "IconArrowRight"
+                        }
+                           
+                        },
                         "form": {
                             "namePlaceholder": "Your Name *",
                             "emailPlaceholder": "Email Address *",
@@ -2104,10 +2127,15 @@
                         "joinTitle": "Want to Join Our Team?",
                         "joinDescription": "We are always looking for passionate, creative, and driven individuals to join our growing family.",
                         "joinButton": {
+                            "label": "Our Teams",
+                            "href": "/about/teams",
+                            "icon": "IconArrowRight"
+                        }, "joinButton1": {
                             "label": "Join Teams",
                             "href": "/contact",
                             "icon": "IconArrowRight"
                         }
+
                     }
                 }
             },

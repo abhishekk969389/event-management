@@ -97,7 +97,7 @@ const Banner = () => {
           )}
 
           {activeSlide.title && (
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[2] sm:leading-[1.04] md:leading-[1.02]">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight sm:leading-[1.04] md:leading-[1.02]">
               {activeSlide.title}
             </h1>
           )}

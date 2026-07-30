@@ -367,6 +367,7 @@ export interface TeamsVariant {
 	joinTitle?: string;
 	joinDescription?: string;
 	joinButton?: Button;
+	joinButton1?: Button;
 }
 
 export interface VisionMissionPoint {
@@ -693,6 +694,27 @@ export interface ContactItem {
 	value?: string;
 }
 
+export interface ContactFeature {
+	icon?: string;
+	title?: string;
+	description?: string;
+}
+
+export interface ContactCta {
+	label?: string;
+	href?: string;
+	icon?: string;
+}
+
+export interface ContactLeftContent {
+	badge?: string;
+	title?: string;
+	description?: string;
+	features?: ContactFeature[];
+	cta?: ContactCta;
+	hours?: string;
+}
+
 export interface ContactForm {
 	namePlaceholder?: string;
 	emailPlaceholder?: string;
@@ -709,6 +731,7 @@ export interface ContactVariant {
 	description?: string;
 	backgroundImage?: string;
 	contactItems?: ContactItem[];
+	leftContent?: ContactLeftContent;
 	breadcrumb?: BreadcrumbItem[];
 	form?: ContactForm;
 }
