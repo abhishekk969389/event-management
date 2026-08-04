@@ -42,7 +42,7 @@ export default function TeamsPage() {
 
             {/* Hero */}
             <section
-                className="relative w-full py-20 overflow-hidden"
+                className="relative w-full py-22 overflow-hidden"
                 style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
             >
                 <div className="absolute inset-0 -z-10">
@@ -55,22 +55,53 @@ export default function TeamsPage() {
                             {data.pretitle}
                         </p>
                     )}
-                    <h1 className="mt-2 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+                    <h1 className="mt-4 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
                         {data.title}
                     </h1>
                     {data.subtitle && (
                         <p className="mt-2  sm:text-xl md:text-2xl text-slate-200 font-medium">
                             {data.subtitle}
                         </p>
+
+                    )}
+                    {data.breadcrumb && (
+                        <nav aria-label="Breadcrumb" className="mt-4">
+                            <ol className="flex items-center justify-center text-sm">
+                                {data.breadcrumb.map((item, index) => {
+                                    const isLast = index === data.breadcrumb!.length - 1;
+
+                                    return (
+                                        <li key={index} className="flex items-center">
+                                            {isLast ? (
+                                                <span className="font-semibold text-white">
+                                                    {item.label}
+                                                </span>
+                                            ) : (
+                                                <Link
+                                                    href={item.href ?? "#"}
+                                                    className="text-slate-200 hover:text-pink-300 transition"
+                                                >
+                                                    {item.label}
+                                                </Link>
+                                            )}
+
+                                            {!isLast && (
+                                                <span className="mx-2 text-pink-300">|</span>
+                                            )}
+                                        </li>
+                                    );
+                                })}
+                            </ol>
+                        </nav>
                     )}
                 </div>
             </section>
 
             {/* Team Members */}
-            <section ref={sectionRef} className="bg-white py-16 lg:py-16">
+            <section ref={sectionRef} className="bg-[#fff5f8] py-16 lg:py-16">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-                  
+
 
                     {data.departments && data.departments.length > 0 && (
                         <div className={`flex flex-wrap justify-center gap-2 mb-12 transition-all duration-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
@@ -78,11 +109,10 @@ export default function TeamsPage() {
                                 <button
                                     key={idx}
                                     onClick={() => setActiveTab(dept.value ?? "all")}
-                               className={`px-5 py-2 rounded-full cursor-pointer border text-xs font-bold uppercase tracking-widest transition-all duration-200 ${
-                                activeTab === dept.value
-                                   ? "border-[#d61b58] bg-[#fce7ef] text-[#b01648] shadow-md shadow-[#d61b58]/20"
-                                    : "border-[#d61b58] text-[#d61b58] hover:bg-[#fce7ef]"
-                                  }`}
+                                    className={`px-5 py-2 rounded-full cursor-pointer border text-xs font-bold uppercase tracking-widest transition-all duration-200 ${activeTab === dept.value
+                                        ? "border-[#d61b58] bg-[#fce7ef] text-[#b01648] shadow-md shadow-[#d61b58]/20"
+                                        : "border-[#d61b58] text-[#d61b58] hover:bg-[#fce7ef]"
+                                        }`}
                                 >
                                     {dept.label}
                                 </button>
@@ -116,10 +146,10 @@ export default function TeamsPage() {
 
                                 {/* Content */}
                                 <div className="flex flex-col flex-1 p-6">
-                                  
+
                                     <h3 className="text-lg font-extrabold text-slate-900">{member.name}</h3>
                                     <p className="text-xs font-semibold uppercase tracking-widest text-[#d61b58] mb-2">{member.role}</p>
-                                   
+
                                     <p className="text-sm text-slate-500 leading-5 flex-1">{member.bio}</p>
 
                                     {/* Divider */}
@@ -158,7 +188,7 @@ export default function TeamsPage() {
 
             {/* Join CTA */}
             {data.joinTitle && (
-                <section className="bg-[#fff5f8] py-16 lg:py-16">
+                <section className=" pt-16 lg:pt-16">
                     <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
                         <div className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-[#fde8ef] text-[#d61b58] mb-6 mx-auto">
                             {renderIcon("IconRocket", "h-8 w-8")}

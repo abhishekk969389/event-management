@@ -11,6 +11,7 @@ import type {
     AwardsPageItem,
     AwardsPagePressLogo,
 } from "../../src/types/event";
+import Link from "next/link";
 
 const renderIcon = (iconName: string | undefined, className: string) => {
     const icons = TablerIcons as unknown as Record<string, React.ComponentType<SVGProps<SVGSVGElement>>>;
@@ -56,7 +57,7 @@ export default function AwardPage() {
         }, { threshold: 0.3 });
         observer.observe(el);
         return () => observer.disconnect();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     useEffect(() => {
@@ -75,7 +76,7 @@ export default function AwardPage() {
 
             {/* Hero */}
             <section
-                className="relative w-full py-20 overflow-hidden"
+                className="relative w-full py-22 overflow-hidden"
                 style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
             >
                 <div className="absolute inset-0 -z-10">
@@ -88,13 +89,43 @@ export default function AwardPage() {
                             {data.pretitle}
                         </p>
                     )}
-                    <h1 className="mt-2 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+                    <h1 className="mt-4 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
                         {data.title}
                     </h1>
                     {data.subtitle && (
                         <p className="mt-2  sm:text-xl md:text-2xl text-slate-200 font-medium">
                             {data.subtitle}
                         </p>
+                    )}
+                    {data.breadcrumb && (
+                        <nav aria-label="Breadcrumb" className="mt-4">
+                            <ol className="flex items-center justify-center text-sm">
+                                {data.breadcrumb.map((item, index) => {
+                                    const isLast = index === data.breadcrumb!.length - 1;
+
+                                    return (
+                                        <li key={index} className="flex items-center">
+                                            {isLast ? (
+                                                <span className="font-semibold text-white">
+                                                    {item.label}
+                                                </span>
+                                            ) : (
+                                                <Link
+                                                    href={item.href ?? "#"}
+                                                    className="text-slate-200 hover:text-pink-300 transition"
+                                                >
+                                                    {item.label}
+                                                </Link>
+                                            )}
+
+                                            {!isLast && (
+                                                <span className="mx-2 text-pink-300">|</span>
+                                            )}
+                                        </li>
+                                    );
+                                })}
+                            </ol>
+                        </nav>
                     )}
                 </div>
             </section>
@@ -141,7 +172,7 @@ export default function AwardPage() {
                 </section>
             )}
 
-                  {/* Animated Stats */}
+            {/* Animated Stats */}
             <section ref={statsRef} className="bg-[#d61b58] py-12">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center text-white">
@@ -159,7 +190,7 @@ export default function AwardPage() {
 
             {/* Trophy Wall — all awards */}
             {data.awards && data.awards.length > 0 && (
-                <section className=" py-16 lg:py-16">
+                <section className=" bg-[#fff5f8] py-16 lg:py-16">
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         <div className="text-center mb-12">
                             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#d61b58] mb-2">
@@ -209,7 +240,7 @@ export default function AwardPage() {
 
             {/* Press / Featured In */}
             {data.pressLogos && data.pressLogos.length > 0 && (
-                <section className="bg-[#fff5f8] py-14">
+                <section className="pt-16">
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         <div className="text-center mb-10">
                             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#d61b58] mb-2">

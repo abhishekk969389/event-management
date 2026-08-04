@@ -83,9 +83,9 @@ const AboutSection = () => {
 
           <div className={`space-y-8 transition-all duration-1000 ${isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'}`}>
             <div className="space-y-5 text-slate-700">
-              {data.desc && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-8">{data.desc}</p>}
-              {data.desc2 && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-8">{data.desc2}</p>}
-              {data.extraDesc && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-8">{data.extraDesc}</p>}
+              {data.desc && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-7 lg:leading-8">{data.desc}</p>}
+              {data.desc2 && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-7 lg:leading-8">{data.desc2}</p>}
+              {data.extraDesc && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-7 lg:leading-8">{data.extraDesc}</p>}
             </div>
 
             <div className="pt-2">

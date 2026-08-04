@@ -30,7 +30,7 @@ export default function OurStory() {
 
             {/* Hero */}
             <section
-                className="relative w-full py-20 overflow-hidden"
+                className="relative w-full py-22 overflow-hidden"
                 style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
             >
                 <div className="absolute inset-0 -z-10">
@@ -38,11 +38,41 @@ export default function OurStory() {
                     <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-[#111111]/10 backdrop-blur-sm" />
                 </div>
                 <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-                    <h1 className="mt-2 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+                    <h1 className="mt-4 text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
                         {data.title}
                     </h1>
                     {data.subtitle && (
                         <p className="mt-2  sm:text-xl md:text-2xl text-white font-medium">{data.subtitle}</p>
+                    )}
+                    {data.breadcrumb && (
+                        <nav aria-label="Breadcrumb" className="mt-4">
+                            <ol className="flex items-center justify-center text-sm">
+                                {data.breadcrumb.map((item, index) => {
+                                    const isLast = index === data.breadcrumb!.length - 1;
+
+                                    return (
+                                        <li key={index} className="flex items-center">
+                                            {isLast ? (
+                                                <span className="font-semibold text-white">
+                                                    {item.label}
+                                                </span>
+                                            ) : (
+                                                <Link
+                                                    href={item.href ?? "#"}
+                                                    className="text-slate-200 hover:text-pink-300 transition"
+                                                >
+                                                    {item.label}
+                                                </Link>
+                                            )}
+
+                                            {!isLast && (
+                                                <span className="mx-2 text-pink-300">|</span>
+                                            )}
+                                        </li>
+                                    );
+                                })}
+                            </ol>
+                        </nav>
                     )}
                 </div>
             </section>
@@ -98,7 +128,7 @@ export default function OurStory() {
 
             {/* Milestones */}
             {data.milestones && data.milestones.length > 0 && (
-                <section className="bg-white py-16 lg:py-16 overflow-hidden">
+                <section className="bg-white pt-16 lg:pt-16 overflow-hidden">
                     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                         <div className="text-center mb-14">
                             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#d61b58] mb-2">Timeline</p>

@@ -11,7 +11,7 @@ export default function EventPage() {
   return (
     <main className="min-h-screen bg-white font-sans text-slate-800">
       <section
-        className="relative w-full overflow-hidden py-20"
+        className="relative w-full overflow-hidden py-22"
         style={heroBackground ? { backgroundImage: `url(${heroBackground})`, backgroundSize: 'cover', backgroundPosition: 'center center', backgroundRepeat: 'no-repeat' } : undefined}
       >
         <div className="absolute inset-0 -z-10">
@@ -24,7 +24,7 @@ export default function EventPage() {
               {data.pretitle}
             </p>
           )}
-          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-3xl md:text-4xl lg:text-5xl">
+          <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-3xl md:text-4xl lg:text-5xl">
             {data.title}
           </h1>
           {data.subtitle && (
@@ -36,6 +36,36 @@ export default function EventPage() {
             <p className="mx-auto mt-4 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">
               {data.description}
             </p>
+          )}
+          {data.breadcrumb && (
+            <nav aria-label="Breadcrumb" className="mt-4">
+              <ol className="flex items-center justify-center text-sm">
+                {data.breadcrumb.map((item, index) => {
+                  const isLast = index === data.breadcrumb!.length - 1;
+
+                  return (
+                    <li key={index} className="flex items-center">
+                      {isLast ? (
+                        <span className="font-semibold text-white">
+                          {item.label}
+                        </span>
+                      ) : (
+                        <Link
+                          href={item.href ?? "#"}
+                          className="text-slate-200 hover:text-pink-300 transition"
+                        >
+                          {item.label}
+                        </Link>
+                      )}
+
+                      {!isLast && (
+                        <span className="mx-2 text-pink-300">|</span>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </nav>
           )}
         </div>
       </section>
@@ -84,7 +114,7 @@ export default function EventPage() {
         </div>
       </section>
 
-            {data.ctaTitle && (
+      {data.ctaTitle && (
         <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 lg:pb-">
           <div className="rounded-[2rem] border bg-gradient-to-r from-[#d61b58] to-[#f04a84] p-8 text-white lg:p-10">
             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
