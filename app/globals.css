@@ -23,7 +23,12 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
   overflow-x: hidden;
-   font-family: "Canela", serif;
+  font-family: "Canela", serif;
+  scroll-snap-type: proximity;
+}
+
+html:focus-within {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -31,6 +36,15 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: rgba(214, 27, 88, 0.2);
+  color: #111827;
 }
 
 .no-scrollbar {

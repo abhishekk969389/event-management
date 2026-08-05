@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+
 import { usePathname, useRouter } from "next/navigation";
 import React, { useState } from "react";
 import Image from "next/image";
@@ -8,12 +9,18 @@ import { getHeaderData } from "../lib/getData";
 import type { HeaderVariant, MenuItem } from "../types/event";
 import { IoIosArrowDown } from "react-icons/io";
 
+
+
 const Header = () => {
     const headerData = getHeaderData() as HeaderVariant;
     const [menuOpen, setMenuOpen] = useState(false);
     const [openMobileSubmenu, setOpenMobileSubmenu] = useState<number | null>(null);
     const router = useRouter();
     const pathname = usePathname();
+    const isActive = (href: string) => {
+        if (href === "/") return pathname === "/";
+        return pathname === href || pathname.startsWith(`${href}/`);
+    };
 
     const logoObj = typeof headerData.logo === "object" && headerData.logo !== null ? headerData.logo : undefined;
 
@@ -34,9 +41,12 @@ const Header = () => {
         router.push("/#contact");
     };
 
+
+
+
     return (
         <header className="fixed left-0 top-0 z-50 w-full bg-[#F3F4F6] shadow-sm font-sans">
-           <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-20 lg:px-8 xl:px-10">
+            <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-20 lg:px-8 xl:px-10">
                 {/* Logo Area */}
                 <div className="flex items-center gap-3 cursor-pointer">
                     {headerData.logoImage ? (
@@ -74,12 +84,27 @@ const Header = () => {
 
                 {/* Desktop Nav */}
                 <nav className="hidden lg:self-stretch lg:flex lg:items-stretch">
-                    <ul className="flex items-stretch gap-8 text-[13px] font-bold text-slate-600 tracking-wider">
+                    <ul className="flex items-stretch gap-8 text-[13px]  font-bold text-slate-600 tracking-wider">
                         {headerData.menu?.map((item: MenuItem, index: number) => (
                             <li key={index} className="relative group flex items-center">
                                 <Link
                                     href={item.href}
-                                    className={`flex items-center gap-1 transition-colors ${item.active ? 'text-[#d61b58]' : 'hover:text-[#d61b58]'}`}
+                                    className={`relative flex items-center gap-1 py-1 transition-colors
+        after:absolute
+        after:left-0
+        after:bottom-0
+        after:h-[2px]
+        after:w-full
+        after:bg-[#d61b58]
+        after:origin-left
+        after:scale-x-0
+        after:transition-transform
+        after:duration-300
+        hover:after:scale-x-100
+        ${isActive(item.href)
+                                            ? "text-[#d61b58] after:scale-x-100"
+                                            : "text-slate-600 hover:text-[#d61b58]"
+                                        }`}
                                 >
                                     {item.label}
                                     {item.children && item.children.length > 0 && (
@@ -95,7 +120,10 @@ const Header = () => {
                                             <li key={childIndex}>
                                                 <Link
                                                     href={child.href}
-                                                    className="block px-4 py-2.5 text-[14px] text-slate-600 hover:text-[#d61b58] hover:bg-slate-50 transition-colors"
+                                                    className={`block px-4 py-2.5 text-[14px] transition-colors ${pathname === child.href
+                                                        ? "text-[#d61b58] bg-slate-50"
+                                                        : "text-slate-600 hover:text-[#d61b58] hover:bg-slate-50"
+                                                        }`}
                                                 >
                                                     {child.label}
                                                 </Link>
@@ -141,7 +169,10 @@ const Header = () => {
                                 <div className="flex items-center justify-between">
                                     <Link
                                         href={item.href}
-                                        className={`block py-2 transition-colors ${item.active ? 'text-[#d61b58]' : 'hover:text-[#d61b58]'}`}
+                                        className={`block py-2 transition-colors ${pathname === item.href
+                                            ? "text-[#d61b58]"
+                                            : "text-slate-600 hover:text-[#d61b58]"
+                                            }`}
                                         onClick={() => !item.children && setMenuOpen(false)}
                                     >
                                         {item.label}
@@ -164,7 +195,10 @@ const Header = () => {
                                             <li key={childIndex}>
                                                 <Link
                                                     href={child.href}
-                                                    className="block py-2 text-[12px] text-slate-500 hover:text-[#d61b58] transition-colors"
+                                                    className={`block py-2 text-[12px] transition-colors ${pathname === child.href
+                                                        ? "text-[#d61b58]"
+                                                        : "text-slate-500 hover:text-[#d61b58]"
+                                                        }`}
                                                     onClick={() => setMenuOpen(false)}
                                                 >
                                                     {child.label}

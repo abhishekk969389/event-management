@@ -199,12 +199,12 @@ export default function TeamsPage() {
                         <p className="text-slate-500 text-sm sm:text-base leading-7 mb-8 max-w-xl mx-auto">
                             {data.joinDescription}
                         </p>
-                        {data.joinButton && (
+                        {data.joinButton1 && (
                             <Link
-                                href={data.joinButton.href ?? "#"}
+                                href={data.joinButton1.href ?? "#"}
                                 className="inline-flex items-center gap-2 bg-[#d61b58] hover:bg-[#b01648] text-white font-bold px-8 py-4 rounded-xl transition-colors text-sm sm:text-base shadow-lg shadow-[#d61b58]/30"
                             >
-                                {data.joinButton.label}
+                                {data.joinButton1.label}
                                 {renderIcon("IconArrowRight", "h-4 w-4")}
                             </Link>
                         )}
