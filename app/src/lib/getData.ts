@@ -28,6 +28,7 @@ import type {
     AwardsPageVariant,
     PrivacyPolicyVariant,
     TermsConditionVariant,
+    TrustVariant,
 } from "../types/event";
 
 const data = eventData as unknown as EventJSON;
@@ -147,4 +148,8 @@ export const getPrivacyPolicyData = (): PrivacyPolicyVariant | undefined => {
 
 export const getTermsConditionData = (): TermsConditionVariant | undefined => {
     return data.Event.sections.TermsCondition?.variants?.EventTermsCondition1;
+};
+
+export const getTrustData = (): TrustVariant | undefined => {
+    return data.Event.sections.Trust?.variants?.EventTrust1;
 };

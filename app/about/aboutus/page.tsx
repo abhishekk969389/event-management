@@ -130,8 +130,9 @@ export default function AboutUsPage() {
               </blockquote>
             )}
           </div>
-
-          <div className={`relative h-80 overflow-hidden rounded-[2rem] shadow-xl shadow-[#d61b58]/10 transition-all duration-700 delay-200 sm:h-[480px] ${isVisible ? "translate-x-0 opacity-100" : "translate-x-8 opacity-0"}`}>
+           
+        
+          <div className={` relative h-80 overflow-hidden rounded-[2rem] shadow-xl shadow-[#d61b58]/10 transition-all duration-700 delay-200 sm:h-[350px] ${isVisible ? "translate-x-0 opacity-100" : "translate-x-8 opacity-0"}`}>
             {data.image && (
               <Image
                 src={data.image}
@@ -142,6 +143,41 @@ export default function AboutUsPage() {
               />
             )}
             <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
+          </div>
+        </div>
+        <div className="mx-auto mt-10 grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
+          {/* Left Image */}
+           <div className={`relative h-80 overflow-hidden rounded-[2rem] shadow-xl shadow-[#d61b58]/10 transition-all duration-700 delay-200 sm:h-[350px] ${isVisible ? "translate-x-0 opacity-100" : "translate-x-8 opacity-0"}`}>
+            {data.image2 && (
+              <Image
+                src={data.image2}
+                alt={data.image2Alt ?? "About us"}
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            )}
+
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
+          </div>
+
+          {/* Right Content */}
+           <div className={`space-y-6 transition-all duration-700 ${isVisible ? "translate-x-0 opacity-100" : "-translate-x-8 opacity-0"}`}>
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#d61b58]">
+              {data.pretitle}
+            </p>
+
+            {data.description && (
+              <p className="text-sm sm:text-base leading-7 text-slate-500">{data.description1}</p>
+            )}
+            {data.description2 && (
+              <p className="text-sm sm:text-base leading-7 text-slate-500">{data.description3}</p>
+            )}
+            {data.quote && (
+              <blockquote className="rounded-2xl border-l-4 border-[#d61b58] bg-[#fff5f8] p-5 text-lg italic text-slate-700">
+                “{data.quoteRole}”
+              </blockquote>
+            )}
           </div>
         </div>
       </section>
@@ -188,6 +224,51 @@ export default function AboutUsPage() {
           </div>
         </section>
       )}
+
+
+
+      <section className=" pt-16 lg:pt-16">
+  <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div className="overflow-hidden rounded-[2rem] bg-gradient-to-r from-[#d61b58] to-[#f04a84] px-6 py-10 sm:px-10 lg:px-14">
+      <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
+
+        {/* Left Content */}
+        <div className="max-w-3xl">
+          {data.cta?.pretitle && (
+            <p className="text-sm font-bold uppercase tracking-[0.35em] text-[#FFFFFF]">
+              {data.cta.pretitle}
+            </p>
+          )}
+
+          <h2 className="mt-3 text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-4xl">
+            {data.cta?.title}
+          </h2>
+
+          {data.cta?.description && (
+            <p className="mt-4 max-w-2xl text-base leading-6 text-slate-200">
+              {data.cta.description}
+            </p>
+          )}
+        </div>
+
+        {/* Right Button */}
+        {data.cta?.button && (
+          <a
+            href={data.cta.button.href}
+            className="group inline-flex h-14 shrink-0 items-center justify-center rounded-full bg-[#FFFFFF] px-7 text-base font-semibold text-[#d61b58] transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#d61b58]/40"
+          >
+            <span>{data.cta.button.label}</span>
+
+            <span className="ml-3 flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition-transform duration-300 group-hover:translate-x-1">
+              {renderIcon(data.cta.button.icon, "h-5 w-5")}
+            </span>
+          </a>
+        )}
+
+      </div>
+    </div>
+  </div>
+</section>
     </main>
   );
 }

@@ -211,12 +211,20 @@
                         "pretitle": "About",
                         "title": "About Events",
                         "subtitle": "Elegant Events Delivered",
-                        "desc": "We create unforgettable events with creativity, precision, and passion. From weddings and corporate gatherings to birthdays and private celebrations, our experienced team manages every detail seamlessly. We transform your ideas into extraordinary for years to come.",
-                        "desc2": "At our event management company, we believe every celebration deserves to be extraordinary. With years of experience in planning weddings, corporate events, birthday parties, social gatherings, and private celebrations, we handle every detail with creativity, precision, and professionalism. From venue selection and elegant decorations to catering, entertainment, photography, and on-site coordination, our dedicated team ensures a seamless experience from start to finish. We work closely.",
+                        "desc": "We create unforgettable events with creativity, precision, and passion. From weddings and corporate gatherings to birthdays weddings, corporate events, birthday parties, social gatherings and private celebrations.",
+                        "desc2": "At our event management company, we believe every celebration deserves to be extraordinary. With years of experience in planning weddings, corporate events, birthday parties, social gatherings, and private celebrations, we handle every detail with creativity, precision, and professionalism. From venue selection and elegant decorations to catering, entertainment create unforgettable events with creativity, precision, and passion.",
                         "backgroundImage": "/event/about.jpg",
                         "backgroundImageTitle": "Business office",
                         "sideImage": "/event/about.jpg",
                         "sideImageTitle": "Business design",
+                        "image2": "/event/corporateabout.jpg",
+                        "image2Alt": "Event Decoration",
+                        "stats1": [
+                            {
+                                "value": "10+",
+                                "label": "Years Experience"
+                            }
+                        ],
                         "features": [
                             {
                                 "icon": "IconUsers",
@@ -527,153 +535,153 @@
                         ]
                     }
                 }
-            },
-            "Footer": {
-                "variants": {
-                    "BusinessFooter1": {
-                        "logo": "Gen-z",
-                        "logoImage": "/categories/business/template1/app_logo.png",
-                        "logoImageTitle": "· GEN-Z ·",
-                        "desc": "GEN-Z",
-                        "footerBackgroundType": "solid",
-                        "footerBackgroundColor": "#f4f2ef",
-                        "footerTextColor": "#111827",
-                        "footerMutedTextColor": "#6b7280",
-                        "footerSocialLinks": [
-                            {
-                                "label": "facebook",
-                                "href": "#"
-                            },
-                            {
-                                "label": "instagram",
-                                "href": "#"
-                            },
-                            {
-                                "label": "twitter",
-                                "href": "#"
-                            },
-                            {
-                                "label": "linkedin",
-                                "href": "#"
-                            }
-                        ],
-                        "footerColumns": [
-                            {
-                                "title": "Pages",
-                                "links": [
-                                    {
-                                        "label": "Home",
-                                        "href": "#"
-                                    },
-                                    {
-                                        "label": "About",
-                                        "href": "#about"
-                                    },
-                                    {
-                                        "label": "Service",
-                                        "href": "#service"
-                                    },
-                                    {
-                                        "label": "Gallery",
-                                        "href": "#gallery"
-                                    },
-                                    {
-                                        "label": "Contact",
-                                        "href": "#contact"
-                                    }
-                                ]
-                            }
-                        ],
-                        "footerContact": {
-                            "location": "India",
-                            "email": "hello@example.com",
-                            "phone": "0000 0000 00"
+            }
+        },
+        "Footer": {
+            "variants": {
+                "BusinessFooter1": {
+                    "logo": "Gen-z",
+                    "logoImage": "/categories/business/template1/app_logo.png",
+                    "logoImageTitle": "· GEN-Z ·",
+                    "desc": "GEN-Z",
+                    "footerBackgroundType": "solid",
+                    "footerBackgroundColor": "#f4f2ef",
+                    "footerTextColor": "#111827",
+                    "footerMutedTextColor": "#6b7280",
+                    "footerSocialLinks": [
+                        {
+                            "label": "facebook",
+                            "href": "#"
                         },
-                        "footerLegalLinks": [
-                            {
-                                "label": "Privacy Policy",
-                                "href": "#privacy"
-                            },
-                            {
-                                "label": "Terms",
-                                "href": "#terms"
-                            }
-                        ],
-                        "whatsappLink": "https://api.whatsapp.com/send?phone=962786336414",
-                        "callLink": "tel:+919876543210",
-                        "copyrightText": "Copyright 2026. All rights reserved."
+                        {
+                            "label": "instagram",
+                            "href": "#"
+                        },
+                        {
+                            "label": "twitter",
+                            "href": "#"
+                        },
+                        {
+                            "label": "linkedin",
+                            "href": "#"
+                        }
+                    ],
+                    "footerColumns": [
+                        {
+                            "title": "Pages",
+                            "links": [
+                                {
+                                    "label": "Home",
+                                    "href": "#"
+                                },
+                                {
+                                    "label": "About",
+                                    "href": "#about"
+                                },
+                                {
+                                    "label": "Service",
+                                    "href": "#service"
+                                },
+                                {
+                                    "label": "Gallery",
+                                    "href": "#gallery"
+                                },
+                                {
+                                    "label": "Contact",
+                                    "href": "#contact"
+                                }
+                            ]
+                        }
+                    ],
+                    "footerContact": {
+                        "location": "India",
+                        "email": "hello@example.com",
+                        "phone": "0000 0000 00"
                     },
-                    "BusinessFooter2": {
-                        "logoImage": "/etacard.png",
-                        "logoImageTitle": "LaunchCo Advisory logo",
-                        "desc": "Editable website content powered by one category and template JSON file.",
-                        "footerColumns": [
-                            {
-                                "title": "Pages",
-                                "links": [
-                                    {
-                                        "label": "Home",
-                                        "href": "#"
-                                    },
-                                    {
-                                        "label": "About",
-                                        "href": "#about"
-                                    },
-                                    {
-                                        "label": "Service",
-                                        "href": "#service"
-                                    },
-                                    {
-                                        "label": "Gallery",
-                                        "href": "#gallery"
-                                    },
-                                    {
-                                        "label": "Contact",
-                                        "href": "#contact"
-                                    }
-                                ]
-                            },
-                            {
-                                "title": "Sections",
-                                "links": [
-                                    {
-                                        "label": "Listings",
-                                        "href": "#"
-                                    },
-                                    {
-                                        "label": "Services",
-                                        "href": "#"
-                                    },
-                                    {
-                                        "label": "Programs",
-                                        "href": "#"
-                                    },
-                                    {
-                                        "label": "FAQ",
-                                        "href": "#faq"
-                                    }
-                                ]
-                            }
-                        ],
-                        "footerContact": {
-                            "location": "India",
-                            "email": "hello@example.com",
-                            "phone": "+91 98765 43210"
+                    "footerLegalLinks": [
+                        {
+                            "label": "Privacy Policy",
+                            "href": "#privacy"
                         },
-                        "footerLegalLinks": [
-                            {
-                                "label": "Privacy Policy",
-                                "href": "#privacy"
-                            },
-                            {
-                                "label": "Terms",
-                                "href": "#terms"
-                            }
-                        ],
-                        "whatsappLink": "https://api.whatsapp.com/send?phone=962786336414",
-                        "callLink": "tel:+919876543210",
-                        "copyrightText": "Copyright 2026. All rights reserved."
-                    }
+                        {
+                            "label": "Terms",
+                            "href": "#terms"
+                        }
+                    ],
+                    "whatsappLink": "https://api.whatsapp.com/send?phone=962786336414",
+                    "callLink": "tel:+919876543210",
+                    "copyrightText": "Copyright 2026. All rights reserved."
+                },
+                "BusinessFooter2": {
+                    "logoImage": "/etacard.png",
+                    "logoImageTitle": "LaunchCo Advisory logo",
+                    "desc": "Editable website content powered by one category and template JSON file.",
+                    "footerColumns": [
+                        {
+                            "title": "Pages",
+                            "links": [
+                                {
+                                    "label": "Home",
+                                    "href": "#"
+                                },
+                                {
+                                    "label": "About",
+                                    "href": "#about"
+                                },
+                                {
+                                    "label": "Service",
+                                    "href": "#service"
+                                },
+                                {
+                                    "label": "Gallery",
+                                    "href": "#gallery"
+                                },
+                                {
+                                    "label": "Contact",
+                                    "href": "#contact"
+                                }
+                            ]
+                        },
+                        {
+                            "title": "Sections",
+                            "links": [
+                                {
+                                    "label": "Listings",
+                                    "href": "#"
+                                },
+                                {
+                                    "label": "Services",
+                                    "href": "#"
+                                },
+                                {
+                                    "label": "Programs",
+                                    "href": "#"
+                                },
+                                {
+                                    "label": "FAQ",
+                                    "href": "#faq"
+                                }
+                            ]
+                        }
+                    ],
+                    "footerContact": {
+                        "location": "India",
+                        "email": "hello@example.com",
+                        "phone": "+91 98765 43210"
+                    },
+                    "footerLegalLinks": [
+                        {
+                            "label": "Privacy Policy",
+                            "href": "#privacy"
+                        },
+                        {
+                            "label": "Terms",
+                            "href": "#terms"
+                        }
+                    ],
+                    "whatsappLink": "https://api.whatsapp.com/send?phone=962786336414",
+                    "callLink": "tel:+919876543210",
+                    "copyrightText": "Copyright 2026. All rights reserved."
                 }
             }
         }
@@ -765,7 +773,7 @@
                         "description": "",
                         "heroImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Luxury event decoration",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1177,7 +1185,7 @@
                             }
                         ],
                         "backgroundImage": "/event/sectionmainbg.jpg",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1228,7 +1236,7 @@
                         "description": "Stories to help you plan unforgettable events.",
                         "buttonLabel": "Read More",
                         "heroBackground": "/event/sectionmainbg.jpg",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1317,7 +1325,7 @@
                         "author": "Event Studio Team",
                         "date": "May 20, 2025",
                         "readTime": "5 min read",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1416,7 +1424,7 @@
                         "heroBackground": "/event/sectionmainbg.jpg",
                         "featuredImage": "/event/blog1.jpg",
                         "featuredImageAlt": "Elegant event design",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1487,7 +1495,7 @@
                         "subtitle": "Let’s Plan Something Extraordinary",
                         "description": "Ask a question, we’re always here to listen and help.",
                         "backgroundImage": "/event/sectionmainbg.jpg",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1530,12 +1538,11 @@
                                     "description": "Dedicated professionals ensuring every detail."
                                 }
                             ],
-                             "cta": {
-                            "label": "Let's Connect",
-                            "href": "/contact",
-                            "icon": "IconArrowRight"
-                        }
-                           
+                            "cta": {
+                                "label": "Let's Connect",
+                                "href": "/contact",
+                                "icon": "IconArrowRight"
+                            }
                         },
                         "form": {
                             "namePlaceholder": "Your Name *",
@@ -1660,7 +1667,7 @@
                         "backgroundimage": "/event/sectionmainbg.jpg",
                         "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Awards and Recognition",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1801,7 +1808,7 @@
                         "backgroundimage": "/event/sectionmainbg.jpg",
                         "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Global Event Experience",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -1880,7 +1887,7 @@
                         "backgroundimage": "/event/sectionmainbg.jpg",
                         "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Careers at EventLab",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -2130,12 +2137,12 @@
                             "label": "Our Teams",
                             "href": "/about/teams",
                             "icon": "IconArrowRight"
-                        }, "joinButton1": {
+                        },
+                        "joinButton1": {
                             "label": "Join Teams",
                             "href": "/contact",
                             "icon": "IconArrowRight"
                         }
-
                     }
                 }
             },
@@ -2360,12 +2367,18 @@
                         "pretitle": "",
                         "title": "ABOUT US",
                         "subtitle": "Crafting unforgettable events, thoughtfully.",
-                        "description": "From intimate weddings to large-scale corporate events, we specialize in planning memorable experiences with precision and creativity. Our dedicated team handles every detail with care, ensuring seamless coordination, elegant execution, and stress-free event management. We are committed to turning your vision into unforgettable moments that leave a lasting impression.",
-                        "description2": "We focus on the experience from first conversation to final applause, ensuring every guest feels welcomed and every moment feels effortless From intimate weddings to large-scale corporate events, we specialize in planning memorable experiences with precision and creativity. Our dedicated team handles every detail with care, ensuring seamless coordination, elegant execution, and stress-free event management. We are committed to turning your vision into unforgettable moments that leave a lasting impression.",
+                        "description1": "Every successful event begins with thoughtful planning, creative ideas, and a dedicated team committed to delivering exceptional experiences We focus on the experience from.",
+                        "description": "From intimate weddings to large-scale corporate events, we specialize in planning memorable experiences with precision and creativity. Our dedicated team handles every detail with care, ensuring seamless coordination, elegant execution, and stress-free event management. We are committed to turning.",
+                        "description2": "We focus on the experience from the first conversation to the final applause, ensuring every guest feels welcomed and every moment feels effortless. Our collaborative approach allows us to create unique celebrations that truly reflect your vision and personality.",
+                        "description3": "With years of experience, trusted vendor partnerships, and a passion for excellence, we continue to deliver We focus on the experience from the first conversation to the final applause, ensuring every guest feels welcomed and every.",
                         "backgroundImage": "/event/sectionmainbg.jpg",
                         "image": "/event/aboutsection.jpg",
                         "imageAlt": "Event planning team",
+                        "image2": "/event/corporateabout.jpg",
+                        "image2Alt": "Event decoration and celebration",
                         "quote": "Every event has a story — we make sure yours is unforgettable.",
+                        "quoteAuthor": "Event Management Team",
+                        "quoteRole": "Creative Event Specialists",
                         "breadcrumb": [
                             {
                                 "label": "Home",
@@ -2414,7 +2427,17 @@
                                 "title": "Flawless Planning",
                                 "desc": "Clear timelines, strong logistics, and beautiful execution."
                             }
-                        ]
+                        ],
+                        "cta": {
+                            "pretitle": "NEXT STEP",
+                            "title": "Ready to Plan Your Next Unforgettable Event?",
+                            "description": "Share your event vision, preferred date, and requirements — our experienced planners will create a personalized plan and guide you every step of the way.",
+                            "button": {
+                                "label": "Contact Our Team",
+                                "href": "/contact",
+                                "icon": "IconArrowRight"
+                            }
+                        }
                     }
                 }
             },
@@ -2426,7 +2449,7 @@
                         "description": "From planning guidance to last-minute coordination.",
                         "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroSubtitle": "Fast response • thoughtful care • expert guidance",
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -2478,7 +2501,7 @@
                             "subtitle": "Your privacy is important to us.",
                             "backgroundImage": "/event/sectionmainbg.jpg"
                         },
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"
@@ -2570,7 +2593,7 @@
                             "subtitle": "Please read these terms carefully before using our services.",
                             "backgroundImage": "/event/sectionmainbg.jpg"
                         },
-                         "breadcrumb": [
+                        "breadcrumb": [
                             {
                                 "label": "Home",
                                 "href": "/"

@@ -34,7 +34,7 @@ const AboutSection = () => {
   const cardStat = stats[0];
 
   return (
-    <section ref={sectionRef} className="relative w-full bg-[#fff5f8] py-16 overflow-hidden">
+    <section ref={sectionRef} className="relative w-full bg-[#fff5f8] py-16  overflow-hidden">
       {data.backgroundImage && (
         <div className="pointer-events-none absolute inset-0 -z-10 opacity-20">
           <Image src={data.backgroundImage} alt={data.backgroundImageTitle ?? 'Background'} fill className="object-cover" sizes="100vw" />
@@ -45,7 +45,7 @@ const AboutSection = () => {
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-6 text-center lg:mb-12">
           {data.pretitle && (
-            <p className="inline-flex items-center rounded-full bg-[#fff1f5] px-3 py-1 text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] text-[#d61b58]">
+            <p className="inline-flex  mt-0 md:mt-4 items-center rounded-full bg-[#fff1f5] px-3 py-1 text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] text-[#d61b58]">
               {data.pretitle}
             </p>
           )}
@@ -61,7 +61,7 @@ const AboutSection = () => {
 
         <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] items-center">
           <div className="relative">
-            <div className={`relative h-[22rem] sm:h-[26rem] md:h-[30rem] lg:h-[36rem] w-full overflow-hidden rounded-[2rem] bg-[#fdf2f7] shadow-xl shadow-[#d61b58]/10 transition-transform duration-1000 ${isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'}`}>
+            <div className={`relative h-[18rem] sm:h-[20rem] md:h-[22rem] lg:h-[24rem] w-full overflow-hidden rounded-[2rem] bg-[#fdf2f7] shadow-xl shadow-[#d61b58]/10 transition-transform duration-1000 ${isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'}`}>
               {data.sideImage ? (
                 <Image
                   src={data.sideImage}
@@ -83,12 +83,12 @@ const AboutSection = () => {
 
           <div className={`space-y-8 transition-all duration-1000 ${isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'}`}>
             <div className="space-y-5 text-slate-700">
-              {data.desc && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-7 lg:leading-8">{data.desc}</p>}
-              {data.desc2 && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-7 lg:leading-8">{data.desc2}</p>}
-              {data.extraDesc && <p className="text-sm sm:text-base md:text-lg leading-7 md:leading-7 lg:leading-8">{data.extraDesc}</p>}
+              {data.desc && <p className="text-sm text-justify sm:text-base md:text-md leading-6 md:leading-6 lg:leading-6">{data.desc}</p>}
+              {data.desc2 && <p className="text-sm  text-justify sm:text-base md:text-md leading-6 md:leading-6 lg:leading-6">{data.desc2}</p>}
+              {data.extraDesc && <p className="text-sm sm:text-base md:text-lg leading-6 md:leading-6 lg:leading-6">{data.extraDesc}</p>}
             </div>
 
-            <div className="pt-2">
+            <div className="">
               {primaryButton ? (
                 <Link
                   href={primaryButton.href ?? '#'}
@@ -104,6 +104,7 @@ const AboutSection = () => {
               )}
             </div>
           </div>
+          
         </div>
       </div>
     </section>
