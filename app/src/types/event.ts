@@ -7,6 +7,21 @@ export type Button = {
 	icon?: string;
 };
 
+export interface BannerSection {
+	pretitle?: string;
+	title?: string;
+	subtitle?: string;
+	backgroundImage?: string;
+	breadcrumb?: BreadcrumbItem[];
+	ctaLabel?: string;
+	ctaHref?: string;
+	hero?: {
+		title?: string;
+		subtitle?: string;
+		backgroundImage?: string;
+	};
+}
+
 export type MenuItem = {
 	label: string;
 	href: string;
@@ -814,17 +829,47 @@ export interface Sections {
 	Trust?: {
 		variants: Record<string, TrustVariant>;
 	};
+	EventCategoryDetails?: {
+		variants: Record<string, EventDetailVariant>;
+	};
 	// Allow other sections not explicitly typed
 	[key: string]: unknown;
 }
 
+export interface TemplateComponentItem {
+    key: string;
+    component: string;
+}
+
+export interface TemplatePage {
+    expand?: string;
+    components: TemplateComponentItem[];
+}
+
+export interface TemplateData {
+    shared?: Record<string, string>;
+    pages?: Record<string, TemplatePage>;
+    // [key: string]: any;
+}
+
+export interface TemplateComponentItem {
+    key: string;
+    component: string;
+}
+
+export interface TemplatePage {
+    expand?: string;
+    components: TemplateComponentItem[];
+}
+
+
 export interface CategoryData {
-	sections: Sections;
+    templateComponents?: Record<string, TemplateData>;
+    sections: Sections;
 }
 
 export interface EventJSON {
-	Business: CategoryData;
-	Event: CategoryData;
+    Event: CategoryData;
 }
 
 
@@ -880,7 +925,7 @@ export interface TermsConditionVariant {
 
 export interface BreadcrumbItem {
 	label: string;
-	href: string;
+	href?: string;
 }
 
 
@@ -903,4 +948,32 @@ export interface AboutUsPageCTA {
 	title?: string;
 	description?: string;
 	button?: Button;
+}
+
+export interface EventDetailFeature {
+	icon?: string;
+	title?: string;
+	description?: string;
+}
+
+export interface EventDetailPackage {
+	name?: string;
+	price?: string;
+	description?: string;
+	features?: string[];
+}
+
+export interface EventDetailVariant {
+	pretitle?: string;
+	title?: string;
+	description?: string;
+	backgroundImage?: string;
+	heroImage?: string;
+	introTitle?: string;
+	introDescription?: string;
+	features?: EventDetailFeature[];
+	packagesTitle?: string;
+	packagesDescription?: string;
+	packages?: EventDetailPackage[];
+	breadcrumb?: BreadcrumbItem[];
 }

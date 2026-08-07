@@ -1,10 +1,10 @@
 
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Header from "./src/components/header";
-import Footer from "./src/components/footer";
-import PageTransition from "./src/components/page-transition";
-import SmoothScroll from "./src/components/scroll-enhancer";
+import Header from "./src/ui/header";
+import Footer from "./src/ui/footer";
+import PageTransition from "./src/ui/page-transition";
+import SmoothScroll from "./src/ui/scroll-enhancer";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
