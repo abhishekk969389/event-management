@@ -1,8 +1,277 @@
 {
-    "Business": {
+    "Event": {
+        "templateComponents": {
+            "template-1": {
+                "shared": {
+                    "Header": "EventHeader1",
+                    "Footer": "EventFooter1"
+                },
+                "pages": {
+                    "home": {
+                        "components": [
+                            {
+                                "key": "Banner",
+                                "component": "BusinessBanner2"
+                            },
+                            {
+                                "key": "EventCategories",
+                                "component": "EventCategories1"
+                            },
+                            {
+                                "key": "PopularEvents",
+                                "component": "PopularEvents1"
+                            },
+                            {
+                                "key": "WhyChooseUs",
+                                "component": "EventWhyChooseUs1"
+                            },
+                            {
+                                "key": "Schedule",
+                                "component": "Schedule1"
+                            },
+                            {
+                                "key": "Speakers",
+                                "component": "Speakers1"
+                            },
+                            {
+                                "key": "About",
+                                "component": "BusinessAbout1"
+                            },
+                            {
+                                "key": "Trust",
+                                "component": "EventTrust1"
+                            },
+                            {
+                                "key": "Testimonial",
+                                "component": "BusinessTestimonial1"
+                            },
+                            {
+                                "key": "FAQ",
+                                "component": "EventFAQ1"
+                            }
+                        ]
+                    },
+                    "about": {
+                        "components": [
+                            {
+                                "key": "AboutUsPage",
+                                "component": "EventAboutUsPage1"
+                            }
+                        ]
+                    },
+                    "our-story": {
+                        "components": [
+                            {
+                                "key": "OurStory",
+                                "component": "EventOurStory1"
+                            }
+                        ]
+                    },
+                    "vision": {
+                        "components": [
+                            {
+                                "key": "VisionMission",
+                                "component": "EventVisionMission1"
+                            }
+                        ]
+                    },
+                    "teams": {
+                        "components": [
+                            {
+                                "key": "Teams",
+                                "component": "EventTeams1"
+                            }
+                        ]
+                    },
+                    "awards": {
+                        "components": [
+                            {
+                                "key": "AwardsPage",
+                                "component": "EventAwardsPage1"
+                            }
+                        ]
+                    },
+                    "gallery": {
+                        "components": [
+                            {
+                                "key": "Gallery",
+                                "component": "EventGallery1"
+                            }
+                        ]
+                    },
+                    "blog": {
+                        "components": [
+                            {
+                                "key": "Blog",
+                                "component": "EventBlog1"
+                            }
+                        ]
+                    },
+                    "blog-detail": {
+                        "expand": "blogItems",
+                        "components": [
+                            {
+                                "key": "BlogDetails",
+                                "component": "EventBlogDetails1"
+                            }
+                        ]
+                    },
+                    "contact": {
+                        "components": [
+                            {
+                                "key": "Contact",
+                                "component": "EventContact1"
+                            }
+                        ]
+                    },
+                    "careers": {
+                        "components": [
+                            {
+                                "key": "Careers",
+                                "component": "EventCareers1"
+                            }
+                        ]
+                    },
+                    "support": {
+                        "components": [
+                            {
+                                "key": "Support",
+                                "component": "EventSupport1"
+                            }
+                        ]
+                    },
+                    "privacy": {
+                        "components": [
+                            {
+                                "key": "PrivacyPolicy",
+                                "component": "EventPrivacyPolicy1"
+                            }
+                        ]
+                    },
+                    "terms": {
+                        "components": [
+                            {
+                                "key": "TermsCondition",
+                                "component": "EventTermsCondition1"
+                            }
+                        ]
+                    },
+                    "global-presence": {
+                        "components": [
+                            {
+                                "key": "GlobalPresence",
+                                "component": "EventGlobalPresence1"
+                            }
+                        ]
+                    },
+                    "case-study": {
+                        "components": [
+                            {
+                                "key": "CaseStudy",
+                                "component": "EventCaseStudy1"
+                            }
+                        ]
+                    }
+                }
+            },
+            "template-2": {
+                "Header": "BusinessHeader1",
+                "Banner": "BusinessBanner1",
+                "EventCategories": "EventCategories1",
+                "PopularEvents": "PopularEvents1",
+                "WhyChooseUs": "EventWhyChooseUs1",
+                "Schedule": "Schedule2",
+                "Speakers": "Speakers1",
+                "About": "BusinessAbout1",
+                "Testimonial": "BusinessTestimonial1",
+                "FAQ": "EventFAQ1",
+                "Footer": "EventFooter1"
+            },
+            "template-3": {
+                "Header": "BusinessHeader2",
+                "Banner": "BusinessBanner2",
+                "EventCategories": "EventCategories1",
+                "PopularEvents": "PopularEvents1",
+                "WhyChooseUs": "EventWhyChooseUs1",
+                "Schedule": "Schedule3",
+                "Speakers": "Speakers1",
+                "About": "BusinessAbout2",
+                "Testimonial": "BusinessTestimonial2",
+                "FAQ": "EventFAQ1",
+                "Footer": "EventFooter1"
+            }
+        },
         "sections": {
             "Header": {
                 "variants": {
+                    "EventHeader1": {
+                        "logoImage": "/event/logoo.png",
+                        "logoTag": "Events",
+                        "logo": {
+                            "text1": "E",
+                            "text2": "vent",
+                            "text3": "L",
+                            "text4": "ab"
+                        },
+                        "menu": [
+                            {
+                                "label": "HOME",
+                                "href": "/",
+                                "badge": "02",
+                                "active": true
+                            },
+                            {
+                                "label": "ABOUT",
+                                "href": "/src/pages/aboutus",
+                                "children": [
+                                    {
+                                        "label": "Our Story",
+                                        "href": "/src/pages/ourstory"
+                                    },
+                                    {
+                                        "label": "Vision & Mission",
+                                        "href": "/src/pages/vision"
+                                    },
+                                    {
+                                        "label": "Our Team",
+                                        "href": "/src/pages/teams"
+                                    },
+                                    {
+                                        "label": "Awards & Recognition",
+                                        "href": "/src/pages/award"
+                                    },
+                                    {
+                                        "label": "Global Presence",
+                                        "href": "/src/pages/globalpresence"
+                                    },
+                                    {
+                                        "label": " Careers",
+                                        "href": "/src/pages/careers"
+                                    }
+                                ]
+                            },
+                            {
+                                "label": "EVENTS",
+                                "href": "/src/pages/event"
+                            },
+                            {
+                                "label": "GALLERY",
+                                "href": "/src/pages/gallery"
+                            },
+                            {
+                                "label": "BLOG",
+                                "href": "/src/pages/blog"
+                            },
+                            {
+                                "label": "CONTACT",
+                                "href": "/src/pages/contact"
+                            }
+                        ],
+                        "button": {
+                            "label": "Book Now",
+                            "href": "/src/pages/contact"
+                        }
+                    },
                     "BusinessHeader1": {
                         "logoImage": "/categories/business/template1/app_logo.png",
                         "logo": "Gen-z",
@@ -71,699 +340,6 @@
                     }
                 }
             },
-            "Banner": {
-                "variants": {
-                    "BusinessBanner1": {
-                        "backgroundImage": "/event/ban1.jpg",
-                        "backgroundImageTitle": "Summer Collection Campaign",
-                        "bannerHeight": 100,
-                        "pretitle": "The New Season",
-                        "title": "Exceptional Event Planning For Every Special Occasion Today.",
-                        "desc": "Creating unforgettable weddings, corporate events creative planning, flawless execution, and personalized experiences tailored to your vision.",
-                        "buttons": [
-                            {
-                                "label": "Book Event",
-                                "href": "/contact",
-                                "variant": "primary"
-                            },
-                            {
-                                "label": "View Plan",
-                                "href": "/event",
-                                "variant": "secondary"
-                            }
-                        ],
-                        "bannerSlides": [
-                            {
-                                "image": "/event/banner3.jpg",
-                                "video": "/categories/business/video.mp4",
-                                "alt": "Business website",
-                                "title": "Clear service pages",
-                                "desc": "Explain your services with strong sections and simple editing.",
-                                "button": {
-                                    "label": "Book Event",
-                                    "href": "/contact",
-                                    "variant": "primary"
-                                }
-                            },
-                            {
-                                "image": "/event/slideban2.jpg",
-                                "video": "/categories/business/video.mp4",
-                                "alt": "Business operations",
-                                "title": "Proof-led company pages",
-                                "desc": "Show results, offers, and conversion paths in one place.",
-                                "button": {
-                                    "label": "Book Event",
-                                    "href": "/contact",
-                                    "variant": "primary"
-                                }
-                            }
-                        ]
-                    },
-                    "BusinessBanner2": {
-                        "backgroundImage": "/event/banner.jpg",
-                        "backgroundImageTitle": "Business growth team",
-                        "backgroundVideo": "/event/video.mp4",
-                        "bannerBackgroundMode": "video",
-                        "bannerHeight": 80,
-                        "badge": "Built to perform",
-                        "decorativeNumber": "02",
-                        "pretitle": "Celebrate Every Special Moment",
-                        "title": "Turn ambitious business ideas into measurable growth.",
-                        "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
-                        "buttons": [
-                            {
-                                "label": "Book Event",
-                                "href": "/contact",
-                                "variant": "primary"
-                            },
-                            {
-                                "label": "View Plan",
-                                "href": "/event",
-                                "variant": "secondary"
-                            }
-                        ],
-                        "bannerSlides": [
-                            {
-                                "image": "/event/ban2.jpg",
-                                "video": "/event/video.mp4",
-                                "alt": "Business growth strategy",
-                                "title": "Exceptional Event Planning For Every Special Occasion Today.",
-                                "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
-                                "button": {
-                                    "label": "Book Event",
-                                    "href": "/contact",
-                                    "variant": "primary"
-                                }
-                            },
-                            {
-                                "image": "/event/banner6.jpg",
-                                "video": "/event/video.mp4",
-                                "alt": "Modern business workspace",
-                                "title": "Crafting Extraordinary Experiences For Every Grand Occasion.",
-                                "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
-                                "button": {
-                                    "label": "Book Event",
-                                    "href": "/contact",
-                                    "variant": "secondary"
-                                }
-                            },
-                            {
-                                "image": "/event/ban1.jpg",
-                                "video": "/event/video.mp4",
-                                "alt": "Elegant event celebration",
-                                "title": "Delivering Flawless Events from Concept Celebration.",
-                                "desc": "Create immersive moments with thoughtful design, expert coordination, and memorable execution.",
-                                "button": {
-                                    "label": "Book Event",
-                                    "href": "/contact",
-                                    "variant": "secondary"
-                                }
-                            }
-                        ]
-                    }
-                }
-            },
-            "Marquee": {
-                "variants": {
-                    "BusinessMarquee1": {
-                        "text": [
-                            "NIKE",
-                            "ADDIDAS",
-                            "RED-TAPE",
-                            "ALLEN-SOLLY",
-                            "PUMA · ZUDIO · BEWAKOF"
-                        ]
-                    },
-                    "BusinessMarquee2": {
-                        "text": [
-                            "STRATEGY",
-                            "OPERATIONS",
-                            "MARKETING",
-                            "TECHNOLOGY",
-                            "GROWTH · INSIGHT · IMPACT"
-                        ]
-                    }
-                }
-            },
-            "About": {
-                "variants": {
-                    "BusinessAbout1": {
-                        "pretitle": "About",
-                        "title": "About Events",
-                        "subtitle": "Elegant Events Delivered",
-                        "desc": "We create unforgettable events with creativity, precision, and passion. From weddings and corporate gatherings to birthdays weddings, corporate events, birthday parties, social gatherings and private celebrations.",
-                        "desc2": "At our event management company, we believe every celebration deserves to be extraordinary. With years of experience in planning weddings, corporate events, birthday parties, social gatherings, and private celebrations, we handle every detail with creativity, precision, and professionalism. From venue selection and elegant decorations to catering, entertainment create unforgettable events with creativity, precision, and passion.",
-                        "backgroundImage": "/event/about.jpg",
-                        "backgroundImageTitle": "Business office",
-                        "sideImage": "/event/about.jpg",
-                        "sideImageTitle": "Business design",
-                        "image2": "/event/corporateabout.jpg",
-                        "image2Alt": "Event Decoration",
-                        "stats1": [
-                            {
-                                "value": "10+",
-                                "label": "Years Experience"
-                            }
-                        ],
-                        "features": [
-                            {
-                                "icon": "IconUsers",
-                                "title": "Wedding Planning",
-                                "desc": "Personalized ceremonies and full venue coordination."
-                            },
-                            {
-                                "icon": "IconBuildingStore",
-                                "title": "Venue Decoration",
-                                "desc": "Signature decor that brings your vision to life."
-                            },
-                            {
-                                "icon": "IconBriefcase",
-                                "title": "Corporate Events",
-                                "desc": "Professional events planned with precision and polish."
-                            },
-                            {
-                                "icon": "IconHeartHandshake",
-                                "title": "Catering & Hospitality",
-                                "desc": "Curated menus and guest services for seamless events."
-                            },
-                            {
-                                "icon": "IconCalendar",
-                                "title": "Birthday Parties",
-                                "desc": "Creative celebrations for every age and occasion."
-                            },
-                            {
-                                "icon": "IconCamera",
-                                "title": "Photography & Video",
-                                "desc": "Capture every moment with expert visual storytelling."
-                            }
-                        ],
-                        "stats": [
-                            {
-                                "icon": "IconUsers",
-                                "value": "500+",
-                                "label": "Successful Events"
-                            },
-                            {
-                                "icon": "IconAward",
-                                "value": "10+",
-                                "label": "Years Experience"
-                            }
-                        ],
-                        "quote": "Every event has a story — we make sure yours is unforgettable.",
-                        "philosophyTitle": "How We Work",
-                        "philosophyDesc": "Clear messaging, strong sections, and fast editing for teams.",
-                        "buttons": [
-                            {
-                                "label": "View More",
-                                "href": "/about/aboutus",
-                                "variant": "primary"
-                            }
-                        ]
-                    },
-                    "BusinessAbout2": {
-                        "pretitle": "About the company",
-                        "title": "Practical strategy for the next stage of growth.",
-                        "subtitle": "Services, proof, and fast lead capture",
-                        "desc": "Show what your business does, why customers choose you, and how visitors can get in touch.",
-                        "desc2": "The content is business-specific while template designs can change component by component.",
-                        "backgroundImage": "/event/banner1.jpg",
-                        "backgroundImageTitle": "Business office",
-                        "sideImage": "/event/banner1.jpg",
-                        "sideImageTitle": "Business design",
-                        "philosophyTitle": "How We Work",
-                        "philosophyDesc": "Clear messaging, strong sections, and fast editing for teams.",
-                        "buttons": [
-                            {
-                                "label": "Get consultation",
-                                "href": "#",
-                                "variant": "primary"
-                            }
-                        ]
-                    }
-                }
-            },
-            "Product": {
-                "variants": {
-                    "BusinessProduct1": {
-                        "pretitle": "BANQUET ·",
-                        "title": "Dressed for the table, remembered for the",
-                        "highlightedText": "room.",
-                        "productInfoDesc": "Each piece is made to order in our Shanghai atelier, with a fitting consultation included.",
-                        "productItems": [
-                            {
-                                "category": "BANQUET",
-                                "title": "Pomegranate Dupioni",
-                                "desc": "Pure dupioni silk · Hand-embroidered collar",
-                                "image": "/categories/business/template1/polo.png"
-                            },
-                            {
-                                "category": "BANQUET",
-                                "title": "Midnight Charmeuse",
-                                "desc": "Silk charmeuse · Gold piping · Side slit",
-                                "image": "/categories/business/template1/7.jfif"
-                            },
-                            {
-                                "category": "BANQUET",
-                                "title": "Jade Jacquard",
-                                "desc": "Silk jacquard · Phoenix motif · Qing-era pattern",
-                                "image": "/categories/business/template1/8.jfif"
-                            },
-                            {
-                                "category": "BANQUET",
-                                "title": "Ivory Shantung",
-                                "desc": "Shantung silk · Vermillion piping · Classic silhouette",
-                                "image": "/categories/business/template1/9.jfif"
-                            }
-                        ]
-                    },
-                    "BusinessProduct2": {
-                        "productSectionTitle": "Growth Advisory Services",
-                        "productTitle": "Business Growth Services",
-                        "productSubtitle": "Ready to customize",
-                        "productInfoTitle": "Everything your company needs online",
-                        "productInfoDesc": "Use service cards to explain offers, packages, capabilities, or featured work.",
-                        "productFeatures": [
-                            {
-                                "label": "Strategy",
-                                "price": "Included"
-                            },
-                            {
-                                "label": "Website",
-                                "price": "Included"
-                            },
-                            {
-                                "label": "SEO",
-                                "price": "Optional"
-                            }
-                        ],
-                        "productTotalPrice": "Custom",
-                        "productShippingText": "Fast setup available",
-                        "productSlides": [
-                            {
-                                "image": "/categories/business/bg1.jpg",
-                                "alt": "Consulting",
-                                "productTitle": "Consulting",
-                                "productSubtitle": "Growth Planning",
-                                "productInfoTitle": "Clear strategy",
-                                "productInfoDesc": "A focused service block for your leading offer.",
-                                "productFeatures": [
-                                    {
-                                        "label": "Audit",
-                                        "price": "Included"
-                                    },
-                                    {
-                                        "label": "Plan",
-                                        "price": "Included"
-                                    }
-                                ],
-                                "productTotalPrice": "Custom",
-                                "productShippingText": "Fast setup available",
-                                "button": {
-                                    "label": "Talk to us",
-                                    "href": "#",
-                                    "variant": "primary"
-                                }
-                            }
-                        ],
-                        "productItems": [
-                            {
-                                "title": "Consulting",
-                                "category": "Service",
-                                "desc": "A focused service block for your leading business offer.",
-                                "image": "/categories/business/bg1.jpg",
-                                "alt": "Business consulting"
-                            },
-                            {
-                                "title": "Operations",
-                                "category": "Service",
-                                "desc": "Show the process and support your customers can expect.",
-                                "image": "/categories/business/bg2.jpg",
-                                "alt": "Business operations"
-                            }
-                        ],
-                        "buttons": [
-                            {
-                                "label": "Talk to us",
-                                "href": "#",
-                                "variant": "primary"
-                            }
-                        ]
-                    }
-                }
-            },
-            "Stats": {
-                "variants": {
-                    "BusinessStats1": {
-                        "pretitle": "शिल्प कौशल · CRAFTMANSHIP",
-                        "title": "Fourteen hours of finishing. One button at a time.",
-                        "desc": "Every knot button is hand-formed from the same bolt of silk as the garment itself. Our master button-maker, Wu Lifen, has been making them since 1982. There is no machine that does what her hands do.",
-                        "stats": [
-                            {
-                                "value": "14h",
-                                "label": "PER GARMENT"
-                            },
-                            {
-                                "value": "12",
-                                "label": "KNOT BUTTONS"
-                            },
-                            {
-                                "value": "3rd",
-                                "label": "GENERATION"
-                            }
-                        ],
-                        "backgroundImage": "/categories/business/template1/stats-banner.jpg",
-                        "backgroundImageTitle": "Hand-finished silk garment craftsmanship"
-                    }
-                }
-            },
-            "Testimonial": {
-                "variants": {
-                    "BusinessTestimonial1": {
-                        "pretitle": "Testimonial",
-                        "title": "Memorable Experiences",
-                        "desc": "Happy Client Experiences.",
-                        "testimonialNav": {
-                            "prevIcon": "IconChevronLeft",
-                            "nextIcon": "IconChevronRight"
-                        },
-                        "testimonialItems": [
-                            {
-                                "quote": "I wore the Jade Jacquard for my sister's reception in Delhi. The craftsmanship is unparalleled, and it perfectly blended traditional motifs with a modern silhouette The craftsmanship is unparalleled, and it perfectly blended.",
-                                "initials": "AK",
-                                "name": "Ananya Kapoor",
-                                "role": "Wedding Reception Banglore"
-                            },
-                            {
-                                "quote": "Three magazine covers, two award nights. Every time I need a statement piece, I reach for Gen-Z. The Midnight Charmeuse turned every head at the Mumbai Business Gala The craftsmanship is unparalleled, and it perfectly blended.",
-                                "initials": "RS",
-                                "name": "Riya Sharma",
-                                "role": "Celebrity Stylist pune Mumbai"
-                            },
-                            {
-                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
-                                "initials": "NV",
-                                "name": "Neha Verma",
-                                "role": "Bespoke Commission Noida"
-                            },
-                            {
-                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
-                                "initials": "NV",
-                                "name": "Neha Verma",
-                                "role": "Bespoke Commission Noida"
-                            },
-                            {
-                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
-                                "initials": "NV",
-                                "name": "Neha Verma",
-                                "role": "Bespoke Commission Noida"
-                            },
-                            {
-                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
-                                "initials": "NV",
-                                "name": "Neha Verma",
-                                "role": "Bespoke Commission Noida"
-                            }
-                        ]
-                    },
-                    "BusinessTestimonial2": {
-                        "pretitle": "Our clients",
-                        "title": "Business leaders on the value we delivered.",
-                        "desc": "Use real customer feedback to build trust with new visitors.",
-                        "testimonialItems": [
-                            {
-                                "name": "Aarav Mehta",
-                                "role": "Founder, Studio North",
-                                "quote": "The site made our work easier to understand and brought in better leads within the first week.",
-                                "image": "/bg1.jpg",
-                                "rating": "5.0"
-                            },
-                            {
-                                "name": "Neha Kapoor",
-                                "role": "Marketing Lead",
-                                "quote": "Clean sections, fast pages, and the editor keeps the content simple for our whole team.",
-                                "image": "/bg2.jpg",
-                                "rating": "4.9"
-                            },
-                            {
-                                "name": "Rahul Verma",
-                                "role": "Operations Head",
-                                "quote": "We finally have a website that looks premium and still feels practical to update.",
-                                "image": "/blackbay.png",
-                                "rating": "5.0"
-                            },
-                            {
-                                "name": "Isha Malhotra",
-                                "role": "Creative Director",
-                                "quote": "The layouts gave our brand a sharper story and made every service easier to browse.",
-                                "image": "/shaye.png",
-                                "rating": "4.8"
-                            },
-                            {
-                                "name": "Kabir Anand",
-                                "role": "Product Manager",
-                                "quote": "We could test different sections quickly without losing the polished look of the page.",
-                                "image": "/stylam.png",
-                                "rating": "4.7"
-                            },
-                            {
-                                "name": "Sara Khan",
-                                "role": "Business Owner",
-                                "quote": "Visitors understand what we offer faster, and enquiries feel more relevant now.",
-                                "image": "/prod2.jpg",
-                                "rating": "5.0"
-                            }
-                        ]
-                    }
-                }
-            }
-        },
-        "Footer": {
-            "variants": {
-                "BusinessFooter1": {
-                    "logo": "Gen-z",
-                    "logoImage": "/categories/business/template1/app_logo.png",
-                    "logoImageTitle": "· GEN-Z ·",
-                    "desc": "GEN-Z",
-                    "footerBackgroundType": "solid",
-                    "footerBackgroundColor": "#f4f2ef",
-                    "footerTextColor": "#111827",
-                    "footerMutedTextColor": "#6b7280",
-                    "footerSocialLinks": [
-                        {
-                            "label": "facebook",
-                            "href": "#"
-                        },
-                        {
-                            "label": "instagram",
-                            "href": "#"
-                        },
-                        {
-                            "label": "twitter",
-                            "href": "#"
-                        },
-                        {
-                            "label": "linkedin",
-                            "href": "#"
-                        }
-                    ],
-                    "footerColumns": [
-                        {
-                            "title": "Pages",
-                            "links": [
-                                {
-                                    "label": "Home",
-                                    "href": "#"
-                                },
-                                {
-                                    "label": "About",
-                                    "href": "#about"
-                                },
-                                {
-                                    "label": "Service",
-                                    "href": "#service"
-                                },
-                                {
-                                    "label": "Gallery",
-                                    "href": "#gallery"
-                                },
-                                {
-                                    "label": "Contact",
-                                    "href": "#contact"
-                                }
-                            ]
-                        }
-                    ],
-                    "footerContact": {
-                        "location": "India",
-                        "email": "hello@example.com",
-                        "phone": "0000 0000 00"
-                    },
-                    "footerLegalLinks": [
-                        {
-                            "label": "Privacy Policy",
-                            "href": "#privacy"
-                        },
-                        {
-                            "label": "Terms",
-                            "href": "#terms"
-                        }
-                    ],
-                    "whatsappLink": "https://api.whatsapp.com/send?phone=962786336414",
-                    "callLink": "tel:+919876543210",
-                    "copyrightText": "Copyright 2026. All rights reserved."
-                },
-                "BusinessFooter2": {
-                    "logoImage": "/etacard.png",
-                    "logoImageTitle": "LaunchCo Advisory logo",
-                    "desc": "Editable website content powered by one category and template JSON file.",
-                    "footerColumns": [
-                        {
-                            "title": "Pages",
-                            "links": [
-                                {
-                                    "label": "Home",
-                                    "href": "#"
-                                },
-                                {
-                                    "label": "About",
-                                    "href": "#about"
-                                },
-                                {
-                                    "label": "Service",
-                                    "href": "#service"
-                                },
-                                {
-                                    "label": "Gallery",
-                                    "href": "#gallery"
-                                },
-                                {
-                                    "label": "Contact",
-                                    "href": "#contact"
-                                }
-                            ]
-                        },
-                        {
-                            "title": "Sections",
-                            "links": [
-                                {
-                                    "label": "Listings",
-                                    "href": "#"
-                                },
-                                {
-                                    "label": "Services",
-                                    "href": "#"
-                                },
-                                {
-                                    "label": "Programs",
-                                    "href": "#"
-                                },
-                                {
-                                    "label": "FAQ",
-                                    "href": "#faq"
-                                }
-                            ]
-                        }
-                    ],
-                    "footerContact": {
-                        "location": "India",
-                        "email": "hello@example.com",
-                        "phone": "+91 98765 43210"
-                    },
-                    "footerLegalLinks": [
-                        {
-                            "label": "Privacy Policy",
-                            "href": "#privacy"
-                        },
-                        {
-                            "label": "Terms",
-                            "href": "#terms"
-                        }
-                    ],
-                    "whatsappLink": "https://api.whatsapp.com/send?phone=962786336414",
-                    "callLink": "tel:+919876543210",
-                    "copyrightText": "Copyright 2026. All rights reserved."
-                }
-            }
-        }
-    },
-    "Event": {
-        "sections": {
-            "Header": {
-                "variants": {
-                    "EventHeader1": {
-                        "logoImage": "/event/logoo.png",
-                        "logoTag": "Events",
-                        "logo": {
-                            "text1": "E",
-                            "text2": "vent",
-                            "text3": "L",
-                            "text4": "ab"
-                        },
-                        "menu": [
-                            {
-                                "label": "HOME",
-                                "href": "/",
-                                "badge": "02",
-                                "active": true
-                            },
-                            {
-                                "label": "ABOUT",
-                                "href": "/about/aboutus",
-                                "children": [
-                                    {
-                                        "label": "About Us",
-                                        "href": "/about/aboutus"
-                                    },
-                                    {
-                                        "label": "Our Story",
-                                        "href": "/about/ourstory"
-                                    },
-                                    {
-                                        "label": "Vision & Mission",
-                                        "href": "/about/vision"
-                                    },
-                                    {
-                                        "label": "Our Team",
-                                        "href": "/about/teams"
-                                    },
-                                    {
-                                        "label": "Awards & Recognition",
-                                        "href": "/about/award"
-                                    },
-                                    {
-                                        "label": "Global Presence",
-                                        "href": "/about/globalpresence"
-                                    },
-                                    {
-                                        "label": " Careers",
-                                        "href": "/about/careers"
-                                    }
-                                ]
-                            },
-                            {
-                                "label": "EVENTS",
-                                "href": "/event"
-                            },
-                            {
-                                "label": "GALLERY",
-                                "href": "/gallery"
-                            },
-                            {
-                                "label": "BLOG",
-                                "href": "/blog"
-                            },
-                            {
-                                "label": "CONTACT",
-                                "href": "/contact"
-                            }
-                        ],
-                        "button": {
-                            "label": "Book Now",
-                            "href": "/contact"
-                        }
-                    }
-                }
-            },
             "EventCategories": {
                 "variants": {
                     "EventCategories1": {
@@ -771,7 +347,7 @@
                         "title": "EVENTS",
                         "subtitle": "Creating unforgettable celebrations with timeless elegance.",
                         "description": "",
-                        "heroImage": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroImageAlt": "Luxury event decoration",
                         "breadcrumb": [
                             {
@@ -811,34 +387,34 @@
                             {
                                 "badge": "Romantic",
                                 "title": "Wedding Events",
-                                "description": "Transform your wedding day into a timeless celebration filled with elegance, love, and unforgettable memories. From breathtaking venue décor and enchanting floral arrangements to flawless event coordination and personalized experiences, we bring every detail together with precision and care. Our dedicated team works closely with you to understand your vision, ensuring every element reflects your unique story and style. Whether it's an intimate ceremony or a grand destination wedding, we create an atmosphere of beauty, joy, and sophistication that leaves a lasting impression on you and your guests. From the first consultation to the final farewell, we manage every aspect seamlessly.",
+                                "description": "Transform your wedding day into a timeless celebration filled with elegance, love, and unforgettable memories. From breathtaking venue décor and enchanting floral arrangements to flawless event coordination and personalized experiences, we bring every detail together with precision and care. Our dedicated team works closely with you to understand your vision, ensuring every element reflects your unique story and style. Whether it's an intimate ceremony or a grand destination wedding, we create an atmosphere.",
                                 "image": "/event/wedding1.jpg",
                                 "imageAlt": "Wedding celebration setup",
-                                "href": "/contact"
+                                "href": "/src/pages/event/wedding"
                             },
                             {
                                 "badge": "Professional",
                                 "title": "Corporate Events",
-                                "description": "Create impactful corporate events that reflect your brand's professionalism, vision, and values. From executive conferences and product launches to annual meetings, award ceremonies, and networking events, we deliver seamless experiences with precision and excellence. Our team handles every aspect, including premium stage design, audio-visual production, executive hospitality, venue management, branding, and event coordination, ensuring every detail is executed flawlessly. We focus on creating engaging environments that encourage meaningful connections, strengthen business relationships, and leave a lasting impression on clients, partners, and employees. With innovative planning, modern event solutions, and meticulous attention to detail.",
+                                "description": "Create impactful corporate events that reflect your brand's professionalism, vision, and values. From executive conferences and product launches to annual meetings, award ceremonies, and networking events, we deliver seamless experiences with precision and excellence. Our team handles every aspect, including premium stage design, audio-visual production, executive hospitality, venue management, branding, and event coordination, ensuring every detail is executed flawlessly. We focus on creating engaging environments executive hospitality, venue management, branding, and event coordination.",
                                 "image": "/event/corporate1.jpg",
                                 "imageAlt": "Corporate event setup",
-                                "href": "/contact"
+                                "href": "/src/pages/event/corporate"
                             },
                             {
                                 "badge": "Warmth",
                                 "title": "Social Events",
-                                "description": "From intimate family reunions to grand social celebrations, we create unforgettable experiences filled with warmth, elegance, and joyful moments. Whether you're planning a birthday party, anniversary celebration, baby shower, engagement, festive gathering, or private dinner, our team ensures every detail is thoughtfully designed and flawlessly executed. From beautiful décor and personalized themes to entertainment, catering, and seamless event coordination, we bring your vision to life with creativity and care. We focus on creating a welcoming atmosphere where family and friends can connect, celebrate, and make lasting memories together.",
+                                "description": "From intimate family reunions to grand social celebrations, we create unforgettable experiences filled with warmth, elegance, and joyful moments. Whether you're planning a birthday party, anniversary celebration, baby shower, engagement, festive gathering, or private dinner, our team ensures every detail is thoughtfully designed and flawlessly executed. From beautiful décor and personalized themes to entertainment, catering, and seamless event coordination, we bring your vision to life with creativity and care.",
                                 "image": "/event/social1.jpg",
                                 "imageAlt": "Social event celebration",
-                                "href": "/contact"
+                                "href": "/src/pages/event/social"
                             },
                             {
                                 "badge": "Vibrant",
                                 "title": "Entertainment Events",
-                                "description": "Bring energy, creativity, and unforgettable entertainment to every celebration with expertly planned events designed to captivate your audience. Whether it's a live concert, music festival, themed party, cultural performance, fashion show, celebrity appearance, or private entertainment event, our team delivers seamless planning and flawless execution from start to finish. We combine immersive stage design, professional lighting, high-quality sound, engaging performances, and crowd-focused experiences to create an electrifying atmosphere. Every detail is carefully managed to ensure smooth coordination, exceptional guest experiences, and memorable moments that leave a lasting impression. With innovative concepts, premium production.",
+                                "description": "Bring energy, creativity, and unforgettable entertainment to every celebration with expertly planned events designed to captivate your audience. Whether it's a live concert, music festival, themed party, cultural performance, fashion show, celebrity appearance, or private entertainment event, our team delivers seamless planning and flawless execution from start to finish. We combine immersive stage design, professional lighting, high-quality sound, engaging performances, and crowd-focused experiences to create an electrifying atmosphere. Every detail is carefully managed to ensure smooth coordination.",
                                 "image": "/event/entertainment1.jpg",
                                 "imageAlt": "Entertainment event stage",
-                                "href": "/contact"
+                                "href": "/src/pages/event/entertainment"
                             }
                         ]
                     }
@@ -1089,8 +665,9 @@
             "Gallery": {
                 "variants": {
                     "EventGallery1": {
-                        "pretitle": "Our Gallery",
-                        "title": "OUR GALLERY",
+                        "pretitle": "Gallery",
+                        "title": "Our Gallery",
+                                "desc": "Our Gallery Experience.",
                         "description": "Explore our finest events, elegance and unforgettable experiences.",
                         "tabs": [
                             "WEDDINGS",
@@ -1231,11 +808,11 @@
             "Blog": {
                 "variants": {
                     "EventBlog1": {
-                        "pretitle": "Our Blog",
-                        "title": "OUR BLOGS",
+                        "pretitle": "BLOG",
+                        "title": "Our Latest Blog",
                         "description": "Stories to help you plan unforgettable events.",
                         "buttonLabel": "Read More",
-                        "heroBackground": "/event/sectionmainbg.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "breadcrumb": [
                             {
                                 "label": "Home",
@@ -1249,16 +826,6 @@
                         "buttonIcon": "→",
                         "posts": [
                             {
-                                "image": "/event/blog1.jpg",
-                                "alt": "Table setup at wedding",
-                                "label": "Planning",
-                                "title": "10 Tips for Planning a Memorable Event",
-                                "description": "From budgeting to execution, these tips will help you create experiences.",
-                                "date": "May 20, 2025",
-                                "readTime": "5 min read",
-                                "link": "/blogdetails"
-                            },
-                            {
                                 "image": "/event/blog2.jpg",
                                 "alt": "Elegant event lighting",
                                 "label": "Trends",
@@ -1266,47 +833,57 @@
                                 "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
                                 "date": "May 15, 2025",
                                 "readTime": "4 min read",
-                                "link": "/blogdetails"
+                                "link": "/src/pages/blogdetails?id=event-trends-2025"
                             },
                             {
                                 "image": "/event/blog3.jpg",
                                 "alt": "Conference stage lighting",
                                 "label": "Marketing",
-                                "title": "How Events Can Boost Your",
-                                "description": "Discover how well-planned events can increase brand.",
+                                "title": "How Events Can Boost Your Brand",
+                                "description": "Discover how well-planned events can increase brand visibility and audience engagement.",
                                 "date": "May 10, 2025",
                                 "readTime": "6 min read",
-                                "link": "/blogdetails"
+                                "link": "/src/pages/blogdetails?id=boost-brand"
                             },
                             {
                                 "image": "/event/gallery1.jpg",
-                                "alt": "Elegant event lighting",
-                                "label": "Trends",
-                                "title": "Top Event Trends to Watch in 2025",
-                                "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
-                                "date": "May 15, 2025",
-                                "readTime": "4 min read",
-                                "link": "/blogdetails"
+                                "alt": "Conference room layout",
+                                "label": "Venues",
+                                "title": "Choosing the Perfect Venue for Your Next Conference",
+                                "description": "Selecting the right location is the single most critical decision in event planning.",
+                                "date": "May 08, 2025",
+                                "readTime": "7 min read",
+                                "link": "/src/pages/blogdetails?id=perfect-venue"
                             },
                             {
                                 "image": "/event/gallery2.jpg",
-                                "alt": "Elegant event lighting",
-                                "label": "Trends",
-                                "title": "Top Event Trends to Watch in 2025",
-                                "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
-                                "date": "May 15, 2025",
-                                "readTime": "4 min read",
-                                "link": "/blogdetails"
+                                "alt": "Tech exhibition hall",
+                                "label": "Technology",
+                                "title": "The Role of Technology in Modern Trade Shows",
+                                "description": "From smart badges to virtual booths, discover how tech is redefining exhibition halls.",
+                                "date": "May 05, 2025",
+                                "readTime": "5 min read",
+                                "link": "/src/pages/blogdetails?id=technology-tradeshows"
                             },
                             {
                                 "image": "/event/social1.jpg",
+                                "alt": "Networking area setup",
+                                "label": "Networking",
+                                "title": "How to Design Interactive Networking Sessions",
+                                "description": "Break the ice and build genuine connections with structured networking formats.",
+                                "date": "May 01, 2025",
+                                "readTime": "4 min read",
+                                "link": "/src/pages/blogdetails?id=interactive-networking"
+                            },
+                                       {
+                                "image": "/event/blog2.jpg",
                                 "alt": "Elegant event lighting",
                                 "label": "Trends",
                                 "title": "Top Event Trends to Watch in 2025",
                                 "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
                                 "date": "May 15, 2025",
                                 "readTime": "4 min read",
-                                "link": "/blogdetails"
+                                "link": "/src/pages/blogdetails?id=event-trends-2025"
                             }
                         ]
                     }
@@ -1318,8 +895,7 @@
                         "pretitle": "Blog Details",
                         "title": "BLOG DETAILS",
                         "description": "A thoughtful guide to crafting a celebration.",
-                        "heroBackground": "/event/sectionmainbg.jpg",
-                        "featuredImage": "/event/blog1.jpg",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "featuredImageAlt": "Decorated event table",
                         "category": "Planning",
                         "author": "Event Studio Team",
@@ -1331,8 +907,12 @@
                                 "href": "/"
                             },
                             {
+                                "label": "Blog",
+                                "href": "/src/pages/blog"
+                            },
+                            {
                                 "label": "Blog Details",
-                                "href": "/blogdetails"
+                                "href": ""
                             }
                         ],
                         "content": [
@@ -1396,10 +976,10 @@
                                 "alt": "Elegant event lighting",
                                 "label": "Trends",
                                 "title": "Top Event Trends to Watch in 2025",
-                                "description": "Stay ahead with the latest event trends shaping unforgettable experiences this year.",
+                                "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
                                 "date": "May 15, 2025",
                                 "readTime": "4 min read",
-                                "link": "/blog"
+                                "link": "/src/pages/blogdetails?id=event-trends-2025"
                             },
                             {
                                 "image": "/event/blog3.jpg",
@@ -1409,9 +989,626 @@
                                 "description": "Discover how well-planned events can increase brand visibility and audience engagement.",
                                 "date": "May 10, 2025",
                                 "readTime": "6 min read",
-                                "link": "/blog"
+                                "link": "/src/pages/blogdetails?id=boost-brand"
                             }
                         ]
+                    },
+                    "planning-tips": {
+                        "pretitle": "Blog Details",
+                        "title": "10 Tips for Planning a Memorable Event",
+                        "description": "From budgeting to execution, these tips will help you create experiences.",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                        "featuredImageAlt": "Decorated event table",
+                        "category": "Planning",
+                        "author": "Event Studio Team",
+                        "date": "May 20, 2025",
+                        "readTime": "5 min read",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blog",
+                                "href": "/src/pages/blog"
+                            },
+                            {
+                                "label": "Blog Details",
+                                "href": ""
+                            }
+                        ],
+                        "content": [
+                            {
+                                "type": "paragraph",
+                                "text": "The most successful events are rarely the ones with the biggest budget. They are the ones where the details are handled with care, the guest experience feels effortless, and the celebration reflects a clear sense of purpose."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Start with the guest experience"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "Think about what your guests will notice first: the welcome, the lighting, the seating, the food, the flow of the event. When every element supports the same experience, the event feels memorable instead of crowded."
+                            },
+                            {
+                                "type": "quote",
+                                "text": "A great event is not about doing everything. It is about doing the right things beautifully."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Build a plan that feels calm, not chaotic"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "A simple timeline, a clear vendor checklist, and a flexible backup plan will protect your event from stress. Good planning gives your team room to respond gracefully when small surprises happen."
+                            },
+                            {
+                                "type": "list",
+                                "items": [
+                                    "Set priorities before you shop or book",
+                                    "Keep communication frequent with vendors",
+                                    "Leave space for rest and refreshment"
+                                ]
+                            }
+                        ],
+                        "highlights": [
+                            {
+                                "title": "Create a clear vision",
+                                "description": "Choose a mood, a color story, and a feel before ordering decor or confirming logistics."
+                            },
+                            {
+                                "title": "Stay flexible",
+                                "description": "A backup plan for weather, timing, or guest movement keeps the day graceful."
+                            },
+                            {
+                                "title": "Focus on comfort",
+                                "description": "Guests remember how they felt more than how many details were present."
+                            }
+                        ],
+                        "bottomSection": {
+                            "title": "The details make the experience feel effortless.",
+                            "description": "When your event is thoughtfully planned and every detail is intentionally designed, guests feel welcomed and comfortable from the very first moment they arrive. From elegant décor and smooth coordination to personalized experiences, every element works together to create a warm and memorable atmosphere.",
+                            "image": "/event/ban2.jpg",
+                            "imageAlt": "Elegant event setup"
+                        },
+                        "relatedTitle": "More from our blog",
+                        "relatedPosts": [
+                            {
+                                "image": "/event/blog2.jpg",
+                                "alt": "Elegant event lighting",
+                                "label": "Trends",
+                                "title": "Top Event Trends to Watch in 2025",
+                                "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
+                                "date": "May 15, 2025",
+                                "readTime": "4 min read",
+                                "link": "/src/pages/blogdetails?id=event-trends-2025"
+                            },
+                            {
+                                "image": "/event/blog3.jpg",
+                                "alt": "Conference stage lighting",
+                                "label": "Marketing",
+                                "title": "How Events Can Boost Your Brand",
+                                "description": "Discover how well-planned events can increase brand visibility and audience engagement.",
+                                "date": "May 10, 2025",
+                                "readTime": "6 min read",
+                                "link": "/src/pages/blogdetails?id=boost-brand"
+                            }
+                        ]
+                    },
+                    "event-trends-2025": {
+                        "pretitle": "Blog Details",
+                        "title": "Top Event Trends to Watch in 2025",
+                        "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
+                        "featuredImage": "/event/blog2.jpg",
+                        "featuredImageAlt": "Elegant event lighting",
+                        "category": "Trends",
+                        "author": "Trend Analyst",
+                        "date": "May 15, 2025",
+                        "readTime": "4 min read",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blog",
+                                "href": "/src/pages/blog"
+                            },
+                            {
+                                "label": "Blog Details",
+                                "href": ""
+                            }
+                        ],
+                        "content": [
+                            {
+                                "type": "paragraph",
+                                "text": "The event industry is evolving rapidly, driven by changing attendee expectations and technological breakthroughs. In 2025, successful events will focus on immersive designs and personalized journeys."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Immersive Experiences Over Passive Listening"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "Attendees no longer want to just sit and listen. They expect interactive workshops, gamified networking, and hands-on demonstrations that make them active participants rather than just spectators."
+                            },
+                            {
+                                "type": "quote",
+                                "text": "The future of events lies in active participation and meaningful connection."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Sustainability and Mindful Event Design"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "Eco-friendly events are moving from optional to mandatory. Organizers are adopting zero-waste catering, sustainable staging materials, and digital-first communications to dramatically reduce their carbon footprint."
+                            },
+                            {
+                                "type": "list",
+                                "items": [
+                                    "Incorporate gamified event apps for engagement",
+                                    "Set up interactive Q&A panels and digital whiteboard sessions",
+                                    "Use zero-waste catering options and biodegradable packaging"
+                                ]
+                            }
+                        ],
+                        "highlights": [
+                            {
+                                "title": "Interactivity is key",
+                                "description": "Design sessions that encourage attendee participation and peer-to-peer discussion."
+                            },
+                            {
+                                "title": "Aesthetics count",
+                                "description": "Use creative lighting, themed spaces, and premium styling to stand out."
+                            },
+                            {
+                                "title": "Green execution",
+                                "description": "Implement recycling stations and reduce single-use plastic usage completely."
+                            }
+                        ],
+                        "bottomSection": {
+                            "title": "Leading the next wave of events.",
+                            "description": "By embracing personalization and sustainability, you can build event experiences that are not only cutting-edge but also highly memorable and engaging for all demographics. Leverage data to adapt layout designs on the fly By embracing personalization and sustainability, you can build event experiences that are not only cutting-edge but also highly memorable and engaging for all demographics. Leverage data to adapt layout designs on the fly.",
+                            "image": "/event/blog2.jpg",
+                            "imageAlt": "Elegant event lighting setup"
+                        },
+                        "relatedTitle": "More from our blog",
+                        "relatedPosts": [
+                            {
+                                "image": "/event/blog1.jpg",
+                                "alt": "Table setup at wedding",
+                                "label": "Planning",
+                                "title": "10 Tips for Planning a Memorable Event",
+                                "description": "From budgeting to execution, these tips will help you create experiences.",
+                                "date": "May 20, 2025",
+                                "readTime": "5 min read",
+                                "link": "/src/pages/blogdetails?id=planning-tips"
+                            },
+                            {
+                                "image": "/event/blog3.jpg",
+                                "alt": "Conference stage lighting",
+                                "label": "Marketing",
+                                "title": "How Events Can Boost Your Brand",
+                                "description": "Discover how well-planned events can increase brand visibility and audience engagement.",
+                                "date": "May 10, 2025",
+                                "readTime": "6 min read",
+                                "link": "/src/pages/blogdetails?id=boost-brand"
+                            }
+                        ],
+                        "backgroundImage": "/event/sectionmainbg.jpg"
+                    },
+                    "boost-brand": {
+                        "pretitle": "Blog Details",
+                        "title": "How Events Can Boost Your Brand",
+                        "description": "Discover how well-planned events can increase brand visibility and audience engagement.",
+                        "featuredImage": "/event/blog3.jpg",
+                        "featuredImageAlt": "Conference stage lighting",
+                        "category": "Marketing",
+                        "author": "Brand Strategist",
+                        "date": "May 10, 2025",
+                        "readTime": "6 min read",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blog",
+                                "href": "/src/pages/blog"
+                            },
+                            {
+                                "label": "Blog Details",
+                                "href": ""
+                            }
+                        ],
+                        "content": [
+                            {
+                                "type": "paragraph",
+                                "text": "Live events are one of the most powerful ways to connect with your target audience. They create a tangible touchpoint for your brand, fostering trust, credibility, and long-term brand loyalty."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Create Brand Advocacy Through Experiences"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "When attendees have a positive face-to-face experience with your team and product, they transition from passive consumers to passionate brand advocates who share their experience with their networks."
+                            },
+                            {
+                                "type": "quote",
+                                "text": "An event is a living, breathing expression of your brand's core values."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Leveraging Post-Event Momentum"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "An event's value extends far beyond its conclusion. Use digital follow-ups, highlights videos, and survey feedback to stay connected and convert warm leads into regular customers."
+                            },
+                            {
+                                "type": "list",
+                                "items": [
+                                    "Host intimate VIP roundtables for deeper client relationships",
+                                    "Create brand activations with custom photo booths and social shares",
+                                    "Deliver educational keynotes that solve real user pain points"
+                                ]
+                            }
+                        ],
+                        "highlights": [
+                            {
+                                "title": "Consistent Branding",
+                                "description": "Ensure every visual touchpoint, from registration to signage, matches your brand identity."
+                            },
+                            {
+                                "title": "Measure Impact",
+                                "description": "Track attendee feedback, social media mentions, and leads generated to calculate ROI."
+                            },
+                            {
+                                "title": "Value Follow-Up",
+                                "description": "Send follow-up emails with resources and special rewards to keep engagement alive."
+                            }
+                        ],
+                        "bottomSection": {
+                            "title": "Build lasting relationships.",
+                            "description": "A successful brand event doesn't end when the guests leave. Follow up with curated resources, exclusive offers, and community channels to sustain the momentum and convert interest into action A successful brand event doesn't end when the guests leave. Follow up with curated resources, exclusive offers, and community channels to sustain the momentum and convert interest into action.",
+                            "image": "/event/blog3.jpg",
+                            "imageAlt": "Large conference hall presentation"
+                        },
+                        "relatedTitle": "More from our blog",
+                        "relatedPosts": [
+                            {
+                                "image": "/event/blog1.jpg",
+                                "alt": "Table setup at wedding",
+                                "label": "Planning",
+                                "title": "10 Tips for Planning a Memorable Event",
+                                "description": "From budgeting to execution, these tips will help you create experiences.",
+                                "date": "May 20, 2025",
+                                "readTime": "5 min read",
+                                "link": "/src/pages/blogdetails?id=planning-tips"
+                            },
+                            {
+                                "image": "/event/blog2.jpg",
+                                "alt": "Elegant event lighting",
+                                "label": "Trends",
+                                "title": "Top Event Trends to Watch in 2025",
+                                "description": "Stay ahead with the latest event trends that are shaping unforgettable experiences this year.",
+                                "date": "May 15, 2025",
+                                "readTime": "4 min read",
+                                "link": "/src/pages/blogdetails?id=event-trends-2025"
+                            }
+                        ],
+                        "backgroundImage": "/event/sectionmainbg.jpg"
+                    },
+                    "perfect-venue": {
+                        "pretitle": "Blog Details",
+                        "title": "Choosing the Perfect Venue for Your Next Conference",
+                        "description": "Selecting the right location is the single most critical decision in event planning.",
+                        "featuredImage": "/event/gallery1.jpg",
+                        "featuredImageAlt": "Conference room layout",
+                        "category": "Venues",
+                        "author": "Venue Coordinator",
+                        "date": "May 08, 2025",
+                        "readTime": "7 min read",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blog",
+                                "href": "/src/pages/blog"
+                            },
+                            {
+                                "label": "Blog Details",
+                                "href": ""
+                            }
+                        ],
+                        "content": [
+                            {
+                                "type": "paragraph",
+                                "text": "The venue sets the tone, defines the logistics, and dictates the budget of your conference. Finding a space that balances functional capacity with an inspiring atmosphere is key."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Capacity and Flow Dynamics"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "A venue should comfortably accommodate your guest count while allowing smooth transitions between keynote halls, breakout rooms, and dining areas. Avoid layouts that lead to bottleneck congestion."
+                            },
+                            {
+                                "type": "quote",
+                                "text": "The right venue doesn't just host an event; it elevates the entire attendee experience."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Technical Audits and AV Support"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "Never book a venue without checking its technical infrastructure. High-speed Wi-Fi capability, built-in projection systems, acoustic quality, and backup power units are vital to a seamless tech production."
+                            },
+                            {
+                                "type": "list",
+                                "items": [
+                                    "Verify audiovisual capabilities and sound limits beforehand",
+                                    "Assess accessibility, local transit options, and parking capacity",
+                                    "Review catering flexibility, dietary adjustments, and kitchen access"
+                                ]
+                            }
+                        ],
+                        "highlights": [
+                            {
+                                "title": "Tech Readiness",
+                                "description": "High-speed Wi-Fi and modern AV infrastructure are non-negotiable for modern conferences."
+                            },
+                            {
+                                "title": "Location Convenience",
+                                "description": "Pick venues close to accommodation and with ample parking or transport links."
+                            },
+                            {
+                                "title": "Vendor Agility",
+                                "description": "Ensure the venue allows external vendors or offers responsive in-house solutions."
+                            }
+                        ],
+                        "bottomSection": {
+                            "title": "A setting that inspires.",
+                            "description": "When the space matches the theme and accommodates the technical requirements seamlessly, your speakers feel confident, and your audience can focus fully on the content When the space matches the theme and accommodates the technical requirements seamlessly, your speakers feel confident, and your audience can focus fully on the content When the space matches the theme and accommodates the technical requirements seamlessly, your speakers feel confident, and your audience can focus fully on the content.",
+                            "image": "/event/gallery1.jpg",
+                            "imageAlt": "Modern conference hall setup"
+                        },
+                        "relatedTitle": "More from our blog",
+                        "relatedPosts": [
+                            {
+                                "image": "/event/gallery2.jpg",
+                                "alt": "Tech exhibition hall",
+                                "label": "Technology",
+                                "title": "The Role of Technology in Modern Trade Shows",
+                                "description": "From smart badges to virtual booths, discover how tech is redefining exhibition halls.",
+                                "date": "May 05, 2025",
+                                "readTime": "5 min read",
+                                "link": "/src/pages/blogdetails?id=technology-tradeshows"
+                            },
+                            {
+                                "image": "/event/social1.jpg",
+                                "alt": "Networking area setup",
+                                "label": "Networking",
+                                "title": "How to Design Interactive Networking Sessions",
+                                "description": "Break the ice and build genuine connections with structured networking formats.",
+                                "date": "May 01, 2025",
+                                "readTime": "4 min read",
+                                "link": "/src/pages/blogdetails?id=interactive-networking"
+                            }
+                        ],
+                        "backgroundImage": "/event/sectionmainbg.jpg"
+                    },
+                    "technology-tradeshows": {
+                        "pretitle": "Blog Details",
+                        "title": "The Role of Technology in Modern Trade Shows",
+                        "description": "From smart badges to virtual booths, discover how tech is redefining exhibition halls.",
+                        "featuredImage": "/event/gallery2.jpg",
+                        "featuredImageAlt": "Tech exhibition hall",
+                        "category": "Technology",
+                        "author": "Tech Lead",
+                        "date": "May 05, 2025",
+                        "readTime": "5 min read",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blog",
+                                "href": "/src/pages/blog"
+                            },
+                            {
+                                "label": "Blog Details",
+                                "href": ""
+                            }
+                        ],
+                        "content": [
+                            {
+                                "type": "paragraph",
+                                "text": "Trade shows are becoming highly digitalized environments. Incorporating modern tech helps exhibitors capture high-quality leads and gives attendees a frictionless experience."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Smart Badges and Lead Retrieval"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "Contactless technologies like NFC and QR-code smart badges make exchanging contact information instant and digital, eliminating the need for paper business cards."
+                            },
+                            {
+                                "type": "quote",
+                                "text": "Technology should enhance human interaction at trade shows, not replace it."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Real-time Traffic and Behavior Analytics"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "Using heatmaps and beacon technology, trade show organizers can analyze which booths draw the most traffic, helping optimize layout layouts for maximum sponsor visibility."
+                            },
+                            {
+                                "type": "list",
+                                "items": [
+                                    "Install interactive touchscreens for self-service guide and navigation",
+                                    "Deploy digital catalogs and brochures instead of heavy printed manuals",
+                                    "Equip exhibitors with mobile lead scanning and qualification apps"
+                                ]
+                            }
+                        ],
+                        "highlights": [
+                            {
+                                "title": "Frictionless Data Sharing",
+                                "description": "Make it easy for attendees to scan and save exhibitor information digitally."
+                            },
+                            {
+                                "title": "Engaging Visuals",
+                                "description": "Use LED screens and live dashboards to draw crowds to your booths."
+                            },
+                            {
+                                "title": "Actionable Data",
+                                "description": "Give sponsors concrete visitor numbers and duration statistics."
+                            }
+                        ],
+                        "bottomSection": {
+                            "title": "Exhibitions designed for the future.",
+                            "description": "By using digital registration systems and real-time attendee flow analytics, organizers can optimize layouts, boost sponsor visibility, and prove measurable ROI to exhibitors By using digital registration systems and real-time attendee flow analytics, organizers can optimize layouts, boost sponsor visibility, and prove measurable ROI to exhibitors By using digital registration systems and real-time attendee flow analytics, organizers can optimize layouts, boost sponsor visibility, and prove measurable ROI to exhibitors.",
+                            "image": "/event/gallery2.jpg",
+                            "imageAlt": "Bright LED screens at tech booth"
+                        },
+                        "relatedTitle": "More from our blog",
+                        "relatedPosts": [
+                            {
+                                "image": "/event/gallery1.jpg",
+                                "alt": "Conference room layout",
+                                "label": "Venues",
+                                "title": "Choosing the Perfect Venue for Your Next Conference",
+                                "description": "Selecting the right location is the single most critical decision in event planning By using digital registration systems and real-time attendee flow analytics, organizers can optimize layouts, boost sponsor visibility, and prove measurable ROI to exhibitors. By using digital registration systems and real-time attendee flow analytics, organizers can optimize layouts, boost sponsor visibility, and prove measurable ROI to exhibitors.",
+                                "date": "May 08, 2025",
+                                "readTime": "7 min read",
+                                "link": "/src/pages/blogdetails?id=perfect-venue"
+                            },
+                            {
+                                "image": "/event/social1.jpg",
+                                "alt": "Networking area setup",
+                                "label": "Networking",
+                                "title": "How to Design Interactive Networking Sessions",
+                                "description": "Break the ice and build genuine connections with structured networking formats By using digital registration systems and real-time attendee flow analytics, organizers can optimize layouts, boost sponsor visibility, and prove measurable ROI to exhibitors.",
+                                "date": "May 01, 2025",
+                                "readTime": "4 min read",
+                                "link": "/src/pages/blogdetails?id=interactive-networking"
+                            }
+                        ],
+                        "backgroundImage": "/event/sectionmainbg.jpg"
+                    },
+                    "interactive-networking": {
+                        "pretitle": "Blog Details",
+                        "title": "How to Design Interactive Networking Sessions",
+                        "description": "Break the ice and build genuine connections with structured networking formats.",
+                        "featuredImage": "/event/social1.jpg",
+                        "featuredImageAlt": "Networking area setup",
+                        "category": "Networking",
+                        "author": "Community Manager",
+                        "date": "May 01, 2025",
+                        "readTime": "4 min read",
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Blog",
+                                "href": "/src/pages/blog"
+                            },
+                            {
+                                "label": "Blog Details",
+                                "href": ""
+                            }
+                        ],
+                        "content": [
+                            {
+                                "type": "paragraph",
+                                "text": "The number one reason people attend professional events is to network. Yet, traditional unstructured mingle hours often leave attendees feeling isolated or awkward."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Structured Icebreakers and Roundtables"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "Creating speed-networking slots, topic-focused roundtables, and guided group challenges helps attendees break the ice and talk about shared professional interests naturally."
+                            },
+                            {
+                                "type": "quote",
+                                "text": "Facilitate connections by giving attendees a clear topic and a comfortable environment."
+                            },
+                            {
+                                "type": "heading",
+                                "text": "Designing the Physical Space for Mingle"
+                            },
+                            {
+                                "type": "paragraph",
+                                "text": "The physical layout heavily impacts interaction. Combine high-top tables for quick stand-up chats with comfortable lounge clusters to encourage longer, deeper discussions."
+                            },
+                            {
+                                "type": "list",
+                                "items": [
+                                    "Integrate structured speed networking segments into the main schedule",
+                                    "Set up topic-themed high-top tables to help filter interests",
+                                    "Utilize AI-driven matchmaking apps to recommend key contacts"
+                                ]
+                            }
+                        ],
+                        "highlights": [
+                            {
+                                "title": "Purposeful Design",
+                                "description": "Set clear objectives for networking sessions, guiding people on who they should meet."
+                            },
+                            {
+                                "title": "Comfortable Layout",
+                                "description": "Ensure seating is flexible and sound levels allow comfortable conversation."
+                            },
+                            {
+                                "title": "Matchmaking Assist",
+                                "description": "Provide organizers or hosts who actively introduce people to one another."
+                            }
+                        ],
+                        "bottomSection": {
+                            "title": "Creating communities, not just crowds.",
+                            "description": "When you provide attendees with comfortable spaces, clear conversation starters, and a welcoming atmosphere, they leave your event with valuable partnerships and lifelong contacts.",
+                            "image": "/event/social1.jpg",
+                            "imageAlt": "People mingling in bright lounge room"
+                        },
+                        "relatedTitle": "More from our blog",
+                        "relatedPosts": [
+                            {
+                                "image": "/event/gallery1.jpg",
+                                "alt": "Conference room layout",
+                                "label": "Venues",
+                                "title": "Choosing the Perfect Venue for Your Next Conference",
+                                "description": "Selecting the right location is the single most critical decision in event planning.",
+                                "date": "May 08, 2025",
+                                "readTime": "7 min read",
+                                "link": "/src/pages/blogdetails?id=perfect-venue"
+                            },
+                            {
+                                "image": "/event/gallery2.jpg",
+                                "alt": "Tech exhibition hall",
+                                "label": "Technology",
+                                "title": "The Role of Technology in Modern Trade Shows",
+                                "description": "From smart badges to virtual booths, discover how tech is redefining exhibition halls.",
+                                "date": "May 05, 2025",
+                                "readTime": "5 min read",
+                                "link": "/src/pages/blogdetails?id=technology-tradeshows"
+                            }
+                        ],
+                        "backgroundImage": "/event/sectionmainbg.jpg"
                     }
                 }
             },
@@ -1420,8 +1617,8 @@
                     "EventCaseStudy1": {
                         "pretitle": "Case Study",
                         "title": "CASE STUDIES",
-                        "description": "A behind-the-scenes look at a luxury event experience.",
-                        "heroBackground": "/event/sectionmainbg.jpg",
+                        "subtitle": "A behind-the-scenes look at a luxury event experience.",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
                         "featuredImage": "/event/blog1.jpg",
                         "featuredImageAlt": "Elegant event design",
                         "breadcrumb": [
@@ -2446,7 +2643,7 @@
                     "EventSupport1": {
                         "pretitle": "Support",
                         "title": "SUPPORT",
-                        "description": "From planning guidance to last-minute coordination.",
+                        "subtitle": "From planning guidance to last-minute coordination.",
                         "backgroundImage": "/event/sectionmainbg.jpg",
                         "heroSubtitle": "Fast response • thoughtful care • expert guidance",
                         "breadcrumb": [
@@ -2697,23 +2894,23 @@
                                 "links": [
                                     {
                                         "label": "About Us",
-                                        "href": "/about/aboutus"
+                                        "href": "/src/pages/aboutus"
                                     },
                                     {
                                         "label": "Teams",
-                                        "href": "/about/teams"
+                                        "href": "/src/pages/teams"
                                     },
                                     {
                                         "label": "Careers",
-                                        "href": "/about/careers"
+                                        "href": "/src/pages/careers"
                                     },
                                     {
                                         "label": "Awards",
-                                        "href": "/about/award"
+                                        "href": "/src/pages/award"
                                     },
                                     {
                                         "label": "Global Presence",
-                                        "href": "/about/globalpresence"
+                                        "href": "/src/pages/globalpresence"
                                     }
                                 ]
                             },
@@ -2722,19 +2919,19 @@
                                 "links": [
                                     {
                                         "label": "Weddings Events",
-                                        "href": "/event"
+                                        "href": "/src/pages/event/wedding"
                                     },
                                     {
                                         "label": "Corporate Events",
-                                        "href": "/event"
+                                        "href": "/src/pages/event/corporate"
                                     },
                                     {
                                         "label": "Entertainment",
-                                        "href": "/event"
+                                        "href": "/src/pages/event/entertainment"
                                     },
                                     {
                                         "label": "Social",
-                                        "href": "/event"
+                                        "href": "/src/pages/event/social"
                                     }
                                 ]
                             },
@@ -2743,19 +2940,19 @@
                                 "links": [
                                     {
                                         "label": "Blog",
-                                        "href": "/blog"
+                                        "href": "/src/pages/blog"
                                     },
                                     {
                                         "label": "Case Studies",
-                                        "href": "/casestudy"
+                                        "href": "/src/pages/casestudy"
                                     },
                                     {
                                         "label": "Gallery",
-                                        "href": "/gallery"
+                                        "href": "/src/pages/gallery"
                                     },
                                     {
                                         "label": "Support",
-                                        "href": "/support"
+                                        "href": "/src/pages/support"
                                     }
                                 ]
                             }
@@ -2763,11 +2960,11 @@
                         "footerLegalLinks": [
                             {
                                 "label": "Privacy Policy",
-                                "href": "/privacypolicy"
+                                "href": "/src/pages/privacypolicy"
                             },
                             {
                                 "label": "Terms & Conditions",
-                                "href": "/termscondition"
+                                "href": "/src/pages/termscondition"
                             }
                         ],
                         "footerContact": {
@@ -2782,6 +2979,764 @@
                             "buttonText": "Subscribe"
                         },
                         "copyrightText": "Copyright @ 2026. All rights reserved."
+                    }
+                }
+            },
+            "Banner": {
+                "variants": {
+                    "BusinessBanner1": {
+                        "backgroundImage": "/event/ban1.jpg",
+                        "backgroundImageTitle": "Summer Collection Campaign",
+                        "bannerHeight": 100,
+                        "pretitle": "The New Season",
+                        "title": "Exceptional Event Planning For Every Special Occasion Today.",
+                        "desc": "Creating unforgettable weddings, corporate events creative planning, flawless execution, and personalized experiences tailored to your vision.",
+                        "buttons": [
+                            {
+                                "label": "Book Event",
+                                "href": "/contact",
+                                "variant": "primary"
+                            },
+                            {
+                                "label": "View Plan",
+                                "href": "/event",
+                                "variant": "secondary"
+                            }
+                        ],
+                        "bannerSlides": [
+                            {
+                                "image": "/event/banner3.jpg",
+                                "video": "/categories/business/video.mp4",
+                                "alt": "Business website",
+                                "title": "Clear service pages",
+                                "desc": "Explain your services with strong sections and simple editing.",
+                                "button": {
+                                    "label": "Book Event",
+                                    "href": "/contact",
+                                    "variant": "primary"
+                                }
+                            },
+                            {
+                                "image": "/event/slideban2.jpg",
+                                "video": "/categories/business/video.mp4",
+                                "alt": "Business operations",
+                                "title": "Proof-led company pages",
+                                "desc": "Show results, offers, and conversion paths in one place.",
+                                "button": {
+                                    "label": "Book Event",
+                                    "href": "/contact",
+                                    "variant": "primary"
+                                }
+                            }
+                        ]
+                    },
+                    "BusinessBanner2": {
+                        "backgroundImage": "/event/banner.jpg",
+                        "backgroundImageTitle": "Business growth team",
+                        "backgroundVideo": "/event/video.mp4",
+                        "bannerBackgroundMode": "video",
+                        "bannerHeight": 80,
+                        "badge": "Built to perform",
+                        "decorativeNumber": "02",
+                        "pretitle": "Celebrate Every Special Moment",
+                        "title": "Turn ambitious business ideas into measurable growth.",
+                        "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
+                        "buttons": [
+                            {
+                                "label": "Book Event",
+                                "href": "/contact",
+                                "variant": "primary"
+                            },
+                            {
+                                "label": "View Plan",
+                                "href": "/event",
+                                "variant": "secondary"
+                            }
+                        ],
+                        "bannerSlides": [
+                            {
+                                "image": "/event/ban2.jpg",
+                                "video": "/event/video.mp4",
+                                "alt": "Business growth strategy",
+                                "title": "Exceptional Event Planning For Every Special Occasion Today.",
+                                "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
+                                "button": {
+                                    "label": "Book Event",
+                                    "href": "/contact",
+                                    "variant": "primary"
+                                }
+                            },
+                            {
+                                "image": "/event/banner6.jpg",
+                                "video": "/event/video.mp4",
+                                "alt": "Modern business workspace",
+                                "title": "Crafting Extraordinary Experiences For Every Grand Occasion.",
+                                "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
+                                "button": {
+                                    "label": "Book Event",
+                                    "href": "/contact",
+                                    "variant": "secondary"
+                                }
+                            },
+                            {
+                                "image": "/event/ban1.jpg",
+                                "video": "/event/video.mp4",
+                                "alt": "Elegant event celebration",
+                                "title": "Delivering Flawless Events from Concept Celebration.",
+                                "desc": "Create immersive moments with thoughtful design, expert coordination, and memorable execution.",
+                                "button": {
+                                    "label": "Book Event",
+                                    "href": "/contact",
+                                    "variant": "secondary"
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+            "Marquee": {
+                "variants": {
+                    "BusinessMarquee1": {
+                        "text": [
+                            "NIKE",
+                            "ADDIDAS",
+                            "RED-TAPE",
+                            "ALLEN-SOLLY",
+                            "PUMA · ZUDIO · BEWAKOF"
+                        ]
+                    },
+                    "BusinessMarquee2": {
+                        "text": [
+                            "STRATEGY",
+                            "OPERATIONS",
+                            "MARKETING",
+                            "TECHNOLOGY",
+                            "GROWTH · INSIGHT · IMPACT"
+                        ]
+                    }
+                }
+            },
+            "About": {
+                "variants": {
+                    "BusinessAbout1": {
+                        "pretitle": "About",
+                        "title": "About Events",
+                        "subtitle": "Elegant Events Delivered",
+                        "desc": "We create unforgettable events with creativity, precision, and passion. From weddings and corporate gatherings to birthdays weddings, corporate events, birthday parties, social gatherings and private celebrations.",
+                        "desc2": "At our event management company, we believe every celebration deserves to be extraordinary. With years of experience in planning weddings, corporate events, birthday parties, social gatherings, and private celebrations, we handle every detail with creativity, precision, and professionalism. From venue selection and elegant decorations to catering, entertainment create unforgettable events with creativity, precision, and passion.",
+                        "backgroundImage": "/event/about.jpg",
+                        "backgroundImageTitle": "Business office",
+                        "sideImage": "/event/about.jpg",
+                        "sideImageTitle": "Business design",
+                        "image2": "/event/corporateabout.jpg",
+                        "image2Alt": "Event Decoration",
+                        "stats1": [
+                            {
+                                "value": "10+",
+                                "label": "Years Experience"
+                            }
+                        ],
+                        "features": [
+                            {
+                                "icon": "IconUsers",
+                                "title": "Wedding Planning",
+                                "desc": "Personalized ceremonies and full venue coordination."
+                            },
+                            {
+                                "icon": "IconBuildingStore",
+                                "title": "Venue Decoration",
+                                "desc": "Signature decor that brings your vision to life."
+                            },
+                            {
+                                "icon": "IconBriefcase",
+                                "title": "Corporate Events",
+                                "desc": "Professional events planned with precision and polish."
+                            },
+                            {
+                                "icon": "IconHeartHandshake",
+                                "title": "Catering & Hospitality",
+                                "desc": "Curated menus and guest services for seamless events."
+                            },
+                            {
+                                "icon": "IconCalendar",
+                                "title": "Birthday Parties",
+                                "desc": "Creative celebrations for every age and occasion."
+                            },
+                            {
+                                "icon": "IconCamera",
+                                "title": "Photography & Video",
+                                "desc": "Capture every moment with expert visual storytelling."
+                            }
+                        ],
+                        "stats": [
+                            {
+                                "icon": "IconUsers",
+                                "value": "500+",
+                                "label": "Successful Events"
+                            },
+                            {
+                                "icon": "IconAward",
+                                "value": "10+",
+                                "label": "Years Experience"
+                            }
+                        ],
+                        "quote": "Every event has a story — we make sure yours is unforgettable.",
+                        "philosophyTitle": "How We Work",
+                        "philosophyDesc": "Clear messaging, strong sections, and fast editing for teams.",
+                        "buttons": [
+                            {
+                                "label": "View More",
+                                "href": "/about/aboutus",
+                                "variant": "primary"
+                            }
+                        ]
+                    },
+                    "BusinessAbout2": {
+                        "pretitle": "About the company",
+                        "title": "Practical strategy for the next stage of growth.",
+                        "subtitle": "Services, proof, and fast lead capture",
+                        "desc": "Show what your business does, why customers choose you, and how visitors can get in touch.",
+                        "desc2": "The content is business-specific while template designs can change component by component.",
+                        "backgroundImage": "/event/banner1.jpg",
+                        "backgroundImageTitle": "Business office",
+                        "sideImage": "/event/banner1.jpg",
+                        "sideImageTitle": "Business design",
+                        "philosophyTitle": "How We Work",
+                        "philosophyDesc": "Clear messaging, strong sections, and fast editing for teams.",
+                        "buttons": [
+                            {
+                                "label": "Get consultation",
+                                "href": "#",
+                                "variant": "primary"
+                            }
+                        ]
+                    }
+                }
+            },
+            "Product": {
+                "variants": {
+                    "BusinessProduct1": {
+                        "pretitle": "BANQUET ·",
+                        "title": "Dressed for the table, remembered for the",
+                        "highlightedText": "room.",
+                        "productInfoDesc": "Each piece is made to order in our Shanghai atelier, with a fitting consultation included.",
+                        "productItems": [
+                            {
+                                "category": "BANQUET",
+                                "title": "Pomegranate Dupioni",
+                                "desc": "Pure dupioni silk · Hand-embroidered collar",
+                                "image": "/categories/business/template1/polo.png"
+                            },
+                            {
+                                "category": "BANQUET",
+                                "title": "Midnight Charmeuse",
+                                "desc": "Silk charmeuse · Gold piping · Side slit",
+                                "image": "/categories/business/template1/7.jfif"
+                            },
+                            {
+                                "category": "BANQUET",
+                                "title": "Jade Jacquard",
+                                "desc": "Silk jacquard · Phoenix motif · Qing-era pattern",
+                                "image": "/categories/business/template1/8.jfif"
+                            },
+                            {
+                                "category": "BANQUET",
+                                "title": "Ivory Shantung",
+                                "desc": "Shantung silk · Vermillion piping · Classic silhouette",
+                                "image": "/categories/business/template1/9.jfif"
+                            }
+                        ]
+                    },
+                    "BusinessProduct2": {
+                        "productSectionTitle": "Growth Advisory Services",
+                        "productTitle": "Business Growth Services",
+                        "productSubtitle": "Ready to customize",
+                        "productInfoTitle": "Everything your company needs online",
+                        "productInfoDesc": "Use service cards to explain offers, packages, capabilities, or featured work.",
+                        "productFeatures": [
+                            {
+                                "label": "Strategy",
+                                "price": "Included"
+                            },
+                            {
+                                "label": "Website",
+                                "price": "Included"
+                            },
+                            {
+                                "label": "SEO",
+                                "price": "Optional"
+                            }
+                        ],
+                        "productTotalPrice": "Custom",
+                        "productShippingText": "Fast setup available",
+                        "productSlides": [
+                            {
+                                "image": "/categories/business/bg1.jpg",
+                                "alt": "Consulting",
+                                "productTitle": "Consulting",
+                                "productSubtitle": "Growth Planning",
+                                "productInfoTitle": "Clear strategy",
+                                "productInfoDesc": "A focused service block for your leading offer.",
+                                "productFeatures": [
+                                    {
+                                        "label": "Audit",
+                                        "price": "Included"
+                                    },
+                                    {
+                                        "label": "Plan",
+                                        "price": "Included"
+                                    }
+                                ],
+                                "productTotalPrice": "Custom",
+                                "productShippingText": "Fast setup available",
+                                "button": {
+                                    "label": "Talk to us",
+                                    "href": "#",
+                                    "variant": "primary"
+                                }
+                            }
+                        ],
+                        "productItems": [
+                            {
+                                "title": "Consulting",
+                                "category": "Service",
+                                "desc": "A focused service block for your leading business offer.",
+                                "image": "/categories/business/bg1.jpg",
+                                "alt": "Business consulting"
+                            },
+                            {
+                                "title": "Operations",
+                                "category": "Service",
+                                "desc": "Show the process and support your customers can expect.",
+                                "image": "/categories/business/bg2.jpg",
+                                "alt": "Business operations"
+                            }
+                        ],
+                        "buttons": [
+                            {
+                                "label": "Talk to us",
+                                "href": "#",
+                                "variant": "primary"
+                            }
+                        ]
+                    }
+                }
+            },
+            "Stats": {
+                "variants": {
+                    "BusinessStats1": {
+                        "pretitle": "शिल्प कौशल · CRAFTMANSHIP",
+                        "title": "Fourteen hours of finishing. One button at a time.",
+                        "desc": "Every knot button is hand-formed from the same bolt of silk as the garment itself. Our master button-maker, Wu Lifen, has been making them since 1982. There is no machine that does what her hands do.",
+                        "stats": [
+                            {
+                                "value": "14h",
+                                "label": "PER GARMENT"
+                            },
+                            {
+                                "value": "12",
+                                "label": "KNOT BUTTONS"
+                            },
+                            {
+                                "value": "3rd",
+                                "label": "GENERATION"
+                            }
+                        ],
+                        "backgroundImage": "/categories/business/template1/stats-banner.jpg",
+                        "backgroundImageTitle": "Hand-finished silk garment craftsmanship"
+                    }
+                }
+            },
+            "Testimonial": {
+                "variants": {
+                    "BusinessTestimonial1": {
+                        "pretitle": "Testimonial",
+                        "title": "Memorable Experiences",
+                        "desc": "Happy Client Experiences.",
+                        "testimonialNav": {
+                            "prevIcon": "IconChevronLeft",
+                            "nextIcon": "IconChevronRight"
+                        },
+                        "testimonialItems": [
+                            {
+                                "quote": "I wore the Jade Jacquard for my sister's reception in Delhi. The craftsmanship is unparalleled, and it perfectly blended traditional motifs with a modern silhouette The craftsmanship is unparalleled, and it perfectly blended.",
+                                "initials": "AK",
+                                "name": "Ananya Kapoor",
+                                "role": "Wedding Reception Banglore"
+                            },
+                            {
+                                "quote": "Three magazine covers, two award nights. Every time I need a statement piece, I reach for Gen-Z. The Midnight Charmeuse turned every head at the Mumbai Business Gala The craftsmanship is unparalleled, and it perfectly blended.",
+                                "initials": "RS",
+                                "name": "Riya Sharma",
+                                "role": "Celebrity Stylist pune Mumbai"
+                            },
+                            {
+                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
+                                "initials": "NV",
+                                "name": "Neha Verma",
+                                "role": "Bespoke Commission Noida"
+                            },
+                            {
+                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
+                                "initials": "NV",
+                                "name": "Neha Verma",
+                                "role": "Bespoke Commission Noida"
+                            },
+                            {
+                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
+                                "initials": "NV",
+                                "name": "Neha Verma",
+                                "role": "Bespoke Commission Noida"
+                            },
+                            {
+                                "quote": "I commissioned a bespoke silk piece for a high-profile commercial gala in Noida. The fitting process was seamless, and the memories will truly last a generation The craftsmanship is unparalleled, and it perfectly blended.",
+                                "initials": "NV",
+                                "name": "Neha Verma",
+                                "role": "Bespoke Commission Noida"
+                            }
+                        ]
+                    },
+                    "BusinessTestimonial2": {
+                        "pretitle": "Our clients",
+                        "title": "Business leaders on the value we delivered.",
+                        "desc": "Use real customer feedback to build trust with new visitors.",
+                        "testimonialItems": [
+                            {
+                                "name": "Aarav Mehta",
+                                "role": "Founder, Studio North",
+                                "quote": "The site made our work easier to understand and brought in better leads within the first week.",
+                                "image": "/bg1.jpg",
+                                "rating": "5.0"
+                            },
+                            {
+                                "name": "Neha Kapoor",
+                                "role": "Marketing Lead",
+                                "quote": "Clean sections, fast pages, and the editor keeps the content simple for our whole team.",
+                                "image": "/bg2.jpg",
+                                "rating": "4.9"
+                            },
+                            {
+                                "name": "Rahul Verma",
+                                "role": "Operations Head",
+                                "quote": "We finally have a website that looks premium and still feels practical to update.",
+                                "image": "/blackbay.png",
+                                "rating": "5.0"
+                            },
+                            {
+                                "name": "Isha Malhotra",
+                                "role": "Creative Director",
+                                "quote": "The layouts gave our brand a sharper story and made every service easier to browse.",
+                                "image": "/shaye.png",
+                                "rating": "4.8"
+                            },
+                            {
+                                "name": "Kabir Anand",
+                                "role": "Product Manager",
+                                "quote": "We could test different sections quickly without losing the polished look of the page.",
+                                "image": "/stylam.png",
+                                "rating": "4.7"
+                            },
+                            {
+                                "name": "Sara Khan",
+                                "role": "Business Owner",
+                                "quote": "Visitors understand what we offer faster, and enquiries feel more relevant now.",
+                                "image": "/prod2.jpg",
+                                "rating": "5.0"
+                            }
+                        ]
+                    }
+                }
+            },
+            "EventCategoryDetails": {
+                "variants": {
+                    "wedding": {
+                        "pretitle": "TIMELESS LOVE",
+                        "title": "Wedding Events",
+                        "description": "Transform your wedding day into a timeless celebration filled with elegance, love, and unforgettable memories.",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                        "heroImage": "/event/wedding1.jpg",
+                        "introTitle": "Crafting Your Perfect Love Story",
+                        "introDescription": "Every couple has a unique story, and we believe their wedding should reflect that. We manage everything from venue selection to decoration, design, guest flow, and timelines so you can enjoy your day stress-free Every couple has a unique story, and we believe their wedding should reflect that. We manage everything from venue selection to decoration, design, guest flow, and timelines so you can enjoy your day stress-free Every couple has a unique story, and we believe their wedding should reflect that. We manage everything from venue selection to decoration, design, guest flow, and timelines so you can enjoy your day stress-free.",
+                        "features": [
+                            {
+                                "icon": "Heart",
+                                "title": "Floral & Decor Design",
+                                "description": "Enchanting arrangements and layout themes curated to fit your style."
+                            },
+
+                            {
+                                "icon": "MapPin",
+                                "title": "Venue Scouting",
+                                "description": "Finding the perfect backdrop for your ceremony and reception."
+                            }
+                        ],
+                        "packages": [
+                            {
+                                "name": "Silver Package",
+                                "price": "₹25,000",
+                                "description": "Day-of coordination and essential decor consultation.",
+                                "features": [
+                                    "On-site coordinator (8 hours)",
+                                    "Vendor check-ins",
+                                    "Basic table decor setup",
+                                    "Rehearsal direction"
+                                ]
+                            },
+                            {
+                                "name": "Gold Package",
+                                "price": "₹45,000",
+                                "description": "Partial planning, layout design, and decor setup.",
+                                "features": [
+                                    "On-site coordinator (Full Day)",
+                                    "Full design & styling roadmap",
+                                    "AV & lighting planning assistance",
+                                    "Custom floral elements",
+                                    "Unlimited communication"
+                                ]
+                            },
+                            {
+                                "name": "Platinum Package",
+                                "price": "₹80,000",
+                                "description": "Complete end-to-end wedding planning and VIP design.",
+                                "features": [
+                                    "Dedicated planning team",
+                                    "Budget administration",
+                                    "Full styling and premium florals",
+                                    "Luxury guest transfer coordination",
+                                    "Post-event wraps and thank-yous"
+                                ]
+                            }
+                        ],
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Events",
+                                "href": "/src/pages/event"
+                            },
+                            {
+                                "label": "Wedding Events",
+                                "href": ""
+                            }
+                        ]
+                    },
+                    "corporate": {
+                        "pretitle": "PROFESSIONAL EXCELLENCE",
+                        "title": "Corporate Events",
+                        "description": "Create impactful corporate events that reflect your brand's professionalism, vision, and values.",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                        "heroImage": "/event/corporate1.jpg",
+                        "introTitle": "Seamless Corporate Productions",
+                        "introDescription": "From executive conferences and product launches to team building retreats, we handle premium staging, audio-visual production, branding, and catering to ensure a flawless experience From executive conferences and product launches to team building retreats, we handle premium staging, audio-visual production, branding, and catering to ensure a flawless experience From executive conferences and product launches to team building retreats, we handle premium staging, audio-visual production, branding, and catering to ensure a flawless experience.",
+                        "features": [
+                            {
+                                "icon": "Presentation",
+                                "title": "Advanced AV Production",
+                                "description": "Crystal-clear audio, dynamic presentation setups, and lighting."
+                            },
+                            {
+                                "icon": "Users",
+                                "title": "Stakeholder Hospitality",
+                                "description": "Smooth registration, dietary catering, and luxury guest lounges."
+                            }
+                        ],
+                        "packages": [
+                            {
+                                "name": "Silver Package",
+                                "price": "₹30,000",
+                                "description": "Core meeting planning and setup.",
+                                "features": [
+                                    "Digital registration",
+                                    "Projector & sound package",
+                                    "Standard buffet catering",
+                                    "Signage installation"
+                                ]
+                            },
+                            {
+                                "name": "Gold Package",
+                                "price": "₹60,500",
+                                "description": "Multi-session conferences & branding.",
+                                "features": [
+                                    "Advanced AV with sound engineer",
+                                    "Branded stage backdrop",
+                                    "Plated lunch options",
+                                    "Sponsor wall & networking lounge",
+                                    "Feedback analysis"
+                                ]
+                            },
+                            {
+                                "name": "Platinum Package",
+                                "price": "₹120,000",
+                                "description": "Premium summits and VIP gala dinners.",
+                                "features": [
+                                    "Complete staging & LED wall production",
+                                    "Guest hotel booking manager",
+                                    "Five-star catering & open bar",
+                                    "Promotional media production",
+                                    "Live streaming suite"
+                                ]
+                            }
+                        ],
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Events",
+                                "href": "/src/pages/event"
+                            },
+                            {
+                                "label": "Corporate Events",
+                                "href": ""
+                            }
+                        ]
+                    },
+                    "social": {
+                        "pretitle": "CELEBRATE CONNECTIONS",
+                        "title": "Social Events",
+                        "description": "From intimate family reunions to grand social celebrations, we create unforgettable experiences.",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                        "heroImage": "/event/social1.jpg",
+                        "introTitle": "Warm and Welcoming Celebrations",
+                        "introDescription": "From executive conferences and product launches to team building retreats, we handle premium staging, audio-visual production, branding, and catering to ensure a flawless experience From executive conferences and product launches to team building retreats, we handle premium staging, audio-visual production, branding, and catering to ensure a flawless experience From executive conferences and product launches to team building retreats, we handle premium staging, audio-visual production, branding, and catering to ensure a flawless experience .",
+                        "features": [
+                            {
+                                "icon": "Music",
+                                "title": "Live Entertainment",
+                                "description": "DJs, live musicians, and child-friendly entertainment bookings."
+                            },
+                            {
+                                "icon": "ChefHat",
+                                "title": "Custom Catering",
+                                "description": "Finger foods, buffet choices, and customized cake designs."
+                            }
+                        ],
+                        "packages": [
+                            {
+                                "name": "Bronze Tier",
+                                "price": "₹12,000",
+                                "description": "Intimate home or backyard parties.",
+                                "features": [
+                                    "Theme design consultation",
+                                    "Standard table and chair rentals",
+                                    "Basic backdrop & balloon arch",
+                                    "3-hour hosting assistant"
+                                ]
+                            },
+                            {
+                                "name": "Silver Tier",
+                                "price": "₹28,000",
+                                "description": "Larger hall gatherings and birthdays.",
+                                "features": [
+                                    "Full decor setup & strike",
+                                    "Premium photobooth with prints",
+                                    "Buffet catering management",
+                                    "DJ booking and basic light rig",
+                                    "Cake cutting service"
+                                ]
+                            },
+                            {
+                                "name": "Gold Tier",
+                                "price": "₹50,000",
+                                "description": "Grand galas and milestone anniversaries.",
+                                "features": [
+                                    "Exclusive venue coordination",
+                                    "Luxurious floral arrangements",
+                                    "Gourmet catering & signature bar",
+                                    "Live band/entertainers booking",
+                                    "Event photographer & video highlights"
+                                ]
+                            }
+                        ],
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Events",
+                                "href": "/src/pages/event"
+                            },
+                            {
+                                "label": "Social Events",
+                                "href": ""
+                            }
+                        ]
+                    },
+                    "entertainment": {
+                        "pretitle": "VIBRANT SPECTACLES",
+                        "title": "Entertainment Events",
+                        "description": "Bring energy, creativity, and unforgettable entertainment to every celebration with expertly planned events.",
+                        "backgroundImage": "/event/sectionmainbg.jpg",
+                        "heroImage": "/event/entertainment1.jpg",
+                        "introTitle": "Electrifying Production & Showmanship",
+                        "introDescription": "Live concerts, music festivals, fashion shows, and cultural events demand premium lighting, acoustics, crowd safety, and stage designs that captivate audiences. We handle the logistics so the talent can shine Live concerts, music festivals, fashion shows, and cultural events demand premium lighting, acoustics, crowd safety, and stage designs that captivate audiences. We handle the logistics so the talent can shine Live concerts, music festivals, fashion shows, and cultural events demand premium lighting, acoustics, crowd safety, and stage designs that captivate audiences. We handle the logistics so the talent can shine.",
+                        "features": [
+                            {
+                                "icon": "Sparkles",
+                                "title": "High-End Show Staging",
+                                "description": "Premium sound systems, smoke effects, and programmable stage lighting."
+                            },
+                            {
+                                "icon": "Shield",
+                                "title": "Crowd & Safety Logistics",
+                                "description": "Security planning, crowd barriers, and layout licensing support."
+                            }
+                        ],
+                        "packages": [
+                            {
+                                "name": "Base Show Package",
+                                "price": "₹40,000",
+                                "description": "Intimate live shows or club stages.",
+                                "features": [
+                                    "Core PA system & mic setup",
+                                    "4 programmable stage lights",
+                                    "Basic security mapping",
+                                    "Ticket scanning helper"
+                                ]
+                            },
+                            {
+                                "name": "Pro Show Package",
+                                "price": "₹90,000",
+                                "description": "Outdoor stages or ballroom shows.",
+                                "features": [
+                                    "Pro Line-Array sound setup",
+                                    "Moving head light fixtures & fog",
+                                    "Artist greenroom hospitality",
+                                    "Backstage layout control",
+                                    "Multi-camera recording"
+                                ]
+                            },
+                            {
+                                "name": "Festival/Mega Package",
+                                "price": "₹180,000",
+                                "description": "Large outdoor arenas or complex multi-day festivals.",
+                                "features": [
+                                    "High-power production and large LED screen",
+                                    "Rigging and stage structure building",
+                                    "Full crowd control and barrier system",
+                                    "Artist liaison and hotel booking",
+                                    "Festival marketing materials"
+                                ]
+                            }
+                        ],
+                        "breadcrumb": [
+                            {
+                                "label": "Home",
+                                "href": "/"
+                            },
+                            {
+                                "label": "Events",
+                                "href": "/src/pages/event"
+                            },
+                            {
+                                "label": "Entertainment Events",
+                                "href": ""
+                            }
+                        ]
                     }
                 }
             }
