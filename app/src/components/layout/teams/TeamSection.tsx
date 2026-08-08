@@ -63,29 +63,36 @@ export default function TeamSection({ data }: { data: TeamsVariant }) {
                                 key={idx}
                                 className="group flex flex-col overflow-hidden rounded-[2rem] border border-[#f4d4e1] bg-white hover:shadow-2xl hover:-translate-y-2 transition-all duration-300"
                             >
-                                {/* Image */}
-                                <div className="relative h-64 overflow-hidden">
-                                    <Image
-                                        src={member.image ?? "/event/team1.jpg"}
-                                        alt={member.name ?? "Team Member"}
-                                        fill
-                                        className="object-cover group-hover:scale-105 transition-transform duration-700"
-                                        sizes="(max-width:1024px) 100vw, 33vw"
-                                    />
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+                                <Link 
+                                    href={`/src/pages/teamdetails?id=${member.id || (member.name ?? "").toLowerCase().replace(/\s+/g, "-")}`}
+                                    className="flex flex-col flex-1 cursor-pointer"
+                                >
+                                    {/* Image */}
+                                    <div className="relative h-64 overflow-hidden">
+                                        <Image
+                                            src={member.image ?? "/event/team1.jpg"}
+                                            alt={member.name ?? "Team Member"}
+                                            fill
+                                            className="object-cover group-hover:scale-105 transition-transform duration-700"
+                                            sizes="(max-width:1024px) 100vw, 33vw"
+                                        />
+                                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
 
-                                    {/* Department badge */}
-                                    <span className="absolute top-4 left-4 bg-white/90 text-[#d61b58] text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
-                                        {member.department}
-                                    </span>
-                                </div>
+                                        {/* Department badge */}
+                                        <span className="absolute top-4 left-4 bg-white/90 text-[#d61b58] text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                                            {member.department}
+                                        </span>
+                                    </div>
 
-                                {/* Content */}
-                                <div className="flex flex-col flex-1 p-6">
-                                    <h3 className="text-lg font-extrabold text-slate-900">{member.name}</h3>
-                                    <p className="text-xs font-semibold uppercase tracking-widest text-[#d61b58] mb-2">{member.role}</p>
-                                    <p className="text-sm text-slate-500 leading-5 flex-1">{member.bio}</p>
+                                    {/* Content */}
+                                    <div className="flex flex-col flex-1 p-6 pb-2">
+                                        <h3 className="text-lg font-extrabold text-slate-900 group-hover:text-[#d61b58] transition-colors duration-200">{member.name}</h3>
+                                        <p className="text-xs font-semibold uppercase tracking-widest text-[#d61b58] mb-2">{member.role}</p>
+                                        <p className="text-sm text-slate-500 leading-5 flex-1">{member.bio}</p>
+                                    </div>
+                                </Link>
 
+                                <div className="px-6 pb-6 pt-2">
                                     {/* Divider */}
                                     <div className="my-2 h-px bg-[#f4d4e1]" />
 

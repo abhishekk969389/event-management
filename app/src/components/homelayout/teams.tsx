@@ -83,7 +83,7 @@ const SpeakersSection = () => {
 
         {teamsData?.joinButton && (
           <div className="mt-10 flex justify-center">
-            <Link href={teamsData.joinButton.href ?? '#'} className="group inline-flex h-14 items-center justify-center rounded-full bg-[#d61b58] px-6 text-sm font-semibold text-white shadow-xl shadow-[#d61b58]/10 transition hover:bg-[#b01648] whitespace-nowrap">
+            <Link href={teamsData.joinButton.href ?? '/src/pages/teams'} className="group inline-flex h-14 items-center justify-center rounded-full bg-[#d61b58] px-6 text-sm font-semibold text-white shadow-xl shadow-[#d61b58]/10 transition hover:bg-[#b01648] whitespace-nowrap">
               {teamsData.joinButton.label ?? 'View Teams'}
               <span className="ml-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/15 transition-transform duration-300 group-hover:translate-x-3" aria-hidden>
                 {renderIcon(teamsData.joinButton.icon ?? 'IconArrowRight', 'h-4 w-4')}

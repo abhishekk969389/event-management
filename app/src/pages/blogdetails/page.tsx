@@ -13,17 +13,17 @@ const BlogDetailsPage = async ({ searchParams }: PageProps) => {
 
   const data = getBlogDetailsData(id) as BlogDetailsVariant | undefined;
   const blogData = getBlogData();
-  
+
   if (!data) {
     return null;
   }
 
-  const relatedPosts = data.relatedPosts ?? blogData?.posts ?? [];
+  const relatedPosts = blogData?.posts ?? data.relatedPosts ?? [];
 
   return (
-    <main className="bg-zinc-50 font-sans text-slate-900">
+    <main className="font-sans text-slate-900">
       <Banner data={data} />
-      <BlogDetailsSection data={data} relatedPosts={relatedPosts} />
+      <BlogDetailsSection data={data} relatedPosts={relatedPosts} currentId={id} />
     </main>
   );
 };

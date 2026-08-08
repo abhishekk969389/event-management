@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import * as TablerIcons from "@tabler/icons-react";
 import { getGalleryData } from "../../lib/getData";
 import NextImage from "next/image";
@@ -16,18 +17,26 @@ const GallerySection = () => {
     const section = sectionRef.current;
     if (!section) return;
 
+    const showSection = () => setIsVisible(true);
+
+    showSection();
+    const fallbackTimer = window.setTimeout(showSection, 250);
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setIsVisible(true);
+          showSection();
           observer.disconnect();
         }
       },
-      { threshold: 0.25 }
+      { threshold: 0.15 }
     );
 
     observer.observe(section);
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(fallbackTimer);
+    };
   }, []);
 
   const renderIcon = (iconName?: string, className: string = "h-5 w-5") => {
@@ -94,12 +103,15 @@ const GallerySection = () => {
 
         {data.cta && (
           <div className="mt-10 flex justify-center">
-            <button className="group inline-flex h-14 items-center justify-center rounded-full bg-[#d61b58] px-6 text-sm font-semibold text-white shadow-xl shadow-[#d61b58]/10 transition hover:bg-[#b01648] whitespace-nowrap">
+            <Link
+              href={data.cta.href ?? "/src/pages/gallery"}
+              className="group inline-flex h-14 items-center justify-center rounded-full bg-[#d61b58] px-6 text-sm font-semibold text-white shadow-xl shadow-[#d61b58]/10 transition hover:bg-[#b01648] whitespace-nowrap"
+            >
               {data.cta.label}
               <span className="ml-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/15 transition-transform duration-300 group-hover:translate-x-3">
                 {renderIcon(data.cta?.icon, "h-4 w-4")}
               </span>
-            </button>
+            </Link>
           </div>
         )}
       </div>

@@ -14,18 +14,26 @@ const BlogSection = () => {
     const section = sectionRef.current;
     if (!section) return;
 
+    const showSection = () => setIsVisible(true);
+
+    showSection();
+    const fallbackTimer = window.setTimeout(showSection, 250);
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setIsVisible(true);
+          showSection();
           observer.disconnect();
         }
       },
-      { threshold: 0.25 }
+      { threshold: 0.15 }
     );
 
     observer.observe(section);
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(fallbackTimer);
+    };
   }, []);
 
   return (

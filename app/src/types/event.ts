@@ -364,12 +364,19 @@ export interface TeamMemberSocial {
 }
 
 export interface TeamMember {
+  backgroundImage: string | undefined;
+	id?: string;
 	name?: string;
 	role?: string;
 	department?: string;
 	image?: string;
 	bio?: string;
 	social?: TeamMemberSocial;
+	email?: string;
+	phone?: string;
+	skills?: string[];
+	longBio?: string;
+	stats?: { label: string; value: string }[];
 }
 
 export interface TeamDepartment {
@@ -522,12 +529,30 @@ export interface CareersStat {
 	label?: string;
 }
 
+export interface CareersApplyForm {
+	title?: string;
+	subtitle?: string;
+	locations?: string[];
+	noticePeriods?: string[];
+	submitLabel?: string;
+	successTitle?: string;
+	successDescription?: string;
+	backToCareersLabel?: string;
+	homeLabel?: string;
+	jobDetailsTitle?: string;
+	whyJoinUsTitle?: string;
+}
+
 export interface CareersRole {
+	id?: string;
 	title?: string;
 	location?: string;
 	type?: string;
 	description?: string;
 	applyHref?: string;
+	department?: string;
+	experience?: string;
+	postedOn?: string;
 }
 
 export interface CareersFeature {
@@ -538,6 +563,12 @@ export interface CareersFeature {
 export interface CareersCulturePoint {
 	title?: string;
 	description?: string;
+}
+
+export interface WhyJoinUsItem {
+	title?: string;
+	description?: string;
+	icon?: string;
 }
 
 export interface CareersVariant {
@@ -556,6 +587,8 @@ export interface CareersVariant {
 	quoteAuthor?: string;
 	ctaLabel?: string;
 	ctaHref?: string;
+	whyJoinUs?: WhyJoinUsItem[];
+	applyForm?: CareersApplyForm;
 }
 
 export interface SupportFeature {

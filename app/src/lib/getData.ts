@@ -23,6 +23,7 @@ import type {
     OurStoryVariant,
     VisionMissionVariant,
     TeamsVariant,
+    TeamMember,
     GlobalPresenceVariant,
     CareersVariant,
     AwardsPageVariant,
@@ -78,4 +79,12 @@ export const getEventCategoryDetailsData = (categoryKey: string): EventDetailVar
 
 export const getPageComponentsData = (template: string, pageName: string) => {
     return data.Event.templateComponents?.[template]?.pages?.[pageName]?.components || [];
+};
+
+export const getTeamMemberData = (id: string): TeamMember | undefined => {
+    const teams = getTeamsData();
+    return (teams.members ?? []).find(
+        (member) => member.id === id || 
+                    member.name?.toLowerCase().replace(/\s+/g, "-") === id
+    );
 };
