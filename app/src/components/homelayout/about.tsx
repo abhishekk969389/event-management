@@ -34,7 +34,7 @@ const AboutSection = () => {
   const cardStat = stats[0];
 
   return (
-    <section ref={sectionRef} className="relative w-full bg-[#] mt-8 md:mt-10 lg:mt-12  overflow-hidden">
+    <section ref={sectionRef} className="relative w-full bg-white mt-8 md:mt-10 lg:mt-12  overflow-hidden">
       {data.backgroundImage && (
         <div className="pointer-events-none absolute inset-0 -z-10 opacity-20">
           <Image src={data.backgroundImage} alt={data.backgroundImageTitle ?? 'Background'} fill className="object-cover" sizes="100vw" />
