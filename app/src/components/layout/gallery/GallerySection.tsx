@@ -49,7 +49,7 @@ export default function GallerySection({ data }: { data: GalleryVariant }) {
             filteredCards.map((card, idx) => (
               <a
                 key={idx}
-                href={card.image ?? card.href ?? "#"}
+                href={`/src/pages/gallery/preview?type=mainpage&category=${selectedTabKey}&index=${idx}`}
                 target="_blank"
                 rel="noreferrer"
                 aria-label={card.title ?? card.subtitle ?? "Gallery image"}

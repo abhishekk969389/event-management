@@ -17,28 +17,25 @@ const Header = () => {
     const [openMobileSubmenu, setOpenMobileSubmenu] = useState<number | null>(null);
     const router = useRouter();
     const pathname = usePathname();
-    const isActive = (href: string) => {
-        if (href === "/") return pathname === "/";
-        return pathname === href || pathname.startsWith(`${href}/`);
+    const isActive = (item: MenuItem) => {
+        if (item.href && item.href !== "/") {
+            if (pathname === item.href || pathname.startsWith(`${item.href}/`)) {
+                return true;
+            }
+        }
+        if (item.children && item.children.length > 0) {
+            return item.children.some(child => child.href && (pathname === child.href || pathname.startsWith(`${child.href}/`)));
+        }
+        if (item.href === "/") return pathname === "/";
+        return false;
     };
 
     const logoObj = typeof headerData.logo === "object" && headerData.logo !== null ? headerData.logo : undefined;
 
     const handleBookNow = (event?: React.MouseEvent<HTMLButtonElement>) => {
         event?.preventDefault();
-
-        const section = document.getElementById("contact");
-
-        if (pathname === "/") {
-            section?.scrollIntoView({ behavior: "smooth", block: "start" });
-            setTimeout(() => {
-                const firstField = section?.querySelector("input, textarea") as HTMLInputElement | HTMLTextAreaElement | null;
-                firstField?.focus();
-            }, 400);
-            return;
-        }
-
-        router.push("/#contact");
+        setMenuOpen(false);
+        router.push("/src/pages/contact");
     };
 
 
@@ -88,7 +85,12 @@ const Header = () => {
                         {headerData.menu?.map((item: MenuItem, index: number) => (
                             <li key={index} className="relative group flex items-center">
                                 <Link
-                                    href={item.href}
+                                    href={item.href || "#"}
+                                    onClick={(e) => {
+                                        if (!item.href || item.href === "#" || (item.children && item.children.length > 0)) {
+                                            e.preventDefault();
+                                        }
+                                    }}
                                     className={`relative flex items-center gap-1 py-1 transition-colors
         after:absolute
         after:left-0
@@ -101,7 +103,7 @@ const Header = () => {
         after:transition-transform
         after:duration-300
         hover:after:scale-x-100
-        ${isActive(item.href)
+        ${isActive(item)
                                             ? "text-[#d61b58] after:scale-x-100"
                                             : "text-slate-600 hover:text-[#d61b58]"
                                         }`}
@@ -168,12 +170,19 @@ const Header = () => {
                             <li key={index}>
                                 <div className="flex items-center justify-between">
                                     <Link
-                                        href={item.href}
-                                        className={`block py-2 transition-colors ${pathname === item.href
+                                        href={item.href || "#"}
+                                        className={`block py-2 transition-colors ${isActive(item)
                                             ? "text-[#d61b58]"
                                             : "text-slate-600 hover:text-[#d61b58]"
                                             }`}
-                                        onClick={() => !item.children && setMenuOpen(false)}
+                                        onClick={(e) => {
+                                            if (!item.href || item.href === "#" || (item.children && item.children.length > 0)) {
+                                                e.preventDefault();
+                                                setOpenMobileSubmenu(openMobileSubmenu === index ? null : index);
+                                            } else {
+                                                setMenuOpen(false);
+                                            }
+                                        }}
                                     >
                                         {item.label}
                                     </Link>

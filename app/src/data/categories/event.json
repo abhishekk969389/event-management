@@ -222,8 +222,12 @@
               },
               {
                 "label": "ABOUT",
-                "href": "/src/pages/aboutus",
+                "href": "",
                 "children": [
+                  {
+                    "label": "Company Overview",
+                    "href": "/src/pages/aboutus"
+                  },
                   {
                     "label": "Our Story",
                     "href": "/src/pages/ourstory"
@@ -243,10 +247,6 @@
                   {
                     "label": "Global Presence",
                     "href": "/src/pages/globalpresence"
-                  },
-                  {
-                    "label": " Careers",
-                    "href": "/src/pages/careers"
                   }
                 ]
               },
@@ -261,6 +261,10 @@
               {
                 "label": "BLOG",
                 "href": "/src/pages/blog"
+              },
+              {
+                "label": " CAREERS",
+                "href": "/src/pages/careers"
               },
               {
                 "label": "CONTACT",
@@ -443,7 +447,18 @@
                 "title": "Pink Floral Wedding Showcase",
                 "description": "A dreamy seaside ceremony with elegant floral decor and curated guest experiences.",
                 "link": "#",
-                "category": "Wedding Events"
+                "category": "Wedding Events",
+                "id": "pink-floral-wedding-showcase",
+                "longDescription": "Welcome to the Pink Floral Wedding Showcase. A dreamy seaside ceremony with elegant floral decor and curated guest experiences. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at New York on January 21, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/wedding2.jpg",
@@ -453,7 +468,18 @@
                 "title": "Sunset Beach Wedding Ceremony",
                 "description": "Romantic vows beneath a flower-draped arch and a sunset reception by the water.",
                 "link": "#",
-                "category": "Wedding Events"
+                "category": "Wedding Events",
+                "id": "sunset-beach-wedding-ceremony",
+                "longDescription": "Welcome to the Sunset Beach Wedding Ceremony. Romantic vows beneath a flower-draped arch and a sunset reception by the water. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at California on Feb 14, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/wedding3.jpg",
@@ -463,7 +489,18 @@
                 "title": "Luxury Ballroom Wedding Reception",
                 "description": "A glamorous evening event with fine dining, live music, and elegant lighting.",
                 "link": "#",
-                "category": "Wedding Events"
+                "category": "Wedding Events",
+                "id": "luxury-ballroom-wedding-reception",
+                "longDescription": "Welcome to the Luxury Ballroom Wedding Reception. A glamorous evening event with fine dining, live music, and elegant lighting. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at London, UK on March 10, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/wedding4.jpg",
@@ -473,7 +510,18 @@
                 "title": "Garden Chateau Wedding Celebration",
                 "description": "Intimate garden styling with luxe floral arrangements and refined dining.",
                 "link": "#",
-                "category": "Wedding Events"
+                "category": "Wedding Events",
+                "id": "garden-chateau-wedding-celebration",
+                "longDescription": "Welcome to the Garden Chateau Wedding Celebration. Intimate garden styling with luxe floral arrangements and refined dining. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Paris on March 22, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/wedding5.jpg",
@@ -483,7 +531,18 @@
                 "title": "Clifftop Destination Wedding",
                 "description": "A blue-domed seaside ceremony with a magical sunset reception.",
                 "link": "#",
-                "category": "Wedding Events"
+                "category": "Wedding Events",
+                "id": "clifftop-destination-wedding",
+                "longDescription": "Welcome to the Clifftop Destination Wedding. A blue-domed seaside ceremony with a magical sunset reception. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Santorini on April 05, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/wedding2.jpg",
@@ -493,7 +552,18 @@
                 "title": "Vineyard Villa Wedding Dinner",
                 "description": "Rustic elegance with candlelit long-table dining among rolling vineyards.",
                 "link": "#",
-                "category": "Wedding Events"
+                "category": "Wedding Events",
+                "id": "vineyard-villa-wedding-dinner",
+                "longDescription": "Welcome to the Vineyard Villa Wedding Dinner. Rustic elegance with candlelit long-table dining among rolling vineyards. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Tuscany, Italy on May 12, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/corporate1.jpg",
@@ -503,7 +573,18 @@
                 "title": "Executive Conference Summit",
                 "description": "A premium corporate event focused on leadership, networking, and growth strategy.",
                 "link": "#",
-                "category": "Corporate Events"
+                "category": "Corporate Events",
+                "id": "executive-conference-summit",
+                "longDescription": "Welcome to the Executive Conference Summit. A premium corporate event focused on leadership, networking, and growth strategy. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at New York on April 25, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/corporate2.jpg",
@@ -513,7 +594,18 @@
                 "title": "Product Launch Experience",
                 "description": "An immersive launch event with keynote speakers, demos, and investor networking.",
                 "link": "#",
-                "category": "Corporate Events"
+                "category": "Corporate Events",
+                "id": "product-launch-experience",
+                "longDescription": "Welcome to the Product Launch Experience. An immersive launch event with keynote speakers, demos, and investor networking. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Texas on May 18, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/corporate3.jpg",
@@ -523,7 +615,18 @@
                 "title": "Annual Business Awards Gala",
                 "description": "A formal awards dinner celebrating top performers and industry excellence.",
                 "link": "#",
-                "category": "Corporate Events"
+                "category": "Corporate Events",
+                "id": "annual-business-awards-gala",
+                "longDescription": "Welcome to the Annual Business Awards Gala. A formal awards dinner celebrating top performers and industry excellence. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Chicago, IL on June 12, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/social1.jpg",
@@ -533,7 +636,18 @@
                 "title": "Summer Social Mixer",
                 "description": "A lively social gathering with cocktails, live DJs, and modern party decor.",
                 "link": "#",
-                "category": "Social Events"
+                "category": "Social Events",
+                "id": "summer-social-mixer",
+                "longDescription": "Welcome to the Summer Social Mixer. A lively social gathering with cocktails, live DJs, and modern party decor. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Miami, FL on July 04, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/social2.jpg",
@@ -543,7 +657,18 @@
                 "title": "Friends Reunion Party",
                 "description": "A cozy evening celebration with intimate seating, music, and warm hospitality.",
                 "link": "#",
-                "category": "Social Events"
+                "category": "Social Events",
+                "id": "friends-reunion-party",
+                "longDescription": "Welcome to the Friends Reunion Party. A cozy evening celebration with intimate seating, music, and warm hospitality. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Austin, TX on August 21, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/social3.jpg",
@@ -553,7 +678,18 @@
                 "title": "Rooftop Social Soiree",
                 "description": "A stylish urban event with city views, craft cocktails, and curated entertainment.",
                 "link": "#",
-                "category": "Social Events"
+                "category": "Social Events",
+                "id": "rooftop-social-soiree",
+                "longDescription": "Welcome to the Rooftop Social Soiree. A stylish urban event with city views, craft cocktails, and curated entertainment. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Los Angeles on Sept 09, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/entertainment1.jpg",
@@ -563,7 +699,18 @@
                 "title": "Live Entertainment Festival",
                 "description": "A high-energy entertainment event featuring live performances and immersive staging.",
                 "link": "#",
-                "category": "Entertainment Events"
+                "category": "Entertainment Events",
+                "id": "live-entertainment-festival",
+                "longDescription": "Welcome to the Live Entertainment Festival. A high-energy entertainment event featuring live performances and immersive staging. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Las Vegas on Oct 30, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/entertainment2.jpg",
@@ -573,7 +720,18 @@
                 "title": "Music Showcase Night",
                 "description": "An inspiring evening of live bands, local artists, and music community celebration.",
                 "link": "#",
-                "category": "Entertainment Events"
+                "category": "Entertainment Events",
+                "id": "music-showcase-night",
+                "longDescription": "Welcome to the Music Showcase Night. An inspiring evening of live bands, local artists, and music community celebration. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Nashville on Nov 15, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               },
               {
                 "image": "/event/entertainment3.jpg",
@@ -583,9 +741,31 @@
                 "title": "Family Entertainment Expo",
                 "description": "A fun-filled event with shows, attractions, and interactive entertainment booths.",
                 "link": "#",
-                "category": "Entertainment Events"
+                "category": "Entertainment Events",
+                "id": "family-entertainment-expo",
+                "longDescription": "Welcome to the Family Entertainment Expo. A fun-filled event with shows, attractions, and interactive entertainment booths. This premium event features top-tier coordination, breathtaking design, and a curated atmosphere designed to exceed all expectations. Join us for a memorable experience at Orlando on Dec 05, 2021.",
+                "time": "05:00 PM - 09:00 PM",
+                "price": " onwards",
+                "organizer": "Event Management Group",
+                "highlights": [
+                  "Exclusive Access & Seating",
+                  "Custom Catering & Refreshments",
+                  "Interactive Sessions & Networking",
+                  "Guided Tour & Gift Bag"
+                ]
               }
-            ]
+            ],
+            "aboutTitle": "About The Event",
+            "highlightsTitle": "Event Highlights",
+            "summaryTitle": "Event Summary",
+            "dateLabel": "Date",
+            "timeLabel": "Time",
+            "locationLabel": "Location",
+            "seatsLabel": "Expected Attendees",
+            "priceLabel": "Pricing",
+            "organizerLabel": "Organizer",
+            "bookButtonLabel": "Book Tickets Now",
+            "bookButtonHref": "/src/pages/contact"
           }
         }
       },
@@ -802,7 +982,13 @@
               "label": "More Gallery",
               "icon": "IconArrowRight",
               "href": "/src/pages/gallery"
-            }
+            },
+            "noImagesLabel": "No images found in this gallery category",
+            "closeButtonLabel": "Close Tab",
+            "loadingLabel": "Loading gallery data...",
+            "prevAriaLabel": "Previous Image",
+            "nextAriaLabel": "Next Image",
+            "closeAriaLabel": "Close Preview"
           }
         }
       },
@@ -1724,7 +1910,7 @@
               ],
               "cta": {
                 "label": "Let's Connect",
-                "href": "/contact",
+                "href": "/src/pages/contact",
                 "icon": "IconArrowRight"
               }
             },
@@ -3123,7 +3309,7 @@
                 "variant": "primary"
               },
               {
-                "label": "View Plan",
+                "label": "View Event Plan",
                 "href": "/src/pages/event",
                 "variant": "secondary"
               }
@@ -3173,7 +3359,7 @@
                 "variant": "primary"
               },
               {
-                "label": "View Plan",
+                "label": "View Event Plan",
                 "href": "/src/pages/event",
                 "variant": "secondary"
               }

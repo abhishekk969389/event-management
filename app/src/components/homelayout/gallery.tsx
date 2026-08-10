@@ -72,7 +72,7 @@ const GallerySection = () => {
           {(data.images ?? []).map((image: GalleryImage, idx: number) => (
              <a
                 key={idx}
-               href={image.src}
+               href={`/src/pages/gallery/preview?type=homepage&index=${idx}`}
                target="_blank"
               rel="noopener noreferrer"
               className={`block overflow-hidden rounded-[2rem] border border-[#f4d4e1] bg-white shadow-[0_25px_80px_-45px_rgba(214,27,88,0.35)] transition duration-700 ${
