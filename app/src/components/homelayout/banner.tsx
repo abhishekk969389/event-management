@@ -113,7 +113,7 @@ const Banner = () => {
               const primaryBtn = activeSlide.button ?? data.buttons?.[0];
               return primaryBtn ? (
                 <Link href={primaryBtn.href ?? '#'}>
-                  <button className="rounded-[20px] bg-[#ff2d70] px-4 py-2 text-sm sm:px-6 sm:py-3 sm:text-base md:px-8 md:py-3 md:text-base font-semibold shadow-lg shadow-[#ff2d70]/30 transition hover:bg-[#d61b58]">
+                  <button className="rounded-[20px] cursor-pointer bg-[#ff2d70] px-4 py-2 text-sm sm:px-6 sm:py-3 sm:text-base md:px-8 md:py-3 md:text-base font-semibold shadow-lg shadow-[#ff2d70]/30 transition hover:bg-[#d61b58]">
                     {primaryBtn.label}
                   </button>
                 </Link>
@@ -124,7 +124,7 @@ const Banner = () => {
               const secondaryBtn = activeSlide.secondButton ?? data.buttons?.[1];
               return secondaryBtn ? (
                 <Link href={secondaryBtn.href ?? '#'}>
-                  <button className="rounded-[20px]  bg-white text-black px-4 py-2 text-sm sm:px-6 sm:py-3 sm:text-base md:px-8 md:py-3 md:text-base font-semibold transition hover:bg-[#ff2d70] hover:text-[#FFFFFF]">
+                  <button className="rounded-[20px] cursor-pointer  bg-white text-black px-4 py-2 text-sm sm:px-6 sm:py-3 sm:text-base md:px-8 md:py-3 md:text-base font-semibold transition hover:bg-[#ff2d70] hover:text-[#FFFFFF]">
                     {secondaryBtn.label}
                   </button>
                 </Link>
@@ -139,7 +139,7 @@ const Banner = () => {
                   key={dotIndex}
                   type="button"
                   onClick={() => setActiveIndex(dotIndex)}
-                  className={`h-2 w-8  rounded-full transition-all duration-300 ${
+                  className={`h-2 w-8  rounded-full transition-all cursor-pointer duration-300 ${
                     dotIndex === activeIndex ? 'bg-white' : 'bg-white/40 hover:bg-white/70'
                   }`}
                   aria-label={`Go to slide ${dotIndex + 1}`}

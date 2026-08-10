@@ -3119,12 +3119,12 @@
             "buttons": [
               {
                 "label": "Book Event",
-                "href": "/contact",
+                "href": "/src/pages/contact",
                 "variant": "primary"
               },
               {
                 "label": "View Plan",
-                "href": "/event",
+                "href": "/src/pages/event",
                 "variant": "secondary"
               }
             ],
@@ -3137,7 +3137,7 @@
                 "desc": "Explain your services with strong sections and simple editing.",
                 "button": {
                   "label": "Book Event",
-                  "href": "/contact",
+                  "href": "/src/pages/contact",
                   "variant": "primary"
                 }
               },
@@ -3149,7 +3149,7 @@
                 "desc": "Show results, offers, and conversion paths in one place.",
                 "button": {
                   "label": "Book Event",
-                  "href": "/contact",
+                  "href": "/src/pages/contact",
                   "variant": "primary"
                 }
               }
@@ -3169,12 +3169,12 @@
             "buttons": [
               {
                 "label": "Book Event",
-                "href": "/contact",
+                "href": "/src/pages/contact",
                 "variant": "primary"
               },
               {
                 "label": "View Plan",
-                "href": "/event",
+                "href": "/src/pages/event",
                 "variant": "secondary"
               }
             ],
@@ -3187,7 +3187,7 @@
                 "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
                 "button": {
                   "label": "Book Event",
-                  "href": "/contact",
+                  "href": "/src/pages/contact",
                   "variant": "primary"
                 }
               },
@@ -3199,7 +3199,7 @@
                 "desc": "Showcase your expertise, services, results, and customer success through a modern business experience.",
                 "button": {
                   "label": "Book Event",
-                  "href": "/contact",
+                  "href": "/src/pages/contact",
                   "variant": "secondary"
                 }
               },
@@ -3211,7 +3211,7 @@
                 "desc": "Create immersive moments with thoughtful design, expert coordination, and memorable execution.",
                 "button": {
                   "label": "Book Event",
-                  "href": "/contact",
+                  "href": "/src/pages/contact",
                   "variant": "secondary"
                 }
               }
