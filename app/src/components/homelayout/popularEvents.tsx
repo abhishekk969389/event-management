@@ -139,10 +139,10 @@ const PopularEvents = () => {
 
                 <div className="flex items-center justify-between">
                   <Link
-                    href={event.link ?? '#'}
+                    href={`/src/pages/eventdetails?id=${event.id || (event.title ?? "").toLowerCase().replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "")}`}
                     className="group inline-flex items-center gap-1 text-sm font-semibold text-[#d61b58] transition hover:text-[#b01648]"
                   >
-                    {event.link ? data.buttonLabel ?? 'View Event' : 'View Event'}
+                    {data.buttonLabel ?? 'View Event'}
                     <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1.5">
                       {data.buttonIcon ?? '→'}
                     </span>

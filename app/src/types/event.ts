@@ -264,6 +264,7 @@ export interface FooterVariant {
 }
 
 export interface PopularEventItem {
+	id?: string;
 	image?: string;
 	seats?: string;
 	date?: string;
@@ -272,6 +273,11 @@ export interface PopularEventItem {
 	description?: string;
 	link?: string;
 	category?: string;
+	longDescription?: string;
+	time?: string;
+	price?: string;
+	organizer?: string;
+	highlights?: string[];
 }
 
 export interface PopularEventsVariant {
@@ -282,6 +288,17 @@ export interface PopularEventsVariant {
 	buttonLabel?: string;
 	buttonIcon?: string;
 	events?: PopularEventItem[];
+	aboutTitle?: string;
+	highlightsTitle?: string;
+	summaryTitle?: string;
+	dateLabel?: string;
+	timeLabel?: string;
+	locationLabel?: string;
+	seatsLabel?: string;
+	priceLabel?: string;
+	organizerLabel?: string;
+	bookButtonLabel?: string;
+	bookButtonHref?: string;
 }
 
 export interface WhyCard {
@@ -658,6 +675,12 @@ export interface GalleryVariant {
 	images?: GalleryImage[];
 	breadcrumb?: BreadcrumbItem[];
 	cta?: Button;
+	noImagesLabel?: string;
+	closeButtonLabel?: string;
+	loadingLabel?: string;
+	prevAriaLabel?: string;
+	nextAriaLabel?: string;
+	closeAriaLabel?: string;
 }
 
 export interface BlogPost {

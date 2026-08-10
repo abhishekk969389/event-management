@@ -4,6 +4,7 @@ import type {
     HeaderVariant,
     BannerVariant,
     PopularEventsVariant,
+    PopularEventItem,
     AwardsVariant,
     WhyChooseUsVariant,
     ScheduleVariant,
@@ -86,5 +87,13 @@ export const getTeamMemberData = (id: string): TeamMember | undefined => {
     return (teams.members ?? []).find(
         (member) => member.id === id || 
                     member.name?.toLowerCase().replace(/\s+/g, "-") === id
+    );
+};
+
+export const getPopularEventData = (id: string): PopularEventItem | undefined => {
+    const popularEvents = getPopularEventsData();
+    return (popularEvents.events ?? []).find(
+        (event) => event.id === id || 
+                    event.title?.toLowerCase().replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "") === id
     );
 };
