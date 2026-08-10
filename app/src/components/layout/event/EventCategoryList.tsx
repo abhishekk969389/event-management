@@ -37,7 +37,7 @@ export default function EventCategoryList({ items }: { items: EventCategoryItem[
               </p>
               <Link
                 href={item.href ?? "#"}
-                className="mt-4 group inline-flex items-center gap-1.5 rounded-full bg-[#d61b58] px-5 py-2 text-sm font-semibold text-white shadow-md transition duration-200 hover:bg-[#b01648] hover:shadow-lg w-fit"
+                className="mt-4 group inline-flex items-center gap-1.5 rounded-[20px] bg-[#d61b58] px-5 py-2 text-sm font-semibold text-white shadow-md transition duration-200 hover:bg-[#b01648] hover:shadow-lg w-fit"
               >
                 View More
                 <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1">

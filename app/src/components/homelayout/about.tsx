@@ -92,13 +92,13 @@ const AboutSection = () => {
               {primaryButton ? (
                 <Link
                   href={primaryButton.href ?? '#'}
-                  className={`inline-flex items-center justify-center rounded-xl px-5 py-2 text-sm sm:px-6 sm:py-3 sm:text-base md:px-7 md:py-3 md:text-base font-semibold transition ${primaryButton.variant === 'secondary' ? 'border border-[#d61b58] bg-white text-[#d61b58] hover:bg-[#fdf2f6]' : 'bg-[#d61b58] text-white hover:bg-[#b01648]'}`}>
+                  className={`inline-flex items-center justify-center rounded-[20px] px-5 py-2 text-sm sm:px-6 sm:py-3 sm:text-base md:px-7 md:py-3 md:text-base font-semibold transition ${primaryButton.variant === 'secondary' ? 'border border-[#d61b58] bg-white text-[#d61b58] hover:bg-[#fdf2f6]' : 'bg-[#d61b58] text-white hover:bg-[#b01648]'}`}>
                   {primaryButton.label ?? 'Get consultation'}
                 </Link>
               ) : (
                 <Link
                   href={data.buttons?.[0]?.href ?? '#'}
-                  className="inline-flex items-center justify-center rounded-xl bg-[#d61b58] px-5 py-3 text-sm sm:px-6 sm:py-3 sm:text-base md:px-7 md:py-4 md:text-base font-semibold text-white hover:bg-[#b01648] transition">
+                  className="inline-flex items-center justify-center rounded-[20px] bg-[#d61b58] px-5 py-3 text-sm sm:px-6 sm:py-3 sm:text-base md:px-7 md:py-4 md:text-base font-semibold text-white hover:bg-[#b01648] transition">
                   {data.buttons?.[0]?.label ?? 'Get consultation'}
                 </Link>
               )}

@@ -174,7 +174,7 @@ export default function CategoryDetailSection({ data }: { data: EventDetailVaria
           <div className="mt-8 flex justify-center">
             <Link
               href="/src/pages/contact"
-              className="rounded-full bg-white px-8 py-3 text-sm font-bold text-[#d61b58] transition duration-200 hover:bg-[#fee4ee] hover:scale-105 shadow-lg"
+              className="rounded-[20px] bg-white px-8 py-3 text-sm font-bold text-[#d61b58] transition duration-200 hover:bg-[#fee4ee] hover:scale-105 shadow-lg"
             >
               Contact Our Planners
             </Link>
