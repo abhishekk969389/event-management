@@ -764,7 +764,7 @@
             "seatsLabel": "Expected Attendees",
             "priceLabel": "Pricing",
             "organizerLabel": "Organizer",
-            "bookButtonLabel": "Book Tickets Now",
+            "bookButtonLabel": "Book Now",
             "bookButtonHref": "/src/pages/contact"
           }
         }
