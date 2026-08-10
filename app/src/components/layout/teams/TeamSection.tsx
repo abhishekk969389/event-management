@@ -142,7 +142,7 @@ export default function TeamSection({ data }: { data: TeamsVariant }) {
                         {data.joinButton1 && (
                             <Link
                                 href={data.joinButton1.href ?? "#"}
-                                className="inline-flex items-center gap-2 bg-[#d61b58] hover:bg-[#b01648] text-white font-bold px-8 py-4 rounded-xl transition-colors text-sm sm:text-base shadow-lg shadow-[#d61b58]/30"
+                                className="inline-flex items-center gap-2 bg-[#d61b58] hover:bg-[#b01648] text-white font-bold px-8 py-4 rounded-[20px] transition-colors text-sm sm:text-base shadow-lg shadow-[#d61b58]/30"
                             >
                                 {data.joinButton1.label}
                                 {renderIcon("IconArrowRight", "h-4 w-4")}

@@ -18,7 +18,7 @@ export default function EventCTASection({ data }: { data: EventCategoryVariant }
           {data.ctaButton && (
             <Link
               href={data.ctaButton.href ?? "/contact"}
-              className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#d61b58] transition hover:bg-[#fff1f5]"
+              className="inline-flex items-center justify-center rounded-[20px] bg-white px-6 py-3 text-sm font-semibold text-[#d61b58] transition hover:bg-[#fff1f5]"
             >
               {data.ctaButton.label}
             </Link>

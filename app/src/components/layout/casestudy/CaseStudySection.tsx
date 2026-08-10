@@ -74,7 +74,7 @@ export default function CaseStudySection({ data }: { data: CaseStudyVariant }) {
             <h2 className="text-2xl font-semibold sm:text-3xl">Ready to create something unforgettable?</h2>
             <Link
               href={data.ctaHref}
-              className="mt-6 inline-flex items-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#d61b58] transition hover:bg-[#fff5f8]"
+              className="mt-6 inline-flex items-center rounded-[20px] bg-white px-6 py-3 text-sm font-semibold text-[#d61b58] transition hover:bg-[#fff5f8]"
             >
               {data.ctaLabel}
             </Link>

@@ -117,7 +117,7 @@ export default function CareersSection({ data }: { data: CareersVariant }) {
                     {data.ctaLabel && (
                         <Link
                             href={data.ctaHref ?? "#"}
-                            className="mt-10 inline-flex items-center justify-center rounded-full bg-white px-8 py-4 text-sm font-semibold text-[#d61b58] shadow-xl shadow-[#00000026] hover:bg-slate-100 transition"
+                            className="mt-10 inline-flex items-center justify-center rounded-[20px] bg-white px-8 py-4 text-sm font-semibold text-[#d61b58] shadow-xl shadow-[#00000026] hover:bg-slate-100 transition"
                         >
                             {data.ctaLabel}
                         </Link>

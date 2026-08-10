@@ -141,7 +141,7 @@ const Header = () => {
                     {headerData.button?.label && (
                         <button
                             onClick={handleBookNow}
-                            className="bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3 px-7 rounded-[14px] transition-colors text-sm tracking-wide hidden sm:block"
+                            className="bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3 px-7 rounded-[20px] transition-colors text-sm tracking-wide hidden sm:block"
                         >
                             {headerData.button.label}
                         </button>
@@ -213,7 +213,7 @@ const Header = () => {
                             {headerData.button?.label && (
                                 <button
                                     onClick={handleBookNow}
-                                    className="w-full bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3 px-6 rounded-md transition-colors text-sm tracking-wide sm:hidden mt-2"
+                                    className="w-full bg-[#d61b58] cursor-pointer hover:bg-[#b01648] text-white font-bold py-3 px-6 rounded-[20px] transition-colors text-sm tracking-wide sm:hidden mt-2"
                                 >
                                     {headerData.button.label}
                                 </button>

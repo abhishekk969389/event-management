@@ -47,7 +47,7 @@ export default function OurStorySection({ data }: { data: OurStoryVariant }) {
                             </blockquote>
                         )}
                         {data.button && (
-                            <Link href={data.button.href ?? "#"} className="inline-flex items-center gap-2 bg-[#d61b58] hover:bg-[#b01648] text-white font-semibold px-7 py-3 rounded-xl transition-colors text-sm sm:text-base">
+                            <Link href={data.button.href ?? "#"} className="inline-flex items-center gap-2 bg-[#d61b58] hover:bg-[#b01648] text-white font-semibold px-7 py-3 rounded-[20px] transition-colors text-sm sm:text-base">
                                 {data.button.label}
                             </Link>
                         )}
